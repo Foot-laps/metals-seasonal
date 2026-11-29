@@ -1,5 +1,17 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/indian-recyclers-seek-zero-import-duty-on-aluminum-scrap-amid-eu-export-curbs/",
+  "title": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs",
+  "desc": "The EU's proposed restricting exports of metal scrap could potentially disrupt a key source of raw material for Indian recyclers.",
+  "date": "2026-11-29",
+  "id": "25ea57c69543",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-11-29"
+ },
+ {
   "site": "Mining Weekly",
   "url": "https://www.miningweekly.com/article/ero-copper-suspends-tucum-copper-mine-to-resolve-rainfall-induced-issues-2026-11-27",
   "title": "Ero Copper suspends Tucumã copper mine to resolve rainfall-induced issues",
