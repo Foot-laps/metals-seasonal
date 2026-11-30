@@ -1,5 +1,55 @@
 [
  {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/golds-bullish-outlook-remains-bright-but-rebound-likely-to-be-slow-2026-11-30",
+  "title": "Gold's bullish outlook remains bright, but rebound likely to be slow",
+  "desc": "Gold's prospects are bright due to central-bank buying, geopolitical tensions and currency concerns, but any rebound is likely to be slow and bumpy after the metal wiped out all gains since record highs and turned negative for 2026. Spot gold traded near $3 665/oz after hitting its lowest level since August 2025 on Wednesday on a stronger dollar, higher bond yields, bets on further Federal Reserve",
+  "date": "2026-11-30",
+  "id": "e6302c75c3d4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-11-30"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/galiano-increases-shareholding-in-canadian-gold-producer-lac-gold-to-195-2026-11-30",
+  "title": "Galiano increases shareholding in Canadian gold producer Lac Gold to 19.5%",
+  "desc": "TSX- and NYSE-listed gold producer Galiano Gold has announced it will invest A$12.3-million in ASX-listed Lac Gold, which would take its shareholding to 19.5%. The binding subscription of A$0.30 apiece for 40.9-million new shares represents a 13.2% premium to Lac Gold's closing share price on November 25.",
+  "date": "2026-11-30",
+  "id": "8ebac19eab32",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-11-30"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/australias-caravel-minerals-confirms-solid-copper-potential-in-dfs-2026-11-30",
+  "title": "Australia's Caravel Minerals confirms solid copper potential in DFS",
+  "desc": "ASX-listed Caravel Minerals has confirmed in a definitive feasibility study (DFS) for the Caravel copper project, in Western Australia, its potential to produce 70 700 t/y of copper-equivalent in concentrate over 27 years of processing. In particular, it can produce 61 700 t/y of copper, 8 000 oz/y of gold, 629 000 oz/y of silver and 900 t/y of molybdenum from a 30-million tonnes a year processing",
+  "date": "2026-11-30",
+  "id": "c3345d9ec249",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-11-30"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/fintech-company-miner-blue-gold-to-bring-ai-payments-to-gold-powered-banking-app-2026-11-30",
+  "title": "Fintech company, miner Blue Gold to bring AI payments to gold-powered banking app",
+  "desc": "Canadian gold miner and digital financial technology company Blue Gold has signed a memorandum of understanding with software company Current Technology - recently rebranded from TripleBolt Technology - to bring AI payments into Blue Gold's new gold-powered banking application. Under the collaboration, Blue Gold customers will be able to authorize AI agents to initiate and manage payments, bill pa",
+  "date": "2026-11-30",
+  "id": "1b72dfbed122",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-11-30"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/web/indian-recyclers-seek-zero-import-duty-on-aluminum-scrap-amid-eu-export-curbs/",
   "title": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs",
