@@ -51,6 +51,383 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-heads-for-largest-monthly-loss-in-15-years-inventories-weigh/",
+  "title": "Copper price heads for largest monthly loss in 15 years, inventories weigh",
+  "desc": "Prices of industrial metals have dropped recently, alongside artificial intelligence-linked stocks.",
+  "date": "2026-11-30",
+  "id": "728661bb860d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/caravel-study-puts-copper-projects-cost-at-1-8b/",
+  "title": "Caravel study puts copper project’s cost at $1.8 billion",
+  "desc": "The project site holds one of Australia’s largest undeveloped copper deposits, targeting an investment decision in July 2028.",
+  "date": "2026-11-30",
+  "id": "1852a0ff2958",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/norway-wont-block-acgs-220m-nussir-copper-deal/",
+  "title": "Norway won’t block ACG’s $220 million Nussir copper deal",
+  "desc": "The country has proposed monitoring future ownership changes amid scrutiny of the buyer’s CEO over reported Russian ties.",
+  "date": "2026-11-30",
+  "id": "8c0f74ae2dfa",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/white-cliff-posts-first-danvers-copper-resource/",
+  "title": "White Cliff posts first Danvers copper resource",
+  "desc": "The property covers about 2,000 sq. km. and hosts two different copper exploration opportunities.",
+  "date": "2026-11-30",
+  "id": "d9566affba3e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gunnison-guardian-to-jointly-target-us-defence-supply-chains/",
+  "title": "Gunnison, Guardian to jointly target US defence supply chains",
+  "desc": "Arizona copper and Nevada tungsten could become specialty feedstocks for 3D printing as Washington prioritizes US supply.",
+  "date": "2026-11-30",
+  "id": "a5a2900cd57b",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets/",
+  "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets",
+  "desc": "Gold's longer-term prospects remain strong, though any rebound is likely to be slow, according to analysts.",
+  "date": "2026-11-30",
+  "id": "705d800b7e33",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/st-barbara-to-challenge-decision-about-its-nova-scotia-gold-project/",
+  "title": "St. Barbara to challenge decision over Nova Scotia gold project",
+  "desc": "The Australian miner says overlapping environmental assessments threaten to delay development and infringe on provincial jurisdiction.",
+  "date": "2026-11-30",
+  "id": "f0f814fd3c6d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/mali-approves-mining-permit-for-canadas-roscan-gold-project/",
+  "title": "Mali approves mining permit for Canada’s Roscan Gold project",
+  "desc": "The permit is valid for up to 12 years and covers the Kandiole-Nord site, a gold-rich area near other major mining operations.",
+  "date": "2026-11-30",
+  "id": "3c22958a281a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/snowline-expands-yukon-footprint-by-42/1003898438/",
+  "title": "Snowline expands Yukon footprint by 42%",
+  "desc": "Developer Snowline Gold (TSX: SGD; US-OTC: SNWGF) agreed to buy two Yukon claims portfolios that – together with recent staking – would expand the company’s...",
+  "date": "2026-11-30",
+  "id": "9aa89498b2a4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/caravel-study-puts-copper-projects-cost-at-1-8b/1003898416/",
+  "title": "Caravel study puts copper project’s cost at $1.8B",
+  "desc": "A new study from Caravel Minerals (ASX: CVV) raised the estimated upfront capital cost of the company’s namesake copper project in western Australia by 66%...",
+  "date": "2026-11-30",
+  "id": "5a0560acd9c9",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/gunnison-guardian-study-metals-for-us-defence/1003898444/",
+  "title": "Gunnison, Guardian study metals for US defence",
+  "desc": "Gunnison Copper (TSX: GCU; NYSE-A: GUNN) and Guardian Metal Resources (AIM: GMET; NYSE-A: GMTL) have agreed to explore whether their metals can supply 3D printing...",
+  "date": "2026-11-30",
+  "id": "f70822a6c2be",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/white-cliff-posts-first-danvers-copper-resource/1003898399/",
+  "title": "White Cliff posts first Danvers copper resource",
+  "desc": "White Cliff Minerals (ASX: WCN; US-OTC: WCMLF) has outlined 214,000 tonnes of copper in its first resource estimate for the Danvers target in Nunavut, establishing...",
+  "date": "2026-11-30",
+  "id": "ed5949017d24",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/st-barbara-contests-review-of-nova-scotia-gold-project/1003898456/",
+  "title": "St Barbara contests review of Nova Scotia gold project",
+  "desc": "St Barbara (ASX: SBM; US-OTC: STBMF) is challenging a federal decision requiring an impact assessment of its 15-Mile Processing Hub gold project in Nova Scotia,...",
+  "date": "2026-11-30",
+  "id": "ae1bdeb3aa88",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/anglo-completes-exit-from-steelmaking-coal-in-australia-2026-11-30",
+  "title": "Anglo completes exit from steelmaking coal in Australia",
+  "desc": "Global diversified miner Anglo American has completed the sale of its steelmaking coal mines in Australia to UK-based mining company Dhilmar. The $2.3-billion cash deal enables Anglo to reduce its debt balance and optimise its portfolio ahead of a planned merger with Teck Resources to focus on copper.",
+  "date": "2026-11-30",
+  "id": "5d2a73892836",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/gunnison-guardian-to-test-copper-tungsten-alloys-for-3d-printing-2026-11-30",
+  "title": "Gunnison, Guardian to test copper-tungsten alloys for 3D printing",
+  "desc": "NYSE- and TSX-listed Gunnison Copper Corporation has entered into a collaboration framework agreement with NYSE- and Aim-listed Guardian Metal Resources to explore advanced materials for US defence manufacturing to support national security. The companies intend to evaluate copper, copprt-tungsten alloys, composites and other advanced materials for additive manufacturing, or three-dimensional (3D)",
+  "date": "2026-11-30",
+  "id": "347cf2d4577f",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/copper-developer-firefly-makes-shares-available-for-trade-in-us-2026-11-30",
+  "title": "Copper developer FireFly makes shares available for trade in US",
+  "desc": "Copper and gold developer FireFly has started trading on the OTCQX Best Market, in the US, to widen its shareholder base in the region. FireFly's shares continue to trade on the ASX and TSX, with the US trading being non-dilutive in nature.",
+  "date": "2026-11-30",
+  "id": "24b22cfb3756",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/harmony-reports-a-loss-of-life-incident-at-its-moab-khotsong-mine-2026-11-30",
+  "title": "Harmony reports a loss-of-life incident at its Moab Khotsong mine",
+  "desc": "Gold and copper miner Harmony Gold Mining Company has reported that an employee at its Moab Khotsong mine, near Orkney, in the North West, lost his life as a result of an inrush of ore on November 30. Harmony has extended its deepest sympathies to the employee’s family, friends and colleagues, noting that the company is providing support to all those affected.",
+  "date": "2026-11-30",
+  "id": "76663b462935",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/congo-state-gold-trader-wants-to-double-purchases-next-year-2026-11-30",
+  "title": "Congo State gold trader wants to double purchases next year",
+  "desc": "Democratic Republic of Congo’s state gold trader intends to more than double purchases next year as the country steps up efforts to curb smuggling and bring its vast artisanal gold industry into the formal economy. DRC Gold Trading SA is targeting more than 10 t of gold purchases in 2027, CEO Joseph Kazibaziba said in an interview Friday in Kinshasa, the capital. That would represent more than twi",
+  "date": "2026-11-30",
+  "id": "529a08fd90a8",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh",
+  "title": "Copper price heads for largest monthly loss in 15 years, inventories weigh",
+  "desc": "Copper prices slipped on Monday and were on track for their worst month in 15 years after data from the London Metal Exchange showing rising inventories fuelled fears of subdued demand, while the strong dollar reinforced negative sentiment.Prices of industrial metals have dropped recently, alongside artificial intelligence-linked stocks, with copper hitting 11-month lows last week as the market pr",
+  "date": "2026-11-30",
+  "id": "9c2d1878db4b",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/he-believes-gold-sold-it-anyway-and-now-holds-only-dollars-chris-vermeulen",
+  "title": "He believes in gold, sold it anyway, and now holds only dollars: Chris Vermeulen on why he's waiting",
+  "desc": "(Kitco News) - Selling gold at the top sounds easy until you try it. Everyone you know is buying, the price is climbing every day, and you look like the one person in the room who has lost the plot.\"When you want to sell precious metals at a peak, trust me, you're gonna be pretty much the only one who's selling it,\" Chris Vermeulen told Kitco News on Monday. \"Everybody will think you're ludicrous ",
+  "date": "2026-11-30",
+  "id": "eeeefe414a92",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock",
+  "title": "Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were lower in late U.S. trading Monday, reversing their overnight gains as a stronger dollar and rising Treasury yields pressured precious metals ahead of a series of economic releases that could influence the Federal Reserve's December interest rate decision. Gold failed to sustain an early move above $3,700.00 an ounce, while silver retreated after ",
+  "date": "2026-11-30",
+  "id": "b9ee3fc0bf98",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/golds-fair-value-remains-above-4000-risks-skewed-upside-wisdomtrees-nitesh",
+  "title": "Gold’s fair value remains above $4,000, with risks skewed to the upside - WisdomTree’s Nitesh Shah",
+  "desc": "(Kitco News) - The recent selling pressure that pushed gold prices to a 15-month low, testing support just above $3,400 an ounce, did a lot of damage to the market, leaving many investors questioning the precious metal’s role in a portfolio. However, one commodity analyst said that despite the volatility, gold remains an important diversification tool.In an interview with Kitco News, Nitesh Shah, ",
+  "date": "2026-11-30",
+  "id": "b35e5575ea1a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/gold-faces-near-term-pressure-strong-us-data-and-equity-rebound-fiscal",
+  "title": "Gold faces near-term pressure from strong US data and equity rebound, but fiscal concerns and sovereign demand support long-term – Standard Chartered",
+  "desc": "(Kitco News) – Gold prices could see more pressure in the near term as U.S. data shows continued resilience, while equities continue to rebound from their recent lows, but the downside is likely limited, while central bank demand combined with investor worries about governments’ deteriorating fiscal positions will support prices over the longer term, according to strategists at Standard Chartered.",
+  "date": "2026-11-30",
+  "id": "f3a2495c1e96",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/gold-faces-further-downside-fed-makes-major-policy-mistake-jay-hatfield",
+  "title": "Gold faces further downside as the Fed makes a major policy mistake – Jay Hatfield",
+  "desc": "(Kitco News) - Gold prices continue to hold critical support above $3,600 an ounce, but the market could face further selling pressure as the Federal Reserve doubles down on its hawkish monetary policy; however, one market strategist is warning that the central bank is making a significant policy mistake that could eventually push the U.S. economy into a recession.In an interview with Kitco News, ",
+  "date": "2026-11-30",
+  "id": "dfb4b640db86",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/gold-and-silver-prices-may-gain-weeks-ai-headlines-payrolls-data-saxo-bank",
+  "title": "Gold and silver prices may gain on this week’s AI headlines, payrolls data – Saxo Bank",
+  "desc": "(Kitco News) –Gold and silver are regaining momentum, with the precious metals up 7% and 15% respectively from their November lows amid declining Treasury yields, and AI-led equity volatility and Friday’s employment report could provide a catalyst for further gains, according to precious metals analysts at Saxo Bank. “After a brutal selloff, several forces are coming together to support a potentia",
+  "date": "2026-11-30",
+  "id": "00d980d2a1d0",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
+  "title": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were lower in early U.S. trading Monday, retreating from overnight highs as a firmer U.S. dollar and expectations for another Federal Reserve interest rate increase weighed on precious metals ahead of a busy week of economic releases. Gold briefly climbed above $3,700.00 an ounce during Asian trading before reversing its gains, while silver gave back ",
+  "date": "2026-11-30",
+  "id": "e80470f9ceb8",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-nasdaq-tech-113020261",
+  "title": "Gold Price Tests Correlation with Tech Stocks as AI Rally Extends | Gold News",
+  "desc": "Gold prices lost early gains on Monday while tech stocks continued to rally from this month's crash, testing the strongest correlation since Covid >>",
+  "date": "2026-11-30",
+  "id": "78060e430ad7",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/11/weekly-markets-monitor-dollar-done...-now",
+  "title": "Weekly Markets Monitor: Dollar done…for now?",
+  "desc": "Equity markets rebounded in a shortened Thanksgiving week, with AI stocks recovering after Jensen Huang was reinstated as Nvidia CEO. On the macro front, US Q3 GDP was revised up and October core PCE accelerated, cementing December hike expectations. Activity in Europe was mixed, with Germany strengthening and France slipping further. In East Asia, Tokyo inflation hit a 16-month high, strengthenin",
+  "date": "2026-11-30",
+  "id": "952b0a79ccd8",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/chalieco-plots-vietnam-alumina-project",
+  "title": "Chalieco plots Vietnam alumina project",
+  "desc": "China Aluminum International Engineering (Chalieco) has signed an engineering, procurement and construction general contracting contract with Vietnam Binh…",
+  "date": "2026-11-30",
+  "id": "8d926a852fce",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/chalco-signs-986-million-epc-contract-for-guinea-alumina-refinery",
+  "title": "Chalco signs $986 million EPC contract for Guinea alumina refinery",
+  "desc": "Chalco Guinea has signed an engineering, procurement, and construction (EPC) contract for its alumina refinery project in Boffa, Guinea.",
+  "date": "2026-11-30",
+  "id": "3b3f0a66e52f",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/qatalum-ramp-up-sees-hydro-hit-record-production",
+  "title": "Qatalum ramp-up sees Hydro hit record production",
+  "desc": "At its Investor Day, Hydro reported that its Norwegian smelter production reached record levels, increasing 6% year-to-date (YTD).",
+  "date": "2026-11-30",
+  "id": "c90e2488f631",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-01"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/indian-recyclers-seek-zero-import-duty-on-aluminum-scrap-amid-eu-export-curbs/",
   "title": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs",
   "desc": "The EU's proposed restricting exports of metal scrap could potentially disrupt a key source of raw material for Indian recyclers.",
