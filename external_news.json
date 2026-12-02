@@ -1,5 +1,444 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/dangote-sees-15-billion-mining-foray-with-copper-bauxite-focus/",
+  "title": "Dangote sees $15 billion mining foray with copper, bauxite focus",
+  "desc": "Africa’s richest man made the announcement after the listing of his Nigerian refinery following what was the continent’s biggest initial public offering to date.",
+  "date": "2026-12-02",
+  "id": "73d66a60770d",
+  "metals": [
+   "铜",
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/oman-weighs-return-to-copper-smelting-after-long-absence-officials-say/",
+  "title": "Oman weighs return to copper smelting after long absence, officials say",
+  "desc": "Oman, which exported its first copper concentrate in almost 30 years in 2024, has three active copper mining projects.",
+  "date": "2026-12-01",
+  "id": "de84a2d97e57",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-bounces-after-worst-monthly-loss-in-15-years-as-stocks-gain/",
+  "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain",
+  "desc": "High inventories remain a headwind for prices, while tight availability in China continues to provide support.",
+  "date": "2026-12-01",
+  "id": "7fe42a8b945f",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/vale-trims-iron-ore-outlook-as-copper-ambitions-grow/",
+  "title": "Vale trims iron ore outlook as copper ambitions grow",
+  "desc": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
+  "date": "2026-12-01",
+  "id": "7bb6c1e4e304",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/pan-american-silver-targets-300-million-from-non-core-sales/",
+  "title": "Pan American Silver targets $300 million from non-core sales",
+  "desc": "The Canadian miner is shedding South American properties and royalties to strengthen its balance sheet and finance growth projects.",
+  "date": "2026-12-01",
+  "id": "7d6101243356",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/banyan-puts-2-3-billion-value-on-yukon-gold-project/",
+  "title": "Banyan puts $2.3 billion value on Yukon gold project",
+  "desc": "Banyan plans to start the Yukon Environmental and Socio-economic Assessment Board process in 2027.",
+  "date": "2026-12-01",
+  "id": "6062926fef7d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-price-rebound-faces-a-test-of-investor-faith/",
+  "title": "Gold price rebound faces a test of investor faith",
+  "desc": "Investors waiting for gold’s 10-month slide to end could lift its annual average price about 5% in 2027, CPM Group managing partner Jeffrey Christian says.",
+  "date": "2026-12-01",
+  "id": "2df9205aa9c8",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/galiano-gold-takes-stake-in-abitibi-explorer-lac-gold/",
+  "title": "Galiano Gold takes stake in Abitibi explorer Lac Gold",
+  "desc": "Lac Gold plans to put the money toward drilling and a resource update targeted for early 2027 at its Rouyn project.",
+  "date": "2026-12-01",
+  "id": "d146302ba4be",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/cortizo-to-build-42-million-aluminum-plant-in-georgia/",
+  "title": "Cortizo to build $42 million aluminum plant in Georgia",
+  "desc": "The 217,500-square-foot manufacturing facility is expected to begin operations in 2028.",
+  "date": "2026-12-01",
+  "id": "1b1246746de8",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/generation-seals-1-3b-financing-for-marathon/1003898497/",
+  "title": "Generation seals $1.3B financing for Marathon",
+  "desc": "Generation Mining (TSX: GENM; US-OTC: GENMF) has signed agreements for the final $958 million (US$670 million) in financing for its Marathon copper-palladium project in northwestern...",
+  "date": "2026-12-01",
+  "id": "e5d6e5ca028b",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/banyan-puts-3-3b-value-on-yukon-gold-project/1003898473/",
+  "title": "Banyan puts $3.3B value on Yukon gold project",
+  "desc": "A new economic study from Banyan Gold (TSXV: BYN; US-OTC: BYAGF) pins an after-tax net present value of $3.3 billion (US$2.3 billion) on the company’s...",
+  "date": "2026-12-01",
+  "id": "1f797de37915",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/gold-rebound-faces-a-test-of-investor-faith/1003898431/",
+  "title": "Gold rebound faces a test of investor faith",
+  "desc": "Investors waiting for gold’s 10-month slide to end could lift its annual average price about 5% in 2027, CPM Group managing partner Jeffrey Christian says....",
+  "date": "2026-12-01",
+  "id": "f03d6dcbc3c5",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/fast-news/vale-lowers-iron-ore-outlook-lifts-copper-targets/1003898499/",
+  "title": "Vale lowers iron ore outlook, lifts copper targets",
+  "desc": "Production to remain steady for the next year as iron ore demand slows and Vale expands its base metals portfolio.",
+  "date": "2026-12-01",
+  "id": "ad09be22b2c7",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/galiano-gold-takes-stake-in-abitibi-explorer-lac-gold/1003898489/",
+  "title": "Galiano Gold takes stake in Abitibi explorer Lac Gold",
+  "desc": "Galiano Gold (TSX, NYSE-A: GAU) agreed to pay $8.1 million (C$5.7 million) for a minority stake in explorer Lac Gold (ASX: LAC), giving the Ghana-focused...",
+  "date": "2026-12-01",
+  "id": "d96563dcdc0d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/capstone-drills-high-grade-copper-in-chile/1003898469/",
+  "title": "Capstone drills high-grade copper in Chile",
+  "desc": "Capstone Copper (TSX: CS; ASX: CSC; US-OTC: CSCCF) has drilled high-grade copper at Santo Domingo in northern Chile, pointing to a potential first oxide resource...",
+  "date": "2026-12-01",
+  "id": "346ca5e04326",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/montage-gold-outlines-first-indicated-resource-at-didievi/1003898463/",
+  "title": "Montage Gold outlines first indicated resource at Didievi",
+  "desc": "Montage Gold (TSX: MAU; US-OTC: MAUTF) has outlined a first indicated resource of 921,000 oz. gold at its Didievi project in Côte d’Ivoire, advancing a...",
+  "date": "2026-12-01",
+  "id": "8bed6dbdcc30",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/pan-american-silver-to-raise-up-to-300m-from-non-core-sales/1003898481/",
+  "title": "Pan American Silver to raise up to $300M from non-core sales",
+  "desc": "Pan American Silver (NYSE: PAAS; TSX: PAAS) is selling assets in Argentina and Peru for up to $300 million (C$428 million) to help fund its...",
+  "date": "2026-12-01",
+  "id": "9a9ba1b5a043",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/fight-for-mineral-control-reshapes-2027-outlook/1003898429/",
+  "title": "Fight for mineral control reshapes 2027 outlook",
+  "desc": "Miners face diverging price forecasts in 2027 as governments compete for control of mineral supplies, with gold seeking fresh buyers, copper caught between surpluses and...",
+  "date": "2026-12-01",
+  "id": "38afdd4868c9",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/gold-reserve-proposes-12bn-citgo-bid-in-challenge-to-elliott-2026-12-01",
+  "title": "Gold Reserve proposes $12bn Citgo bid in challenge to Elliott",
+  "desc": "TSX-listed mining claims manager Gold Reserve has submitted a $12.1-billion bid for Citgo Petroleum Corporation’s parent company, as it seeks to overturn a Delaware court’s approval of its sale to an affiliate of Elliott Investment Management. In a motion filed with the Delaware court, Gold Reserve argued that the improved financial position of the US-based Venezuelan refiner warrants reopening th",
+  "date": "2026-12-01",
+  "id": "cdfbd6fd2fc4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/australian-miner-greatland-bags-northern-stars-former-cfo-gurner-2026-12-01",
+  "title": "Australian miner Greatland bags Northern Star's former CFO Gurner",
+  "desc": "ASX- and Aim-listed copper and gold miner Greatland Resources has appointed Ryan Gurner CFO, succeeding Monique Connolly after a transitional period. Gurner joins Greatland from Australia's largest gold producer Northern Star, where he worked in senior finance and executive roles for 11 years, including eight years as CFO and a few months as interim CEO while the company underwent a leadership tra",
+  "date": "2026-12-01",
+  "id": "b5cbe68bffb9",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/pan-american-sells-glencore-zijin-project-royalties-worth-277m-to-royal-gold-2026-12-01",
+  "title": "Pan American sells Glencore, Zijin project royalties worth $277m to Royal Gold",
+  "desc": "TSX- and NYSE-listed silver and gold producer Pan American Silver Corporation has announced it will divest from certain non-core assets, including its royalty interests in the Mara project, in Argentina, and the La Arena II project, in Peru. The company expects to realise cash proceeds of $277-million from US-based Royal Gold before the end of the year, and an additional $23-million in deferred an",
+  "date": "2026-12-01",
+  "id": "7cc7d4262ec5",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/tsingshan-to-sell-most-of-indonesian-weda-bay-aluminium-stake-2026-12-01",
+  "title": "Tsingshan to sell most of Indonesian Weda Bay Aluminium stake",
+  "desc": "Tsingshan Holding Group, the metals titan founded by billionaire Xiang Guangda, plans to sell most of its stake in a major Indonesian aluminium smelter to Xinfa Group, according to people familiar with the matter, reshaping ownership of a project that has attracted some of the world’s biggest commodity merchants. Xinfa, one of China’s largest producers of the lightweight metal, is set to acquire a",
+  "date": "2026-12-01",
+  "id": "7d849d24686e",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/eu-agrees-to-expand-and-strengthen-carbon-emissions-border-levy-2026-12-01",
+  "title": "EU agrees to expand and strengthen carbon emissions border levy",
+  "desc": "EU countries reached a provisional agreement on Tuesday with the European Parliament to strengthen the carbon border adjustment mechanism (CBAM), which imposes an emissions fee on imports of steel, cement, aluminium, fertilisers, electricity and hydrogen. Legislators agreed to extend the scope of the emissions charge by including more products that are made of significant amounts of iron, steel or",
+  "date": "2026-12-01",
+  "id": "d80b6b793676",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/roscan-secures-exploitation-permit-for-mali-gold-project-2026-12-01",
+  "title": "Roscan secures exploitation permit for Mali gold project",
+  "desc": "Mali's Council of Ministers has approved the granting of a large-scale exploitation permit for Canadian gold exploration and development company Roscan Gold's Kandiolé project. “The approval of the mining permit is a transformational milestone for Roscan and significantly de-risks Kandiolé as we transition from exploration toward development. Following the completion of our positive preliminary ec",
+  "date": "2026-12-01",
+  "id": "57f9b0ce1598",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/thor-explorations-signs-mining-pact-for-senegalese-gold-project-2026-12-01",
+  "title": "Thor Explorations signs mining pact for Senegalese gold project",
+  "desc": "TSX-V-listed gold mining and exploration company Thor Explorations has announced the signing of the mining convention for the Douta gold project, in Senegal, together with the board’s approval of the final investment decision (FID) for the development of this project. A signing ceremony was recently held in the Kédougou region of southeastern Senegal, where President Bassirou Diomaye Faye laid the",
+  "date": "2026-12-01",
+  "id": "5290ec5a24b9",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/kefi-announces-initiatives-to-strengthen-ethiopia-gold-project-2026-12-01",
+  "title": "Kefi announces initiatives to strengthen Ethiopia gold project",
+  "desc": "Aim-listed Kefi Gold and Copper has announced a comprehensive package of initiatives to further strengthen the Tulu Kapi gold project, in Ethiopia, following a review and reset of the development programme. Kefi says the programme preserves the international expertise introduced to the project while simplifying and strengthening local stakeholder alignment and project execution.",
+  "date": "2026-12-01",
+  "id": "6e0b7c97c7ee",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/copper-price-bounces-after-worst-monthly-loss-15-years-stocks-gain",
+  "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain",
+  "desc": "High inventories remain a headwind for prices, while tight availability in China continues to provide support.Copper prices rose on Tuesday after tumbling 15% in November, their steepest monthly decline in 15 years, as improving sentiment in technology stocks offset pressure from a stronger dollar and rising inventories.Benchmark three-month copper on the London Metal Exchange was up 1.4% at $12,2",
+  "date": "2026-12-01",
+  "id": "da3aa7d990f4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street",
+  "title": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold prices were lower and silver prices were modestly higher in late U.S. trading Tuesday, as a stronger dollar and rising Treasury yields pressured bullion despite escalating tensions in the Strait of Hormuz and another technology-led rally on Wall Street. Gold surrendered its early advance and retreated toward $3,600.00 an ounce after stronger U.S. manufacturing and labo",
+  "date": "2026-12-01",
+  "id": "2163852d973e",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/gold-tokenization-providing-lifeline-precious-metal-institutional-demand",
+  "title": "Gold tokenization is providing a lifeline to the precious metal as institutional demand builds – Gold Token CEO",
+  "desc": "(Kitco News) - Although gold continues to struggle in an environment of rising interest rates and higher opportunity costs, the precious metal’s long-term value could increasingly be defined not by its price but by what investors can do with it.The growing acceptance of the tokenized gold market comes as Gold Token SA marks the first anniversary of its acquisition by global precious metals company",
+  "date": "2026-12-01",
+  "id": "49743f99869e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/golds-disappointing-year-prompts-ubs-cut-year-end-price-forecast-4250oz",
+  "title": "Gold’s ‘disappointing year’ prompts UBS to cut year-end price forecast to $4,250/oz",
+  "desc": "(Kitco News) – Gold’s ongoing underperformance since February has prompted UBS to lower its year-end price forecast and its projected average price for 2027, though its end-2027 target remains unchanged.The Swiss banking giant lowered its 2026 year-end price target from $4,500 per ounce down to $4,250, while also trimming its forecasted 2027 average by 4%, from $4,800 per ounce to $4,600.The yello",
+  "date": "2026-12-01",
+  "id": "8197bfb01cd1",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/gold-price-hit-more-selling-pressure-rise-job-openings-support-rate-hikes",
+  "title": "Gold price hit with more selling pressure as rise in job openings support rate hikes",
+  "desc": "(Kitco News) -Continued resilience in the U.S. labor market, as the number of available jobs rises more than expected, is taking its toll on the gold market, with prices continuing to test support near $3,600 an ounce.October job openings—a measure of labor demand—rose to 7.74 million, up sharply from 7.54 million reported in September, according to the Labor Department’s monthly Job Openings and ",
+  "date": "2026-12-01",
+  "id": "75a3f2be3820",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/gold-price-turns-negative-after-ism-manufacturing-pmi-dips-554-prices",
+  "title": "Gold price turns negative after ISM Manufacturing PMI dips to 55.4, prices moderate",
+  "desc": "(Kitco News) - Gold sold off sharply after the latest data showed the U.S. manufacturing sector as a whole performing above expectations last month, while prices moderated from October’s highs.The Institute for Supply Management (ISM) announced on Tuesday that its Manufacturing Purchasing Managers Index dipped slightly to 55.4 in November, after posting a reading of 55.5 in October. The headline n",
+  "date": "2026-12-01",
+  "id": "dee51d0afca0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am",
+  "title": "Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were higher in early U.S. trading Tuesday, as a softer dollar, renewed geopolitical concerns in the Middle East and improving global equity sentiment supported precious metals ahead of key U.S. manufacturing and employment data. Gold recovered above $3,650.00 an ounce after failing to sustain an overnight rally during Monday's session, while silver po",
+  "date": "2026-12-01",
+  "id": "e64fc8d6ebbf",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/novelis-in-hyundai-recycled-aluminium-sheet-supply",
+  "title": "Novelis in Hyundai recycled aluminium sheet supply",
+  "desc": "Novelis has supplied aluminium sheet containing approximately 75% recycled content for the inner and outer hood panels of Hyundai's Study Car 2.0.",
+  "date": "2026-12-01",
+  "id": "732005190b7f",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/hindalco-outlines-11-billion-expansion-plan",
+  "title": "Hindalco outlines $11 billion expansion plan",
+  "desc": "Satish Pai, Managing Director at Hindalco Industries, said the company would invest 1 lakh crore (USD ~ 11 billion) in expansion projects in India.",
+  "date": "2026-12-01",
+  "id": "5877512400ab",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/egas-al-taweelah-smelter-restoration-reaches-75",
+  "title": "EGA’s Al Taweelah smelter restoration reaches 75%",
+  "desc": "Emirates Global Aluminium (EGA) said the restoration of Al Taweelah smelter has reached 75% completion, with potline 1 the first to be fully restarted .",
+  "date": "2026-12-01",
+  "id": "20d355c8400b",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-02"
+ },
+ {
   "site": "Mining Weekly",
   "url": "https://www.miningweekly.com/article/golds-bullish-outlook-remains-bright-but-rebound-likely-to-be-slow-2026-11-30",
   "title": "Gold's bullish outlook remains bright, but rebound likely to be slow",
