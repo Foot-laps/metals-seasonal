@@ -1,5 +1,78 @@
 [
  {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/northern-star-says-no-view-yet-on-gold-fields-revised-256bn-offer-2026-12-03",
+  "title": "Northern Star says no view yet on Gold Fields' revised $25.6bn offer",
+  "desc": "Northern Star Resources said on Thursday it was still weighing Gold Fields' revised A$38.5-billion ($25.6-billion) takeover bid, bowing to investor pressure, as buyout activity in Australia's resources sector heats up. Australia's top gold producer said its board will take time to consider the revised proposal to determine if it is in the best interests of the company and its shareholders, and whe",
+  "date": "2026-12-03",
+  "id": "5c3b5ece4db4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
+  "title": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
+  "desc": "Australia's BHP and Canada's Lundin Mining approved an $8.7-billion investment, around 23% higher than a previous estimate, to develop the first stage of the Vicuña copper-gold project in Argentina, the companies said on Thursday. The project's estimated cost increased from $7.1-billion in a preliminary 2026 assessment as the design matured, reflecting inflation, additional engineering work, updat",
+  "date": "2026-12-03",
+  "id": "a454f6815156",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03",
+  "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+  "desc": "Indonesia has recently discovered new rare earth deposits worth more than $200-billion, President Prabowo Subianto said on Thursday. Commodities powerhouse Indonesia is a major exporter of minerals such as nickel and copper, but only a minor producer of rare earths as a by-product.",
+  "date": "2026-12-03",
+  "id": "a2e39dd8d42a",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/indian-lenders-seek-rbi-relief-as-gold-price-slump-strains-borrowers-sources-say-2026-12-03",
+  "title": "Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
+  "desc": "Indian lenders are seeking regulatory relief after a plunge in gold prices pushed some loans beyond prescribed loan-to-value (LTV) limits, forcing borrowers to meet margin calls or risk losing pledged gold, two sources familiar with the matter said. Prices have declined nearly 18% in dollar terms since September in the world's second-largest gold consumer, where households are estimated to hold as",
+  "date": "2026-12-03",
+  "id": "f9eb96d8be42",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/chile-regulator-orders-anglo-american-to-curb-los-bronces-discharges-summons-executives-2026-12-03",
+  "title": "Chile regulator orders Anglo American to curb Los Bronces discharges, summons executives",
+  "desc": "Chile's environmental regulator on Wednesday ordered Anglo American to immediately reduce discharges from its Los Bronces copper mine into a nearby river and carry out daily water-quality testing. The regulator also summoned three company executives to testify on Thursday after two incidents in a week at the mine, including a November 25 power outage and the release of treated water during heavy s",
+  "date": "2026-12-03",
+  "id": "4c24925e7e38",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/aurubis-hamburg-copper-smelter-to-shut-for-50-day-maintenance-in-mid-2027-2026-12-03",
+  "title": "Aurubis' Hamburg copper smelter to shut for 50-day maintenance in mid-2027",
+  "desc": "German copper producer Aurubis on Wednesday said its Hamburg smelter would close for around 50 days of scheduled maintenance in mid-2027. The company flagged a €34-million ($37-million) impact on earnings in the 2026-27 fiscal year that began in October.",
+  "date": "2026-12-03",
+  "id": "c2e8d0048b37",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/web/dangote-sees-15-billion-mining-foray-with-copper-bauxite-focus/",
   "title": "Dangote sees $15 billion mining foray with copper, bauxite focus",
@@ -11,6 +84,441 @@
    "铝"
   ],
   "fetched": "2026-12-02"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/us-copper-imports-plunge-as-trade-flows-shift-toward-china/",
+  "title": "US copper imports plunge as trade flows shift toward China",
+  "desc": "The prospect of US tariffs on refined copper has fueled a massive buildup of inventories, with an estimated 2 million tons of metal accumulating in the country.",
+  "date": "2026-12-02",
+  "id": "36bc25ba5d02",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/japanese-copper-smelters-eyeing-2027-tc-rcs-without-being-tied-to-chinas-benchmark/",
+  "title": "Japanese copper smelters eyeing 2027 TC/RCs without being tied to China’s benchmark",
+  "desc": "Japan has conducted its own negotiations and secured better terms than China's benchmarks over the past two years.",
+  "date": "2026-12-02",
+  "id": "ad25b10c41e0",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/aurubis-hamburg-copper-smelter-to-shut-for-50-day-maintenance-in-mid-2027/",
+  "title": "Aurubis’ Hamburg copper smelter to shut for 50-day maintenance in mid-2027",
+  "desc": "The Hamburg plant would have produced almost 55,000 tons of refined copper if operating at full capacity in that period.",
+  "date": "2026-12-02",
+  "id": "c91a17bc3f1d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-extends-rebound-but-investors-remain-wary/",
+  "title": "Copper price extends rebound, but investors remain wary",
+  "desc": "Many investors had been bullish that AI data centres would provide a new source of demand for the metal used in power and construction.",
+  "date": "2026-12-02",
+  "id": "776cbd0cde68",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/putin-launches-new-arctic-platinum-group-metals-project-after-sanctions-delays/",
+  "title": "Putin launches new Arctic platinum group metals project after sanctions delays",
+  "desc": "The first phase of the project is to help produce 250,000 metric tons of copper and nickel concentrates.",
+  "date": "2026-12-02",
+  "id": "e9d4a69ee6e2",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway/",
+  "title": "ACG closes $220 million acquisition of Blue Moon Norway",
+  "desc": "ACG has added another major copper project to its portfolio, expecting to produce 50,000 tonnes of copper equivalent by 2029.",
+  "date": "2026-12-02",
+  "id": "9abbbc2d525a",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-fields-turns-up-heat-on-northern-star-with-28-billion-bid/",
+  "title": "Gold Fields turns up heat on Northern Star with $28 billion bid",
+  "desc": "CEO Mike Fraser is betting a sweeter cash offer will sway investors and pave the way for the world’s No. 2 gold producer.",
+  "date": "2026-12-02",
+  "id": "a0fec5d7a6af",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/northern-star-says-no-view-yet-on-gold-fields-revised-25-billion-offer/",
+  "title": "Northern Star says no view yet on Gold Fields’ revised $25.5 billion offer",
+  "desc": "Northern Star rejected Gold Fields' initial unsolicited A$38.7 billion takeover proposal in September.",
+  "date": "2026-12-02",
+  "id": "39e784a5dd48",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-gains-as-soft-jobs-data-eases-higher-for-longer-rates-outlook/",
+  "title": "Gold price gains as soft jobs data eases higher-for-longer rates outlook",
+  "desc": "Economists say the Fed is expected to raise its key interest rate in December and again in the first quarter of 2027.",
+  "date": "2026-12-02",
+  "id": "a30a16c9c271",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/south-africa-mine-deaths-reach-highest-in-five-years-testing-industry-safety-record/",
+  "title": "South Africa mine deaths reach highest in five years, testing industry safety record",
+  "desc": "This year's deaths have been caused by 55 accidents, with gold and platinum operations hit the hardest.",
+  "date": "2026-12-02",
+  "id": "cb1383d02ca5",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine/",
+  "title": "Endeavour hits gold jackpot at Senegal’s biggest mine",
+  "desc": "A 2 million-ounce gold find boosts resources by 39%, potentially increasing production and extending Sabodala-Massawa's mine life.",
+  "date": "2026-12-02",
+  "id": "4a8ce1523e4c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/capricorn-lifts-mt-gibson-underground-gold-resource/",
+  "title": "Capricorn lifts Mt Gibson underground gold resource",
+  "desc": "Mt Gibson produced about 868,000 oz. gold between 1986 and 1999, and Capricorn acquired it in July 2021.",
+  "date": "2026-12-02",
+  "id": "0ba130493f73",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/gold-fields-adds-cash-to-northern-star-proposal/1003898537/",
+  "title": "Gold Fields adds cash to Northern Star proposal",
+  "desc": "CEO Mike Fraser is betting a sweeter cash offer will sway investors and pave the way for the world’s No. 2 gold producer.",
+  "date": "2026-12-02",
+  "id": "a61c5c5f5311",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/capricorn-lifts-mt-gibson-underground-gold-resource/1003898533/",
+  "title": "Capricorn lifts Mt Gibson underground gold resource",
+  "desc": "Capricorn Metals (ASX: CMM) has more than doubled the underground gold resource at its Mt Gibson project in Western Australia, strengthening the case for a...",
+  "date": "2026-12-02",
+  "id": "2bb0410b2753",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/endeavour-outlines-2m-oz-gold-resource-in-senegal/1003898547/",
+  "title": "Endeavour outlines 2M oz. gold resource in Senegal",
+  "desc": "Endeavour Mining (LSE, TSX: EDV) could increase production and extend the life of its Sabodala-Massawa gold mine in Senegal after outlining one of its largest maiden...",
+  "date": "2026-12-02",
+  "id": "6afd11cfa2d4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/acg-closes-220m-deal-for-norwegian-copper-assets/1003898567/",
+  "title": "ACG closes $220M deal for Norwegian copper assets",
+  "desc": "ACG Metals (LSE: ACG) has completed its $220 million (C$314 million) all-share acquisition of Blue Moon Metals’ (TSXV: MOON; Nasdaq: BMM) Norwegian assets, securing a...",
+  "date": "2026-12-02",
+  "id": "74343c17ceb4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/editorial-make-the-revival-last/1003898522/",
+  "title": "Editorial: Make the revival last",
+  "desc": "Mining ends 2026 with high gold revenues, new mines and more government backing. Prices may not rise next year for every metal, as our forecasts...",
+  "date": "2026-12-02",
+  "id": "a4ee42eaf507",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/gold-fields-ups-takeover-offer-for-northern-star-by-a36-billion-2026-12-02",
+  "title": "Gold Fields ups takeover offer for Northern Star by A$3.6-billion",
+  "desc": "South African miner Gold Fields has submitted a higher takeover offer for Australian gold producer Northern Star, having increased its offer by A$2.50 apiece, or by A$3.6-billion. Under the improved proposal, which represents a 10.3% increase to the current implied value of the original proposal and a 34.5% increase in the cash consideration component, Northern Star’s shareholders would receive 0.",
+  "date": "2026-12-02",
+  "id": "8015f4a31b5d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/novagold-turns-focus-to-donlin-gold-bfs-after-consolidation-listing-and-leadership-changes-2026-12-02",
+  "title": "NovaGold turns focus to Donlin Gold BFS after consolidation, listing and leadership changes",
+  "desc": "NYSE-listed NovaGold Corporation has completed the transformative transaction which saw it acquiring a 40% interest in Donlin Gold, which is expected to be America's largest single gold mine once built. Consolidating 100% ownership of Donlin Gold is expected to enhance NovaGold's shareholder exposure to the asset's large-scale, high-grade resource base and extensive exploration potential in a safe",
+  "date": "2026-12-02",
+  "id": "4b3d20962549",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/equinox-reappoints-former-independent-director-curran-2026-12-02",
+  "title": "Equinox reappoints former independent director Curran",
+  "desc": "TSX- and NYSE-listed Equinox Gold Corporation has reappointed Trudy Curran as an independent nonexecutive director of the board effective December 1, having served in this same position from May 2024 to July 2026. She has experience in capital markets, mergers and acquisitions, corporate strategy, governance and human resources across a range of extractive industries.",
+  "date": "2026-12-02",
+  "id": "932cd65a02d3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/evolve-finalises-five-royalty-acquisitions-in-qubec-new-brunswick-2026-12-02",
+  "title": "Evolve finalises five royalty acquisitions in Québec, New Brunswick",
+  "desc": "Canada-listed Evolve Royalties has finalised the acquisition of five royalty interests in Québec and New Brunswick, including a 1.5% net smelter return (NSR) royalty on Osisko Metals' Gaspé copper project. The other royalties include a 2% NSR on Osisko Critical Minerals' Red Brook mine and a 2% NSR on Kinross Gold's William Brook mine. Other guaranteed minimum royalties agreements are in place for",
+  "date": "2026-12-02",
+  "id": "27cf1cf2ce53",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/generation-mining-confirms-backing-of-canada-infrastructure-bank-as-it-concludes-marathon-funding-package-2026-12-02",
+  "title": "Generation Mining confirms backing of Canada Infrastructure Bank as it concludes Marathon funding package",
+  "desc": "Having secured the backing of Canada Infrastructure Bank (CIB) through a $50-million convertible note investment and $200-million in subordinated debt facilities, together with prior financial endeavours, TSX-listed Generation Mining is now fully funded to advance the Marathon copper/palladium project to production. For CIB, the financing will help secure a domestic supply of palladium and copper,",
+  "date": "2026-12-02",
+  "id": "4f07afc4f97d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/oman-weighs-return-to-copper-smelting-after-long-absence-officials-say-2026-12-02",
+  "title": "Oman weighs return to copper smelting after long absence, officials say",
+  "desc": "Oman is considering building a copper smelter with a foreign investor to process rising domestic copper concentrate output locally, rather than relying primarily on exports, government officials told Reuters on Tuesday. The Gulf state is seeking to revive a processing industry that disappeared after local ore resources feeding the Oman Mining Co smelter near the port of Sohar were depleted in the ",
+  "date": "2026-12-02",
+  "id": "e202a6919203",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/putin-launches-new-arctic-platinum-group-metals-project-after",
+  "title": "Putin launches new Arctic platinum group metals project after sanctions delays",
+  "desc": "Russian President Vladimir Putin on Wednesday launched via video link the first phase of Russian Platinum’s Arctic Chernogorskoye platinum group metals project, whose start was delayed for several years as Western sanctions hampered access to equipment.The first phase of the project is designed to process 7-9 million metric tons of ore annually, producing 250,000 metric tons of copper and nickel c",
+  "date": "2026-12-02",
+  "id": "0f36e11b6d2f",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/copper-price-extends-rebound-investors-remain-wary",
+  "title": "Copper price extends rebound, but investors remain wary",
+  "desc": "Copper prices extended their recovery on Wednesday, helped by demand in top metals consumer China and more stable equities markets, but lingering investor caution kept gains in check.Benchmark three-month copper on the London Metal Exchange was up 0.9% at $12,378.50 a metric ton as of 1700 GMT. It earlier rose as much as 1.6% to $12,461.50 after gaining 1.4% in the previous session.LME copper hit ",
+  "date": "2026-12-02",
+  "id": "2ac6cd35060d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
+  "title": "Gold gains $54, silver jumps over 3% despite rising yields, hawkish Fed expectations - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Wednesday, extending their recovery from November's steep losses despite a comparatively firm dollar, rising Treasury yields and expectations for another Federal Reserve interest rate increase next week. Gold climbed above $3,650.00 an ounce, while silver outperformed as renewed buying interest and a declining ",
+  "date": "2026-12-02",
+  "id": "9cc89af75987",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/we-havent-found-bottom-banyans-tara-christie-says-years-drilling-isnt",
+  "title": "‘We haven't found the bottom': Banyan's Tara Christie says this year's drilling isn't in AurMac's C$3.3 billion study yet",
+  "desc": "She learned mining on her family's Klondike gold claims. Now she has a 27-year mine plan in Yukon, and a full year of drilling that hasn't been counted.(Kitco News) - Tara Christie was driving a bulldozer on her family's Klondike gold claims at age 8. This week, the company she runs put a C$3.3 billion value on a gold project of a very different size, and she says that number is only where the sto",
+  "date": "2026-12-02",
+  "id": "7b0128d5708c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/gold-slides-market-liquidity-evaporates-us-and-china-currency-debasement",
+  "title": "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott’s Paul Wong",
+  "desc": "(Kitco News) – Gold prices are sliding in the near term as liquidity drains out of not just precious metals, but the entire market, but the inevitable currency debasement that is the only viable solution to the sovereign debt crisis will set gold on the same trajectory they saw in the 1970s, according to Paul Wong, managing partner and market strategist at Sprott Inc.“I think the overall story is ",
+  "date": "2026-12-02",
+  "id": "d303ea4d6b76",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/gold-risks-falling-low-3000s-hawkish-fed-fuels-us-dollar-rally-analysts",
+  "title": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts",
+  "desc": "(Kitco News) - The gold market continues to hold critical support above $3,600 an ounce, but it has been unable to attract consistent bullish momentum, and some analysts are warning investors that the precious metal could struggle in the final month of 2026 and early in the new year.Alex Kuptsikevich, Chief Market Analyst at FxPro, noted in a report Wednesday that gold’s monthly decline in Novembe",
+  "date": "2026-12-02",
+  "id": "bcd9af44c9af",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/gold-rallies-toward-3700-silver-surges-us-private-hiring-remains-subdued",
+  "title": "Gold rallies toward $3,700, silver surges as U.S. private hiring remains subdued - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in early U.S. trading Wednesday, as renewed bargain hunting, continuing geopolitical tensions in the Middle East and modest U.S. private-sector hiring supported precious metals despite elevated Treasury yields and a firm dollar. Gold approached $3,700.00 an ounce after reversing Tuesday's decline, while silver recorded stronger gai",
+  "date": "2026-12-02",
+  "id": "e68ab5cc93fd",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november",
+  "title": "Gold prices trading near session highs as ADP says 76k jobs created in November",
+  "desc": "(Kitco News) - The gold market is catching a solid bid, trading near session highs as the U.S. labor market shows signs of cooling, with the private sector creating slightly fewer jobs than expected last month.Private payrolls processor ADP said Wednesday that 76,000 jobs were created in November. The data slightly missed expectations, as consensus estimates had forecast a gain of 80,000 jobs.Mean",
+  "date": "2026-12-02",
+  "id": "530df70d2eaf",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-investor-index/gold-price-crash-demand-120220261",
+  "title": "Private Investors Reload Gold Holdings as Prices Crash | Gold News",
+  "desc": "Gold's steepest price crash since 2013 has this time seen private investor demand jump, not rush for the exits, reversing their 2025 profit-taking >>",
+  "date": "2026-12-02",
+  "id": "2d20fc940274",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/saudi-arabia-aluminium-plan-moves-closer",
+  "title": "Saudi Arabia aluminium plan moves closer",
+  "desc": "Saudi Arabia's Public Investment Fund (PIF) has acquired a 25% stake in Red Sea Aluminium Industrial (RSA).",
+  "date": "2026-12-02",
+  "id": "ca429485b2ec",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/rio-tinto-orders-5-million-bauxite-pilot",
+  "title": "Rio Tinto orders $5 million bauxite pilot",
+  "desc": "Rio Tinto has placed a $5 million order to deep-tech company MWCC to build and test a microwave bauxite-processing pilot in Osaka, Japan.",
+  "date": "2026-12-02",
+  "id": "763543850a0c",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/hindalco-reports-global-aluminium-market-deficit",
+  "title": "Hindalco reports global aluminium market deficit",
+  "desc": "Hindalco Industries estimated a global aluminium market deficit of 0.8 million tons for 2026 during its Q2 FY27 Earnings Call.",
+  "date": "2026-12-02",
+  "id": "17816779cba1",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-03"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/rhi-magnesita-plans-to-acquire-vesuvius",
+  "title": "RHI Magnesita plans to acquire Vesuvius",
+  "desc": "Refractory products manufacturer RHI Magnesita has agreed to cash and share acquisition of metal flow engineering company Vesuvius.",
+  "date": "2026-12-02",
+  "id": "821af8a2d8cc",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-03"
  },
  {
   "site": "Mining.com",
