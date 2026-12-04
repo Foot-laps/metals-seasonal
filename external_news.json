@@ -1,5 +1,92 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats/",
+  "title": "Why BHP is investing in copper smelting as the West retreats",
+  "desc": "World's biggest listed miner is betting billions on a remote corner of South Australia's Outback.",
+  "date": "2026-12-04",
+  "id": "a330682e3df8",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/copper-smelters-encouraged-to-deal-directly-with-miners-at-rare-meeting-2026-12-04",
+  "title": "Copper smelters encouraged to deal directly with miners at rare meeting",
+  "desc": "Copper smelters were encouraged at a rare closed-door meeting of industry leaders in Shanghai last month to engage with miners directly in order to reduce volatility in the ore market, a presentation reviewed by Reuters showed. The presentation was made at an unusual gathering of international smelters on November 19, which included representatives from producers in China, Japan, Europe and South ",
+  "date": "2026-12-04",
+  "id": "2cd2440cfe21",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/price-volatility-boosts-perth-mint-gold-silver-sales-in-november-2026-12-04",
+  "title": "Price volatility boosts Perth Mint gold, silver sales in November",
+  "desc": "Perth Mint's November gold product sales climbed to their highest level in more than a year, while silver sales also gained momentum, the refiner said on Friday, as price volatility encouraged buying interest. Western Australian state-owned Perth Mint is the world's leading producer of newly mined gold and Australia's largest refiner by volume, according to its website.",
+  "date": "2026-12-04",
+  "id": "195ae2abd5e4",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats-2026-12-04",
+  "title": "Why BHP is investing in copper smelting as the West retreats",
+  "desc": "BHP, the world's biggest listed miner, is betting billions on a remote corner of South Australia's Outback, aiming to double copper production by linking satellite mines with an expanded smelter, even as rival smelters in the West close. In the past 15 years, it has twice shelved plans to expand South Australia's rich but complex Olympic Dam mine, citing commodity downturns and high costs.",
+  "date": "2026-12-04",
+  "id": "15572a79dcd3",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners-2026-12-04",
+  "title": "Southern Copper says Peru's Los Chancas start hinges on removal of illegal miners",
+  "desc": "Southern Copper's long-delayed Los Chancas project in Peru cannot move into construction until illegal miners occupying part of the deposit are removed, an executive said, clouding the timeline for the $2.6-billion copper development. Raul Jacob, the company's chief financial officer, said in an interview late Wednesday that about 250 illegal miners are operating inside the Los Chancas concession ",
+  "date": "2026-12-04",
+  "id": "685d2630ea1e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/el-dorado-monserrat-goldsilver-project-argentina-2026-12-04",
+  "title": "El Dorado Monserrat gold/silver project, Argentina",
+  "desc": "A preliminary economic assessment has proposed conventional truck-and-shovel openpit mining and heap leaching at the Main Veins and La Herradura deposits at the El Dorado Monserrat project.",
+  "date": "2026-12-04",
+  "id": "3da9a6d6d248",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/curipamba-el-domo-coppergold-project-ecuador-update-2026-12-04",
+  "title": "Curipamba-El Domo copper/gold project, Ecuador – update",
+  "desc": "The project entails the development of a conventional truck-and-shovel openpit operation feeding a 666 000 t/y processing plant.",
+  "date": "2026-12-04",
+  "id": "73d767720764",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
   "site": "Mining Weekly",
   "url": "https://www.miningweekly.com/article/northern-star-says-no-view-yet-on-gold-fields-revised-256bn-offer-2026-12-03",
   "title": "Northern Star says no view yet on Gold Fields' revised $25.6bn offer",
@@ -71,6 +158,360 @@
    "铜"
   ],
   "fetched": "2026-12-03"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-smelters-encouraged-to-deal-directly-with-miners-at-rare-meeting/",
+  "title": "Copper smelters encouraged to deal directly with miners at rare meeting",
+  "desc": "Some smelters have only managed to break even this year thanks to soaring prices for their byproducts.",
+  "date": "2026-12-03",
+  "id": "54ac78a8f6f3",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/alaska-judge-upholds-us-environmental-protection-agencys-pebble-mine-veto/",
+  "title": "Alaska judge upholds US Environmental Protection Agency’s Pebble mine veto",
+  "desc": "For more than two decades, the miner has been looking to develop the project, touted as one of the world’s largest copper-gold-molybdenum resources.",
+  "date": "2026-12-03",
+  "id": "b9141eca065e",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners/",
+  "title": "Southern Copper says Peru’s Los Chancas start hinges on removal of illegal miners",
+  "desc": "Illegal miners occupying part of the deposit cloud the timeline for the $2.6 billion copper development.",
+  "date": "2026-12-03",
+  "id": "196ed63eb7e7",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/breton-tech-partners-with-eastern-resources-management-group-for-mozambique-projects/",
+  "title": "Breton Tech partners with Eastern Resources Management Group for Mozambique projects",
+  "desc": "The target is a large-scale gold mine with daily mining and processing capacity of more than 20,000 tons.",
+  "date": "2026-12-03",
+  "id": "3f29fffc0f87",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/mali-gold-output-rises-over-12-in-third-quarter-mines-ministry-data-shows/",
+  "title": "Mali gold output rises over 12% in third quarter, mines ministry data shows",
+  "desc": "The increase comes after a difficult 2025, marked by tensions between the West African state and international companies.",
+  "date": "2026-12-03",
+  "id": "cca1c75c18e3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-price-gains-as-crypto-rout-shakes-faith-in-digital-assets/",
+  "title": "Gold price gains as crypto rout shakes faith in digital assets",
+  "desc": "Weak US employment data and falling oil prices lift bullion as quantum computing risks put digital asset security in focus.",
+  "date": "2026-12-03",
+  "id": "b01a06c963c0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/troilus-lines-up-455m-fleet-for-gold-copper-mine/1003898600/",
+  "title": "Troilus lines up $455M fleet for gold-copper mine",
+  "desc": "Developer Troilus Mining (TSX: TLG; US-OTC: CHXMF) unveiled plans to spend $455 million (US$318 million) on a mining fleet for its namesake gold-copper project in...",
+  "date": "2026-12-03",
+  "id": "d5a8f6b95f29",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/treasure-hunt/treasure-hunt-timmins-the-gold-rush-that-built-a-city-and-the-new-treasure-beneath-its-feet/1003898586/",
+  "title": "Treasure Hunt – Timmins: The gold rush that built a city and the new treasure beneath its feet",
+  "desc": "View the Video Clues: English Video or French video. View the French Translation How a stumble in the northern wilderness sparked one of the greatest...",
+  "date": "2026-12-03",
+  "id": "d627963f94a4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/mackay-extends-nevada-gold-zone-with-120-metre-hit/1003898618/",
+  "title": "Mackay extends Nevada gold zone with 120-metre hit",
+  "desc": "Mackay Gold & Silver (TSXV: MACK; US-OTC: MKGSF) cut 120.4 metres grading 1.44 grams gold per tonne in drilling that extended the Occidental South zone...",
+  "date": "2026-12-03",
+  "id": "539833f0cb31",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/red-metal-surplus-masks-a-fight-for-supply/1003898574/",
+  "title": "Red metal surplus masks a fight for supply",
+  "desc": "Copper enters 2027 with forecasts of a larger global surplus and persistent shortages in the places consumers need metal. The outcome depends as much on...",
+  "date": "2026-12-03",
+  "id": "ac530afe6e6d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/exploration/aya-hits-high-grade-silver-at-zgounder-in-morocco/1003898608/",
+  "title": "Aya hits high-grade silver at Zgounder in Morocco",
+  "desc": "Aya Gold & Silver (TSX, Nasdaq: AYA) cut high-grade silver beneath the open pit and elsewhere at its Zgounder mine in Morocco, strengthening the case...",
+  "date": "2026-12-03",
+  "id": "956f68c41f03",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/podcast-gold-bull-market-will-be-pyrrhic-victory-ft-don-durrett/1003898511/",
+  "title": "Podcast: Gold bull market will be ‘Pyrrhic victory,’ ft Don Durrett",
+  "desc": "This week’s episode features Don Durrett, founder of GoldStockData.com, in conversation with host Adrian Pocobelli on the sidelines of the International Metals Symposium in London....",
+  "date": "2026-12-03",
+  "id": "0c97bc538a44",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/trafigura-bets-on-new-congo-gold-mine-in-region-battling-ebola-2026-12-03",
+  "title": "Trafigura bets on new Congo gold mine in region battling Ebola",
+  "desc": "Trafigura Group agreed to lend $120-million to develop the Democratic Republic of Congo’s first major commercial gold mine in more than a decade, expanding its push into precious metals. The commodity trading house is backing the Mongbwalu gold project under construction in northeastern Congo, people familiar with the matter said, asking not to be named discussing a transaction that hasn’t been ma",
+  "date": "2026-12-03",
+  "id": "6ba363087276",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/mali-gold-output-rises-over-12-in-third-quarter-mines-ministry-data-shows-2026-12-03",
+  "title": "Mali gold output rises over 12% in third quarter, mines ministry data shows",
+  "desc": "Mali's industrial gold production rose over 12% in the third quarter of 2026, slightly beating the government's forecast, data from the mines ministry showed. Mali is one of Africa's biggest gold producers and home to industrial mines operated by international companies including Barrick Mining, B2Gold, Allied Gold and Resolute Mining.",
+  "date": "2026-12-03",
+  "id": "56bda0e277a3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/second-drill-rig-starts-drilling-at-urus-zeb-nickel-project-2026-12-03",
+  "title": "Second drill rig starts drilling at URU's Zeb nickel project",
+  "desc": "A second diamond drill rig has started drilling at London-listed URU Metals' Zeb nickel project, in Limpopo, South Africa. Two rigs are now turning on the eight-hole, about 3 850 m Zone 2 nickel/copper/platinum group element programme, taking the company’s maiden mineral resource drilling to full capacity.",
+  "date": "2026-12-03",
+  "id": "229553272f5b",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/blasting-expert-bme-mining-canada-wins-three-year-supply-contract-for-vault-minerals-2026-12-03",
+  "title": "Blasting expert BME Mining Canada wins three-year supply contract for Vault Minerals",
+  "desc": "Equipment and services provider BME Mining Canada has secured a three-year contract to supply its Innovex emulsion explosives, and Axxis and Viperdet initiating systems to Vault Minerals' gold mining operation in Ontario. The contract strengthens BME's position in the Canadian mining market and highlights the value of combining proven blasting technologies with local manufacturing capabilities to ",
+  "date": "2026-12-03",
+  "id": "aa19a6482c3f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/indonesia-discovers-rare-earth-reserves-worth-over-200-billion",
+  "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+  "desc": "Indonesia has recently discovered new rare earth deposits worth more than $200 billion, President Prabowo Subianto said on Thursday.Commodities powerhouse Indonesia is a major exporter of minerals such as nickel and copper, but only a minor producer of rare earths as a by-product.“We have many important and strategic minerals and we keep finding day-by-day new reserves of significant minerals,” Pr",
+  "date": "2026-12-03",
+  "id": "fe4b72a9c10e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/chile-regulator-orders-anglo-american-curb-los-bronces-discharges",
+  "title": "Chile regulator orders Anglo American to curb Los Bronces discharges, summons executives",
+  "desc": "Chile’s environmental regulator on Wednesday ordered Anglo American (LON: AAL) to immediately reduce discharges from its Los Bronces copper mine into a nearby river and carry out daily water-quality testing.The regulator also summoned three company executives to testify on Thursday after two incidents in a week at the mine, including a November 25 power outage and the release of treated water duri",
+  "date": "2026-12-03",
+  "id": "882338a9b228",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-03/southern-copper-says-perus-los-chancas-start-hinges-removal-illegal",
+  "title": "Southern Copper says Peru’s Los Chancas start hinges on removal of illegal miners",
+  "desc": "Southern Copper’s (NYSE: SCCO) long-delayed Los Chancas project in Peru cannot move into construction until illegal miners occupying part of the deposit are removed, an executive said, clouding the timeline for the $2.6 billion copper development.Raul Jacob, the company’s chief financial officer, said in an interview late Wednesday that about 250 illegal miners are operating inside the Los Chancas",
+  "date": "2026-12-03",
+  "id": "b057ad28d8a5",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
+  "title": "Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Thursday, extending their recovery from November's losses as renewed investment demand, persistent Middle East shipping risks and mixed U.S. employment indicators supported precious metals ahead of Friday's November jobs report. Gold climbed above $3,700.00 an ounce, while silver outperformed as buying interest",
+  "date": "2026-12-03",
+  "id": "a8770144c0a0",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer",
+  "title": "Gold faces a challenging road back to $5,000 - BofA’s Michael Widmer",
+  "desc": "(Kitco News) - The gold market remains well supported by long-term bullish fundamentals; however, the precious metal still faces a challenging start to 2027 and investors will have to wait until the end of next year or even 2028 before prices return to $5,000 an ounce, according to Bank of America.During the bank’s 2027 metals and mining outlook presentation on Thursday, Michael Widmer, Head of Me",
+  "date": "2026-12-03",
+  "id": "684e402b4b38",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-financial-asset-not-monetary-talisman-central-bank-reserves-imf",
+  "title": "‘Gold is a financial asset, not a monetary talisman’ for central bank reserves – IMF",
+  "desc": "(Kitco News) – While gold can shield central banks from some of today’s economic risks, there are a number of misconceptions about bullion reserves gaining currency in the sovereign sphere, and the price of belief could prove very costly, according to a new analysis from the International Monetary Fund (IMF).“Since 2018, the value of central banks’ bullion has nearly quadrupled, mostly thanks to t",
+  "date": "2026-12-03",
+  "id": "ae9265ec0dc1",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/central-banks-buy-net-40t-gold-october-led-china-and-poland-russia-and",
+  "title": "Central banks buy net 40t of gold in October led by China and Poland, Russia and Kazakhstan top sellers",
+  "desc": "(Kitco News) – Central banks continued their recent streak of strong monthly gold purchases in October, with Poland and China once again leading all nations in total tonnage, while Bolivia, Turkey and Russia featured on the selling side, according to Marissa Salim, Senior Research Lead, APAC at the World Gold Council.“Central banks’ gold buying painted a robust picture this month, having bought 40",
+  "date": "2026-12-03",
+  "id": "60f25762d5d0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats",
+  "title": "Gold pushes above $3,750 as Bitcoin drops 11% on cybersecurity threats",
+  "desc": "(Kitco News) - The gold market has been thrown a new lifeline, but it comes at the expense of cryptocurrencies.Gold prices have pushed to a two-week high, climbing back above $3,750 an ounce, fueled by renewed safe-haven demand and a strong rotation out of Bitcoin. Spot gold last traded at $3,755.70 an ounce, up 2.5% on the day. Meanwhile, Bitcoin last traded at $53,469 a token, down more than 10%",
+  "date": "2026-12-03",
+  "id": "e1e59b230b0b",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november",
+  "title": "Gold rises to $3,765/oz after ISM Services PMI improves to 55.8 in November",
+  "desc": "(Kitco News) – Gold is continuing to rally after the latest data showed the U.S. service sector improving more than expected last month.The Institute for Supply Management (ISM) announced on Thursday morning that its Services Purchasing Managers Index came in at 55.8 in November, up from 54.5 in October. The data was better than expected, as economists were looking for a steady reading of 54.5. Re",
+  "date": "2026-12-03",
+  "id": "949e1d902322",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-surges-above-3750-silver-rallies-us-jobless-claims-fall-kitco-am",
+  "title": "Gold surges above $3,750, silver rallies as U.S. jobless claims fall - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in early U.S. trading Thursday, extending their recovery from November's losses as renewed investment demand supported precious metals despite elevated Treasury yields and a firm U.S. dollar. Gold climbed above $3,750.00 an ounce, while silver outperformed as buying interest strengthened across precious metals. The advance persiste",
+  "date": "2026-12-03",
+  "id": "757441f0d072",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-03/gold-prices-holding-gains-above-3700-even-us-jobless-claims-falls-fresh",
+  "title": "Gold prices holding gains above $3,700 even as U.S. jobless claims falls to fresh nearly 57-year low",
+  "desc": "(Kitco News) - The gold market is holding another critical support level even as the U.S. labor market continues to demonstrate resilience, with the number of American workers applying for first-time unemployment benefits falling to levels not consistently seen in nearly 60 years.Initial claims for state unemployment benefits dropped by 10,000 to a seasonally adjusted 181,000 for the week ending N",
+  "date": "2026-12-03",
+  "id": "b72cc247c3e0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-central-banks-etfs-120320261",
+  "title": "Gold Up $350 from ETF, Central Bank Sell-Off as Bitcoin Sinks | Gold News",
+  "desc": "Gold prices hit 2-week highs Thursday as Bitcoin sank on the NSA's crypto-security warning, adding $350 from last month's Turkey and gold ETF sell-off >>",
+  "date": "2026-12-03",
+  "id": "d0f22c642351",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october",
+  "title": "Central bank gold buying marches on in October",
+  "desc": "Central banks’ gold buying painted a robust picture this month, having bought 40t of gold in October. Central Asian countries had a divergence with Uzbekistan buying 7t while Kazakhstan sold 6t. A pool of small buyers also feature in October namely Georgia, Czech Republic, Malaysia and Jordan. Post by Marissa Salim",
+  "date": "2026-12-03",
+  "id": "7e313f873e1f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
  },
  {
   "site": "Mining.com",
@@ -1374,6 +1815,18 @@
   "fetched": "2026-12-01"
  },
  {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/history/inflation-dollar-prices-113020261",
+  "title": "Dollar Debasement | Gold News",
+  "desc": "Monetary inflation might not show up in the cost of living, but it matters to prices >>",
+  "date": "2026-11-30",
+  "id": "b180d2ea7ca0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/web/indian-recyclers-seek-zero-import-duty-on-aluminum-scrap-amid-eu-export-curbs/",
   "title": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs",
@@ -1384,6 +1837,18 @@
    "铝"
   ],
   "fetched": "2026-11-29"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/history/gold-harvard-rocks-mineral-112820261",
+  "title": "Make Rocks Great Again! | Gold News",
+  "desc": "The quiet collapse of mineral education in the USA shines through Harvard's new 'Origins of Gold' exhibition >>",
+  "date": "2026-11-28",
+  "id": "c13eba497834",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-04"
  },
  {
   "site": "Mining Weekly",
