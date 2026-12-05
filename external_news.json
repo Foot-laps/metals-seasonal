@@ -1,6 +1,18 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
+  "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
+  "desc": "Tudor Jones and Druckenmiller were out of copper stocks before the fall. The miners themselves are still signing off on multibillion-dollar projects, even as three months of selling wipe $617 billion off the industry's 50 biggest names.",
+  "date": "2026-12-05",
+  "id": "90432d7338f7",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-05"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/why-bhp-is-investing-in-copper-smelting-as-the-west-retreats/",
   "title": "Why BHP is investing in copper smelting as the West retreats",
   "desc": "World's biggest listed miner is betting billions on a remote corner of South Australia's Outback.",
@@ -429,6 +441,56 @@
    "铝"
   ],
   "fetched": "2026-12-04"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
+  "title": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
+  "desc": "(Kitco News) – Gold prices saw a volatile recovery this week as stronger U.S. economic data and expectations for another Federal Reserve rate hike initially pressured the precious metal before softer employment figures, renewed bargain-hunting, and safe-haven demand helped prices rebound sharply ahead of next week's Fed rate decision.Spot gold kicked off the week trading at $3,653.71 per ounce on ",
+  "date": "2026-12-04",
+  "id": "49614c1d7d70",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-05"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
+  "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were higher in late U.S. trading Friday, recovering from sharp overnight losses as unexpectedly weak U.S. employment data pressured Treasury yields and the dollar, encouraging renewed buying in precious metals. Gold approached $3,800.00 an ounce after falling below $3,650.00 earlier in the session, while silver recovered above $46.000 as the weaker em",
+  "date": "2026-12-04",
+  "id": "7818c02db453",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-05"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-04/physical-gold-cant-be-hacked",
+  "title": "Physical gold can’t be hacked",
+  "desc": "(Kitco News) - For years, Bitcoin has been touted as digital gold, a revolutionary asset that could eventually replace the precious metal as the ultimate store of value. However, this week, investors were reminded of one fundamental advantage that gold has over its digital competition: physical gold can't be hacked.Gold's rally back above $3,700 an ounce this week started after Bitcoin plunged rou",
+  "date": "2026-12-04",
+  "id": "da790c670ee2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-05"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
+  "title": "Gold’s recovery faces a critical test as the Fed and inflation take center stage",
+  "desc": "(Kitco News) - Precious metals investors are breathing a deeper sigh of relief ahead of the weekend as both gold and silver have added to last week’s gains, moving further away from their recent 15-month lows. While some analysts are optimistic that the precious metals have established long-term lows, there is still plenty of caution in the marketplace, as next week could set the tone for the rest",
+  "date": "2026-12-04",
+  "id": "a8c1feb6d1ef",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-05"
  },
  {
   "site": "Mining Weekly",
