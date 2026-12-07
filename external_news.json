@@ -1,5 +1,42 @@
 [
  {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/barrick-confirms-eight-fatalities-at-reko-diq-after-terrorist-attack-2026-12-07",
+  "title": "Barrick confirms eight fatalities at Reko Diq after terrorist attack",
+  "desc": "Global miner Barrick Mining Corporation on Saturday confirmed the death of four employees and four contractors following a terrorist attack at the Reko Diq copper and gold mine, in Pakistan's Chagai District. The company says it is working tirelessly with Pakistani authorities to secure all the remaining personnel of the mine and that injured colleagues are receiving medical care. All operations a",
+  "date": "2026-12-07",
+  "id": "ea4117bd8a2a",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-07"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/surbiton-flags-risk-of-lost-franking-credits-if-gold-fields-northern-star-deal-realises-2026-12-07",
+  "title": "Surbiton flags risk of lost franking credits if Gold Fields, Northern Star deal realises",
+  "desc": "Australian gold production amounted to 71 tonnes in the September quarter, which totaled six tonnes or 8% less than the June quarter. Melbourne-based gold specialist Surbiton Associates director Dr Sandra Close says this the country's latest quarterly output was worth A$13-billion at the current gold price.",
+  "date": "2026-12-07",
+  "id": "519452ea7965",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-07"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/ega-alumina-refinery-reaches-full-production",
+  "title": "EGA alumina refinery reaches full production",
+  "desc": "Emirates Global Aluminium has ramped to to full production at its Al Taweelah alumina refinery.",
+  "date": "2026-12-07",
+  "id": "a225df61d381",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-07"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
   "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
