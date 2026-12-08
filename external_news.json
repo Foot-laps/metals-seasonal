@@ -38,6 +38,348 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/us-backed-congo-copper-miner-chemaf-is-finalizing-gemcorp-loan/",
+  "title": "US-backed Congo copper miner Chemaf is finalizing Gemcorp loan",
+  "desc": "Chemaf expects to begin commissioning Mutoshi in February, ramping up toward annual output of 50,000 tons of copper and 16,000 tons of cobalt.",
+  "date": "2026-12-07",
+  "id": "005be28b3173",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/eldorado-gold-starts-copper-concentrate-shipments-from-skouries-mine-to-aurubis-smelter/",
+  "title": "Eldorado Gold starts copper concentrate shipments from Skouries mine to Aurubis smelter",
+  "desc": "Commencement of shipments brings Skouries concentrate into the European processing market.",
+  "date": "2026-12-07",
+  "id": "f7715c8fae5c",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/",
+  "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur",
+  "desc": "Misur could take full ownership of Lacsha, leaving the Canadian explorer with a permanent production royalty.",
+  "date": "2026-12-07",
+  "id": "7e708b8b40fa",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/",
+  "title": "Glencore trims copper outlook but eyes output rebound in 2027",
+  "desc": "The Swiss miner targets annual production of 1.6 million tonnes by 2035 as talks over a $9-billion Congo deal drag on.",
+  "date": "2026-12-07",
+  "id": "01148c9565db",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/china-set-to-become-third-largest-country-holder-of-official-gold-reserves/",
+  "title": "China set to become third-largest country holder of official gold reserves",
+  "desc": "Analysts expect China to continue accumulating gold and move further up the ranking.",
+  "date": "2026-12-07",
+  "id": "b200305f259f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-retreats-from-over-two-week-high-fed-rate-decision-in-focus/",
+  "title": "Gold price retreats from over two-week high; Fed rate decision in focus",
+  "desc": "Higher interest rates diminish gold's appeal by boosting returns on competing interest-bearing assets such as bonds.",
+  "date": "2026-12-07",
+  "id": "c37ff02c91e5",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/barricks-8b-south-america-gold-dream-faces-a-136m-final-chapter/",
+  "title": "Barrick’s $8 billion gold dream faces a $136 million final chapter",
+  "desc": "Chilean authorities have backed an 11-year restoration programme focused on recovering natural water flows in the Andean region.",
+  "date": "2026-12-07",
+  "id": "c40b7c6678b7",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/",
+  "title": "Barrick attack followed weeks of mounting threats to Pakistan miners",
+  "desc": "The deadly attack on Barrick Mining’s (TSX: ABX; NYSE: B) Reko Diq copper-gold project in Pakistan followed weeks of increasing violence against the mining industry,...",
+  "date": "2026-12-07",
+  "id": "b3d615ddad9f",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/dpm-outlines-946000-gold-oz-at-bulgaria-mine/1003898721/",
+  "title": "DPM outlines 946,000 gold oz. at Bulgaria mine",
+  "desc": "DPM Metals (TSX, ASX: DPM) has outlined nearly 1 million oz. of gold in a high-grade zone at its main Chelopech mine in Bulgaria, giving...",
+  "date": "2026-12-07",
+  "id": "efa8a5d1d710",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/australian-gold-output-falls-8-as-big-mines-falter/1003898708/",
+  "title": "Australian gold output falls 8% as big mines falter",
+  "desc": "Australian gold production fell 8% in the three months through September as lower output from some of the country’s largest mines outweighed a partial recovery...",
+  "date": "2026-12-07",
+  "id": "ec841b146675",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/goldsky-lifts-barseles-inferred-gold-ounces-by-52/1003898711/",
+  "title": "Goldsky lifts Barsele’s inferred gold ounces by 52%",
+  "desc": "Goldsky Resources (TSXV: GSKR; US-OTC: GSKRF) has increased inferred contained gold by 52% and indicated ounces by 11% at its Barsele project in northern Sweden,...",
+  "date": "2026-12-07",
+  "id": "cfa5a6b52072",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/glencore-flags-faster-copper-project-progress-lifts-trading-earnings-outlook-2026-12-07",
+  "title": "Glencore flags faster copper project progress, lifts trading earnings outlook",
+  "desc": "Glencore's copper growth projects are running ahead of schedule, the miner and commodity trader said on Monday, as it forecast annual growth in copper-equivalent production of about 6% through 2030. The company also raised its outlook for earnings from its commodity trading division to more than $5.5-billion in 2026.",
+  "date": "2026-12-07",
+  "id": "ffd32b71100d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/first-quantum-takes-steps-to-reopen-panama-mine-dogged-by-political-environmental-concerns-2026-12-07",
+  "title": "First Quantum takes steps to reopen Panama mine dogged by political, environmental concerns",
+  "desc": "Canadian miner First Quantum Minerals (FQM) has begun laying the groundwork for reopening its shuttered copper mine in Panama, sources familiar with the matter said, amid a lengthy political review process and persistent environmental opposition. FQM has relocated a small number of employees from its corporate office in London and its Zambia mines to Panama and has renewed discussions with politic",
+  "date": "2026-12-07",
+  "id": "c2847b5e99cb",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/china-set-to-become-third-largest-country-holder-of-official-gold-reserves-2026-12-07",
+  "title": "China set to become third-largest country holder of official gold reserves",
+  "desc": "China has likely overtaken France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF with larger holdings, after official data showed the People's Bank of China extended its bullion-buying streak in November. China's central bank has added gold to its reserves every month for more than two years, steadily diversifying its reserve assets and supporting sentiment",
+  "date": "2026-12-07",
+  "id": "43d670d9719a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/tk-accelis-in-talks-to-form-jv-for-european-steel-processing-ceo-says-2026-12-07",
+  "title": "tk accelis in talks to form JV for European steel processing, CEO says",
+  "desc": "German materials trader tk accelis is in talks with Thyssenkrupp Steel Europe to form a joint venture for its steel and aluminium processing business in Europe, the group's CE said on Monday. Ilse Henne, speaking after presenting full-year results, said the talks were aimed at \"finalising a joint venture later this year, under which Steel Europe will hold a 40% stake in our European service centre",
+  "date": "2026-12-07",
+  "id": "244ad695aa50",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/asset-manager-wisdomtree-launches-new-copper-focused-etf-2026-12-07",
+  "title": "Asset manager WisdomTree launches new copper-focused ETF",
+  "desc": "NYSE-listed global asset manager WisdomTree has launched the WisdomTree Efficient Copper Plus Copper Miners Fund (CPMN), which has also listed on Chicago's Cboe BZX Exchange, expanding the company's capital-efficient exchange-traded fund (ETF) lineup. The CPMN provides investors with exposure to both copper mining equities and copper future in a single strategy.",
+  "date": "2026-12-07",
+  "id": "833dd07360ac",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/burkina-faso-drops-international-mining-initiative-to-self-regulate-gold-sector-2026-12-07",
+  "title": "Burkina Faso drops international mining initiative to self-regulate gold sector",
+  "desc": "The government of Burkina Faso has withdrawn from the Extractive Industries Transparency Initiative (EITI), citing an ongoing institutional reorganisation aimed at strengthening national control over mining revenues and promoting transparency in line with its national priorities. Burkina Faso has used the EITI to share information with mining communities and quantify illicit financial flows in the",
+  "date": "2026-12-07",
+  "id": "dce568a1bf69",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/polish-billionaire-sebastian-kulczyk-doubles-down-on-namibia-gold-mine-bet-2026-12-07",
+  "title": "Polish billionaire Sebastian Kulczyk doubles down on Namibia gold mine bet",
+  "desc": "Polish-billionaire Sebastian Kulczyk expects gold output at his Namibian mine to rise by a third in the coming years, even as bullion heads for its worst annual loss in more than a decade. His investment firm Kulczyk Investments SA is putting $450-million into raising output at the Navachab mine, now the largest asset in its €4-billion ($4.3-billion) portfolio. The bet is that its rising productio",
+  "date": "2026-12-07",
+  "id": "043173bf034a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/xtract-progressing-morocco-antimony-zambia-coppersilver-projects-2026-12-07",
+  "title": "Xtract progressing Morocco antimony, Zambia copper/silver projects",
+  "desc": "Aim-listed Xtract Resources has provided a report of ongoing progress at the Amghas antimony project, in Morocco, undertaken by Wildstone – Xtract’s 80%-owned venture – and the Silverking copper/silver project, in Zambia, operated under a joint venture agreement with Oval Mining. Since its last update to shareholders in August, Xtract says the Amghas project has continued to be developed in line w",
+  "date": "2026-12-07",
+  "id": "e975db1eaaef",
+  "metals": [
+   "铜",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/glencore-on-track-to-deliver-on-guidance-2026-12-07",
+  "title": "Glencore on track to deliver on guidance",
+  "desc": "Diversified mining company Glencore is on track to deliver within initial guidance for the third successive year in financial year 2026, Glencore CEO Gary Nagle reported during the London-, Johannesburg- and Sydney Stock Exchange-listed diversified mining company’s Capital Markets Day on Monday, December 7 New four-year financial production guidance supports a roughly 6% compound annual copper equ",
+  "date": "2026-12-07",
+  "id": "a46a2513979e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
+  "title": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were lower in late U.S. trading Monday, retreating as a broad selloff in technology shares and weakening investor risk appetite pressured precious metals ahead of the Federal Reserve's interest rate decision on Wednesday. Gold failed to sustain an overnight advance above $3,800.00 an ounce, while silver posted substantially larger losses as the gold-s",
+  "date": "2026-12-07",
+  "id": "910539c94970",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+  "title": "China extends gold-buying streak to 25 months as central bank demand remains strong",
+  "desc": "(Kitco News) - Central bank demand remains a powerful force in the gold market, with China extending its gold-buying streak to 25 consecutive months.Citing updated reserve data from the People’s Bank of China (PBOC), Krishan Gopaul, Senior Analyst for EMEA at the World Gold Council, said that the central bank bought roughly 20 tonnes of gold in November.“This lifts YTD net additions to 149 tonnes,",
+  "date": "2026-12-07",
+  "id": "6772b826d4b0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-07/gold-and-silver-prices-could-rally-despite-fed-hike-if-markets-see-end",
+  "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight – Heraeus",
+  "desc": "(Kitco News) – Precious metals prices are showing signs of a bottom, and even if the Fed hikes rates on Wednesday, gold prices could gain if the market sees the end of the tightening cycle, while silver investors should watch the gold:silver ratio for clues about its price potential, according to precious metals analysts at Heraeus.In their latest update, the analysts explored whether the precious",
+  "date": "2026-12-07",
+  "id": "0653c5b29662",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+  "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were lower in early U.S. trading Monday, retreating from overnight highs as a firm dollar and uncertainty surrounding this week's Federal Reserve monetary policy decision pressured precious metals. Gold briefly climbed above $3,820.00 an ounce in Asian trading, reaching its highest level in more than two weeks, before surrendering its gains. Silver su",
+  "date": "2026-12-07",
+  "id": "a926493be681",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-china-central-bank-120720261",
+  "title": "China Buys the Dips in Gold to Overtake France and Italy in Central Bank Reserves | Gold News",
+  "desc": "People's Bank of China gold buying has taken it to No.3 among central bank gold holders, overtaking legacy giants France and Italy >>",
+  "date": "2026-12-07",
+  "id": "58dc3111a0a0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-bits-bullion",
+  "title": "Weekly Markets Monitor: From bits to bullion",
+  "desc": "Equity markets ended the week flat following an AI sell-off towards end of the week, on concerns over OpenAI revenue and Jensen Huang’s Senate hearing. On the macro front, US November payrolls missed estimates though the unemployment rate and jobless claims dipped, keeping December Fed hike expectations in place. Post by Weekly Markets Monitor",
+  "date": "2026-12-07",
+  "id": "5d6319b0c28c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/talco-signs-deal-to-establish-syrian-aluminium-plant",
+  "title": "TALCO signs deal to establish Syrian aluminium plant",
+  "desc": "Al Taiseer Group (TALCO) has signed a preliminary agreement with Lumac to establish and operate an aluminium fabrication factory in Syria.",
+  "date": "2026-12-07",
+  "id": "0b5d6bac6756",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/hindalco-awards-22-million-aditya-aluminium-contract",
+  "title": "Hindalco awards $22 million Aditya Aluminium contract",
+  "desc": "Hindalco has awarded a ~$22 million contract to HHC for Phase II of its Aditya Aluminium Smelter Expansion Project in Lapanga, Odisha, India.",
+  "date": "2026-12-07",
+  "id": "31fbb1741024",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
   "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
   "desc": "Tudor Jones and Druckenmiller were out of copper stocks before the fall. The miners themselves are still signing off on multibillion-dollar projects, even as three months of selling wipe $617 billion off the industry's 50 biggest names.",
