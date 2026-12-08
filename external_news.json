@@ -1,5 +1,272 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-claws-back-ground-on-china-supply-squeeze-import-jump/",
+  "title": "Copper price claws back ground on China supply squeeze, import jump",
+  "desc": "China's copper imports rose 11% from a month ago to 503,000 tons in November, while US imports hit a record high of more than 270,000 tons in October.",
+  "date": "2026-12-08",
+  "id": "03543a76c4be",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/us-copper-imports-surge-to-record-in-october-set-annual-high-in-10-months/",
+  "title": "US copper imports surge to record in October, set annual high in 10 months",
+  "desc": "Inbound shipments in January-October were 1.79 million tons, already beating the record 1.64 million tons imported in the whole of 2025.",
+  "date": "2026-12-08",
+  "id": "fe4a4c0583d5",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/glencore-anchors-copper-growth-in-13-5-billion-argentina-bet/",
+  "title": "Glencore anchors copper growth in $13.5 billion Argentina bet",
+  "desc": "Accelerated mine development in Peru and a key Chilean water project underpin plans to nearly double annual metal output.",
+  "date": "2026-12-08",
+  "id": "f4235dca2caa",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/us-courts-glencore-first-quantum-for-new-copper-smelter/",
+  "title": "US courts Glencore, First Quantum for new copper smelter",
+  "desc": "The proposed Alabama facility could receive federal funding as Washington looks to boost processing capacity, FT reported.",
+  "date": "2026-12-08",
+  "id": "511adf5a977e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-steadies-as-traders-brace-for-feds-final-rate-decision-of-the-year/",
+  "title": "Gold price steadies as traders brace for Fed’s final rate decision of the year",
+  "desc": "Traders pricing in a 95% probability of a 25-basis-point increase at this week's meeting.",
+  "date": "2026-12-08",
+  "id": "6fd419a15288",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-fields-drops-26b-bid-for-australias-top-gold-miner/",
+  "title": "Gold Fields drops $26B bid for Australia’s top gold miner",
+  "desc": "Decision comes after Northern Star’s board unanimously rejected a sweetened cash-and-share proposal.",
+  "date": "2026-12-08",
+  "id": "8879a968cfa0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/marubeni-sees-japan-aluminum-premiums-at-100-250-in-2027/",
+  "title": "Marubeni sees Japan aluminum premiums at $100-$250 in 2027",
+  "desc": "Japanese aluminum premiums surged to $395 per metric ton in 2026 as the US-Israeli war on Iran squeezed supplies.",
+  "date": "2026-12-08",
+  "id": "1e912992385d",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/tectonic-cuts-441-metres-of-gold-ahead-of-first-resource/1003898777/",
+  "title": "Tectonic cuts 441 metres of gold ahead of first resource",
+  "desc": "Tectonic Metals (TSXV: TECT; US-OTC: TETOF) has extended gold mineralization to more than 350 metres below surface at its Flat project in southwestern Alaska ahead...",
+  "date": "2026-12-08",
+  "id": "764946d09647",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/mining-americas-eyes-open-pit-expansion-at-copperstone/1003898773/",
+  "title": "Mining Americas eyes open-pit expansion at Copperstone",
+  "desc": "Mining Americas (TSX: MAI; US-OTC: MAIFF) reported a first open-pit resource for its Copperstone gold project in Arizona, opening the prospect of adding a second...",
+  "date": "2026-12-08",
+  "id": "72e016d4ec88",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/altars-measured-and-indicated-copper-climbs-48/1003898782/",
+  "title": "Altar’s measured and indicated copper climbs 48%",
+  "desc": "Aldebaran Resources (TSXV: ALDE; US-OTC: ADBRF) added 10.7 billion lb. of copper to the measured and indicated resource at its Altar project in Argentina, bringing...",
+  "date": "2026-12-08",
+  "id": "1570415ea5d9",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "MetalMiner",
+  "url": "https://agmetalminer.com/2026/12/08/procurement-market-intelligence-2/",
+  "title": "Where Copper, Aluminum, Steel and Stainless Risk Sits Going Into 2027, and How to Prepare",
+  "desc": "Procurement market intelligence is a tricky road to navigate. Therefore, MetalMiner helps procurement teams check whether a paid price still reflects the market price their contract assumes. It works at the level where it matters, matching the same metal, grade, form, region, unit, and assessment date as the material on the purchase order. Sage compares",
+  "date": "2026-12-08",
+  "id": "66526b920b0d",
+  "metals": [
+   "铜",
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/australias-northern-star-rebuffs-gold-fields-sweetened-259bn-takeover-bid-2026-12-08",
+  "title": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9bn takeover bid",
+  "desc": "Australia's Northern Star Resources rejected a sweetened A$39.3-billion ($25.9-billion) takeover bid from Johannesburg-listed Gold Fields on Tuesday, saying the offer falls well short of what it is worth. The country's top gold miner said it did not plan to engage further with Gold Fields and all board members agreed not to provide it access to material non-public information.",
+  "date": "2026-12-08",
+  "id": "bc29b02e6aa2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/chile-orders-new-water-measures-at-anglo-americans-los-bronces-mine-2026-12-08",
+  "title": "Chile orders new water measures at Anglo American's Los Bronces mine",
+  "desc": "Chile's environmental regulator on Monday ordered miner Anglo American to adopt new urgent, temporary measures to reduce discharges from its Los Bronces copper mine into a nearby river and carry out daily water quality testing. The regulator, the SMA, said discharges into the San Francisco River had fallen substantially since it issued similar initial measures on December 2, and that downstream ma",
+  "date": "2026-12-08",
+  "id": "ff1368d56549",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-2026-12-08",
+  "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+  "desc": "The US government is in talks with Glencore and First Quantum to build a copper smelter in Alabama, the Financial Times reported on Tuesday. The mining companies have discussed helping to build the country's third copper smelting facility, which could receive funding from the US Commerce Department, the FT report added, citing people close to the situation.",
+  "date": "2026-12-08",
+  "id": "b9483773d103",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/orion-minerals-breaks-ground-at-prieska-2026-12-08",
+  "title": "Orion Minerals breaks ground at Prieska",
+  "desc": "ASX- and JSE-listed Orion Minerals held a groundbreaking ceremony at its flagship Prieska copper/zinc mine (PCZM), in South Africa's Northern Cape, on December 8, ahead of the start of construction in January. First copper and zinc concentrate production is slated for end-2027.",
+  "date": "2026-12-08",
+  "id": "a8472a1cf691",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/ariana-raises-389m-ahead-of-victoria-falls-listing-2026-12-08",
+  "title": "Ariana raises $3.89m ahead of secondary listing on Victoria Falls exchange",
+  "desc": "Mineral development and exploration company Ariana Resources, which is listed on the Aim and ASX and which is developing the Dokwe gold project, in Zimbabwe, has raised $3.89-million in a private placement ahead of its secondary listing on the Victoria Falls Stock Exchange (VFEX). The company's shares are expected to start trading on the VFEX from December 14.",
+  "date": "2026-12-08",
+  "id": "5af2633747dd",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-08/china-set-become-third-largest-country-holder-official-gold-reserves",
+  "title": "China set to become third-largest country holder of official gold reserves",
+  "desc": "China has likely overtaken France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF with larger holdings, after official data showed the People’s Bank of China extended its bullion-buying streak in November.China’s central bank has added gold to its reserves every month for more than two years, steadily diversifying its reserve assets and supporting sentiment ",
+  "date": "2026-12-08",
+  "id": "7f36e6189c94",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-08/michael-oliver-gold-and-silver-hit-first-buy-signal-and-stock-market-break",
+  "title": "Michael Oliver: Gold and silver hit a first buy signal, and a stock market break is the spark",
+  "desc": "The Momentum Structural Analysis founder thinks the metals selloff is done, the miners will lead from here, and Treasuries have stopped being a place to hide.(Kitco News) – Michael Oliver has two buy signals for gold and silver. The first one went off on Friday. Whether the second follows, he says, comes down to the stock market.Oliver, who founded Momentum Structural Analysis, told Kitco News on ",
+  "date": "2026-12-08",
+  "id": "884000a4b565",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-08/hunting-season-starts-soon-golds-strongest-buying-window-opens-next-week",
+  "title": "Hunting season starts soon: Gold's strongest buying window opens next week, says SocGen",
+  "desc": "(Kitco News) - Gold’s recent rally back above $3,700 an ounce highlights the strong seasonal forces supporting prices into the new year, and one bank expects that next week could be the optimal time to buy for short-term profits.In their latest commodity report published Tuesday, commodity strategists at Société Générale explained that gold has generated positive returns between mid-December and m",
+  "date": "2026-12-08",
+  "id": "69c03c9f02d4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-slip-ahead-fed-productivity-gains-ease-labor-cost-pressures",
+  "title": "Gold, silver slip ahead of Fed as productivity gains ease labor-cost pressures - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were lower in early U.S. trading Tuesday as investors positioned ahead of Wednesday's Federal Reserve monetary policy announcement. Gold retreated below $3,800.00 an ounce, while silver remained under pressure as uncertainty surrounding the central bank's interest rate outlook for 2027 weighed on precious metals. The declines came despite continued Ch",
+  "date": "2026-12-08",
+  "id": "247e5712af91",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-china-imports-trade-surplus-120820261",
+  "title": "China's Trade Surplus Hits Fresh Record Despite Massive Gold Imports | Gold News",
+  "desc": "Gold traded in a tight range Tuesday, ticking a 3-week high in Shanghai as new data showed China's trade surplus swelling to a new record >>",
+  "date": "2026-12-08",
+  "id": "e8e6a26ac3f2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/speira-aluminium-site-to-become-data-centre",
+  "title": "Speira aluminium site to become data centre?",
+  "desc": "Part of Speira's aluminium production facility in Neuss, Germany looks set to become a data centre.",
+  "date": "2026-12-08",
+  "id": "faa9ce19522e",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
   "site": "Mining Weekly",
   "url": "https://www.miningweekly.com/article/barrick-confirms-eight-fatalities-at-reko-diq-after-terrorist-attack-2026-12-07",
   "title": "Barrick confirms eight fatalities at Reko Diq after terrorist attack",
@@ -375,6 +642,18 @@
   "id": "31fbb1741024",
   "metals": [
    "铝"
+  ],
+  "fetched": "2026-12-08"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/northern-star-resources-board-unanimously-rejects-gold-fields-takeover-bid/",
+  "title": "Northern Star Resources board unanimously rejects Gold Fields takeover bid",
+  "desc": "Gold Fields last week bet on a sweeter takeover offer for Australia’s biggest gold miner to win over shareholders despite resistance from its board.",
+  "date": "2026-12-07",
+  "id": "09ba5eae71cd",
+  "metals": [
+   "金"
   ],
   "fetched": "2026-12-08"
  },
