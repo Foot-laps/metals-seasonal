@@ -1,5 +1,492 @@
 [
  {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/winu-coppergold-project-australia-2026-12-11",
+  "title": "Winu copper/gold project, Australia",
+  "desc": "Winu is a proposed greenfield copper/gold mine.",
+  "date": "2026-12-11",
+  "id": "85f9a05fdf4f",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/cabaal-goldcoppersilver-project-brazil-2026-12-11",
+  "title": "Cabaçal gold/copper/silver project, Brazil",
+  "desc": "Cabaçal is a proposed conventional openpit mine and processing operation on a volcanogenic massive sulphide deposit that Meridian Mining plans to build in Mato Grosso state.",
+  "date": "2026-12-11",
+  "id": "6083af23620f",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/independence-gold-project-us-2026-12-11",
+  "title": "Independence gold project, US",
+  "desc": "A revised scoping study is in planning.",
+  "date": "2026-12-11",
+  "id": "e8b67fa439d4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-output-at-chiles-escondida-mine-falls-16-in-october/",
+  "title": "Copper output at Chile’s Escondida mine falls 16% in October",
+  "desc": "Chilean state miner Codelco saw production drop 5.1% in October.",
+  "date": "2026-12-10",
+  "id": "ec922296a71d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chile-regulator-charges-codelco-over-mine-accident-document-shows/",
+  "title": "Chile regulator charges Codelco over mine accident, document shows",
+  "desc": "A rockburst triggered a tunnel collapse in a section of the mine in July 2025, killing six workers.",
+  "date": "2026-12-10",
+  "id": "96a03c3918c4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/codelco-chair-sees-up-to-800-million-smelter-cash-loss-in-2026-la-tercera-reports/",
+  "title": "Codelco chair sees up to $800 million smelter cash loss in 2026, La Tercera reports",
+  "desc": "Codelco’s smelting and refining business lost a combined $1.78 billion between 2022 and 2025.",
+  "date": "2026-12-10",
+  "id": "a190cf908ba1",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-pulls-back-on-strong-dollar-worries-of-higher-rates-after-us-data/",
+  "title": "Copper price pulls back on strong dollar, worries of higher rates after US data",
+  "desc": "Worries around copper demand and growth increased after the Fed’s decision to raise interest rates.",
+  "date": "2026-12-10",
+  "id": "5d882d6e876e",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/a-closer-look-at-troilus-and-hitachis-c455m-deal/",
+  "title": "A closer look at Troilus and Hitachi’s $316 million deal",
+  "desc": "The agreement revolves around Troilus’ gold-copper project in Quebec, where the company aims to start construction in 2027.",
+  "date": "2026-12-10",
+  "id": "0ba380e82da5",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chile-regulator-probes-worker-death-at-glencore-copper-smelter/",
+  "title": "Chile regulator probes worker death at Glencore copper smelter",
+  "desc": "The incident happened at the Altonorte Metallurgical Complex, and operations have been suspended in the affected area.",
+  "date": "2026-12-10",
+  "id": "fb2dd7cc8cc4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/russian-aluminums-share-of-available-lme-stocks-at-97-in-november/",
+  "title": "Russian aluminum’s share of available LME stocks at 97% in November",
+  "desc": "Many traders have shunned Russian metal, even though material produced before the 2024 Western sanctions can still be traded.",
+  "date": "2026-12-10",
+  "id": "59029d7a5403",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/bhp-secures-labour-deal-at-chiles-spence-copper-mine/",
+  "title": "BHP secures labour deal at Chile’s Spence copper mine",
+  "desc": "More than 500 supervisors will be covered by a three-year contract that includes a signing bonus and interest-free financing.",
+  "date": "2026-12-10",
+  "id": "bd8e3a4803ab",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-price-to-stay-rangebound-in-2027-report/",
+  "title": "Gold price to stay rangebound in 2027: report",
+  "desc": "The World Gold Council said prices could increase up to 20% with higher economic stress.",
+  "date": "2026-12-10",
+  "id": "17153177046c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/op-ed-its-never-mattered-more-that-gold-cant-be-hacked/",
+  "title": "Op-Ed: It’s never mattered more that gold can’t be hacked",
+  "desc": "Precious metals are in a unique position to outperform cyber-vulnerable assets such as stocks, bonds and crypto currencies.",
+  "date": "2026-12-10",
+  "id": "b841adf6fd60",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-set-for-biggest-intraday-drop-in-over-one-month-as-fed-outlook-weighs/",
+  "title": "Gold price set for biggest intraday drop in over one month as Fed outlook weighs",
+  "desc": "Elevated rates boost returns on interest-bearing assets, diminishing non-yielding gold's appeal.",
+  "date": "2026-12-10",
+  "id": "a3751db000c1",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/lme-takes-further-action-to-calm-squeezed-aluminum-market/",
+  "title": "LME takes further action to calm squeezed aluminum market",
+  "desc": "The LME tightened its rules in November 2026, causing the premium of the cash contract to decrease by 83% to $67 a ton.",
+  "date": "2026-12-10",
+  "id": "77573426e3f1",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/aquitaine-targets-100m-ipo-for-french-gold/1003902917/",
+  "title": "Aquitaine targets $100M IPO for French gold",
+  "desc": "Aquitaine Metals is seeking $100 million (US$70 million) in a Canadian initial public offering (IPO) to step up drilling in a southwestern French gold district...",
+  "date": "2026-12-10",
+  "id": "53af32369c0d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/timmins-the-gold-rush-that-built-a-city-and-the-new-treasure-beneath-its-feet/1003898931/",
+  "title": "Timmins: The gold rush that built a city — and the new treasure beneath its feet",
+  "desc": "View the Video Clues: English Video or French video. View the French Translation How a stumble in the northern wilderness sparked one of the greatest...",
+  "date": "2026-12-10",
+  "id": "4d884dcb838f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/eldorado-boosts-mcilvenna-bay-copper-potential/1003898925/",
+  "title": "Eldorado boosts McIlvenna Bay copper potential",
+  "desc": "Eldorado Gold (TSX: ELD; NYSE: EGO) has outlined 42.5 million tonnes of new resources near its McIlvenna Bay copper-zinc mine in Saskatchewan, strengthening the case...",
+  "date": "2026-12-10",
+  "id": "3ee8028b35d1",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/us-backs-studies-for-congo-copper-cobalt-refinery/1003898917/",
+  "title": "US backs studies for Congo copper-cobalt refinery",
+  "desc": "The United States agreed to fund feasibility and environmental work for a Congolese-owned copper and cobalt refinery as Washington seeks to reduce reliance on China...",
+  "date": "2026-12-10",
+  "id": "e7de6a586f61",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/orezone-targets-casa-berardi-underground-growth/1003898909/",
+  "title": "Orezone targets Casa Berardi underground growth",
+  "desc": "Orezone Gold (TSX, ASX: ORE; US-OTC: ORZCF) has intersected high-grade gold beneath open pits and near existing underground workings at its Casa Berardi mine in...",
+  "date": "2026-12-10",
+  "id": "c4b59a349810",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-gold-miner-execs-warn-that-high-costs-are-here-to-stay/1003898901/",
+  "title": "London Symposium: Gold miner execs warn that high costs are here to stay",
+  "desc": "LONDON – Gold miners must contend with permanently higher operating and construction costs without becoming too cautious to invest in growth, even as a retreat...",
+  "date": "2026-12-10",
+  "id": "b37d26e1cd13",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/norway-finds-higher-copper-grades-in-seabed-samples/1003898890/",
+  "title": "Norway finds higher copper grades in seabed samples",
+  "desc": "Norway’s latest seabed survey found higher copper grades than previously assumed in samples from its continental shelf, though the country’s first licensing round for seabed...",
+  "date": "2026-12-10",
+  "id": "46bcb3d0a0ff",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/commodities-markets/spotlight-on-the-cusp-in-2027-part-2/1003898792/",
+  "title": "Spotlight: On the cusp in 2027 – Part 2",
+  "desc": "In the second part of our 2027 projects to watch spotlight, KoBold Metals is developing a shaft to reach copper 1.7 km underground in Zambia,...",
+  "date": "2026-12-10",
+  "id": "2e76904e7c90",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/chile-regulator-probes-worker-death-at-glencore-copper-smelter-2026-12-10",
+  "title": "Chile regulator probes worker death at Glencore copper smelter",
+  "desc": "Chile's mining regulator Sernageomin said on Wednesday it was investigating the death of a worker at Glencore's Altonorte copper smelter. A 39-year-old maintenance worker died on Tuesday evening after being struck by the blades of a jammed motor fan, according to a preliminary report from the regulator.",
+  "date": "2026-12-10",
+  "id": "f7ff1876dd12",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/bhp-signs-36-month-labor-agreement-at-chiles-spence-mine-2026-12-10",
+  "title": "BHP signs 36-month labor agreement at Chile's Spence mine",
+  "desc": "Global mining company BHP has signed a 36-month labor agreement with the supervisors' union at its Spence copper mine in Chile, the company said on Wednesday. A source close to the negotiations said the deal includes a total of 24-million pesos ($23 430) through a signing bonus and a non-interest loan. Spence is BHP's second-largest operation in Chile by output, after Escondida, the world's bigges",
+  "date": "2026-12-10",
+  "id": "59cd422e8c10",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/mcewen-coppers-argentina-project-nmgs-matawinie-designated-as-strategic-under-eu-critical-minerals-law-2026-12-10",
+  "title": "McEwen Copper's Argentina project, NMG's Matawinie designated as 'strategic' under EU critical minerals law",
+  "desc": "TSX- and NYSE-listed McEwen's 46%-owned subsidiary, McEwen Copper, has been granted 'strategic project' status by the European Commission for its Los Azules project in Argentina. Los Azules is the first copper project in the Americas to receive strategic project status under the EU's Critical Raw Materials Act (CRMA), and the only copper project outside the EU selected in this latest round of desi",
+  "date": "2026-12-10",
+  "id": "80e2acd0056b",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/dynacor-puts-shareholder-rights-plan-in-place-to-avoid-creeping-takeovers-2026-12-10",
+  "title": "Dynacor puts shareholder rights plan in place to avoid 'creeping' takeovers",
+  "desc": "The board of TSX-listed artisanal gold processor Dynacor has approved the adoption of a shareholder rights plan pursuant to a shareholder rights plan agreement with TSX Trust Company as rights agent. The company explains it has been subject to shareholder activism activities in the past that led to significant costs and exposure to losses of control and shareholder value.",
+  "date": "2026-12-10",
+  "id": "afc90f3793a2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/golds-upside-potential-outweighs-downside-risk-world-gold-council-2026-12-10",
+  "title": "Gold’s upside potential outweighs downside risks",
+  "desc": "Gold could rebound by 10% to 20% in 2027 if economic conditions deteriorate, with larger gains possible under severe financial market stress, the World Gold Council states in its ‘Gold Outlook 2027 report. The comprehensive report finds that the balance of potential outcomes appears asymmetric following a volatile 2026, in which gold surpassed $5 500/oz in late January before ending November down ",
+  "date": "2026-12-10",
+  "id": "a7a799b116a6",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/drilling-programme-under-way-at-orioles-senegal-gold-project-2026-12-10",
+  "title": "Drilling programme under way at Oriole’s Senegal gold project",
+  "desc": "Aim-listed Oriole Resources has reported that mining group Managem has begun a 30 000 m auger drilling programme at the Senala gold project, in Senegal, focused on testing the north-eastward strike extension of mineralisation at the Faré prospect, as well as parallel structures to the east and southeast. The auger programme was planned following Managem’s relogging and reassessment of historical d",
+  "date": "2026-12-10",
+  "id": "7c7c6d79dcf5",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/mud-rush-claims-the-life-of-an-employee-at-harmony-golds-target-mine-2026-12-10",
+  "title": "Mud rush claims the life of an employee at Harmony Gold's Target mine",
+  "desc": "An employee at Harmony Gold Mining Company's Target mine, in the Free State, has died as a result of a mud rush while conducting cleaning operations at the shaft bottom on December 9. \"Harmony extends its deepest sympathies to the employee’s family, friends and colleagues. The company is providing support to all those affected,\" Harmony says.",
+  "date": "2026-12-10",
+  "id": "65a1e8377915",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/coal-gold-pgms-iron-ore-diamonds-drive-south-africas-mining-output-for-oct-down-73-yy-2026-12-10",
+  "title": "Coal, gold, PGMs, iron-ore, diamonds drive South Africa's mining output for Oct down 7.3% y/y",
+  "desc": "South Africa's mining production decreased by 7.3% year-on-year in October, with coal, gold, platinum-group metals (PGMs), iron-ore and diamonds having made the largest negative contributions, Statistics South Africa (Stats SA) reports. Coal production decreased by 9.8% year-on-year, gold output by 13%, PGMs by 4.8%, iron-ore by 8.3% and diamonds by 74.5%.",
+  "date": "2026-12-10",
+  "id": "ed631fc3bf73",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/copper-price-pulls-back-strong-dollar-worries-higher-rates-after-us",
+  "title": "Copper price pulls back on strong dollar, worries of higher rates after US data",
+  "desc": "Copper prices slid on Thursday, weighed down by a surge in the dollar and concerns that firmer US interest rates will curb economic growth and metals demand following the country’s inflation data.Benchmark three-month copper on the London Metal Exchange dropped 2.1% to $12,102 a metric ton by 1600 GMT, after rising 1.6% on Wednesday.“Weakness across base metals largely reflects renewed macroeconom",
+  "date": "2026-12-10",
+  "id": "b1ceedbf3282",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/codelco-chair-sees-800-million-smelter-cash-loss-2026-la-tercera",
+  "title": "Codelco chair sees up to $800 million smelter cash loss in 2026, La Tercera reports",
+  "desc": "Codelco Chairman Bernardo Fontaine said Chile’s state-owned copper miner expects its smelting business to generate a cash loss of $700 million to $800 million this year, La Tercera reported on Thursday, citing remarks he made at an event hosted by the Libertad y Desarrollo think tank.Fontaine said the losses would exceed the recent annual average because excess smelting capacity worldwide has made",
+  "date": "2026-12-10",
+  "id": "0563f61db800",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+  "title": "Gold plunges nearly 4%, silver drops 8% amid Fed fears and equity selloff – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Thursday, with both metals extending their post-Federal Reserve losses as persistent inflation pressures, expectations for additional interest rate increases in 2027 and a broad-based selloff in global equity markets prompted heavy liquidation across the precious metals complex. Spot gold was last tradi",
+  "date": "2026-12-10",
+  "id": "61d3a08bd55c",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/gold-still-looks-resilient-some-fear-feds-hyperfocus-inflation-mistake",
+  "title": "Gold still looks resilient as some fear the Fed’s hyperfocus on inflation is a mistake",
+  "desc": "(Kitco News) - Although renewed selling pressure has pushed gold prices back down to support near $3,700 an ounce, some analysts note that the precious metal has been fairly resilient as the Federal Reserve maintains its tightening bias in an effort to cool persistently elevated inflation.In what has been a fairly volatile trading session, gold prices are now down 3% on the day after the latest U.",
+  "date": "2026-12-10",
+  "id": "f7f9e4aa5678",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/macro-will-drive-gold-prices-2027-central-banks-china-and-india-will-play",
+  "title": "Macro will drive gold prices in 2027, but central banks, China and India will play their part",
+  "desc": "(Kitco News) – The global macroeconomic environment will be the largest determinant of gold’s price trajectory in 2027, but central bank demand and key developments in the yellow metal’s two largest markets will also have a major impact, according to the 2027 outlook from World Gold Council (WGC).“After several years of strong gains, gold experienced a sharp reversal in 2026,” wrote Juan Carlos Ar",
+  "date": "2026-12-10",
+  "id": "ea6eae0d5767",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am",
+  "title": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply lower in early U.S. trading Thursday as investors reacted to the Federal Reserve's latest interest rate increase and projections for additional tightening in 2027. Gold retreated below $3,800.00 an ounce after reaching a three-week high Wednesday, while silver posted steeper percentage losses as selling pressure returned to precious metal",
+  "date": "2026-12-10",
+  "id": "6ab4572e6ca8",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly",
+  "title": "Gold price sees further selling pressure as U.S. inflation remains stubbornly elevated",
+  "desc": "(Kitco News) - The gold market is struggling to hold gains near $3,800 an ounce as inflation pressures remain elevated, although headline inflation shows no signs of accelerating.According to some analysts, gold faces continued headwinds as stubborn inflation forces the Federal Reserve to maintain its hawkish bias.The Consumer Price Index (CPI) fell 0.1% last month, following October’s 0.4% increa",
+  "date": "2026-12-10",
+  "id": "690fa6e5321e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-below-3800oz-after-us-weekly-jobless-claims-rise-193k",
+  "title": "Gold price below $3,800/oz after U.S. weekly jobless claims rise to 193k",
+  "desc": "(Kitco News) - Gold prices are trading below $3,800 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in above economists’ forecasts.Initial claims for state unemployment benefits came in at a seasonally adjusted 193,000 for the week ending December 5, the Labor Department announced on Wednesd",
+  "date": "2026-12-10",
+  "id": "feaf8341df0b",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-trading-fed-trump-inflation-121020261",
+  "title": "Gold Price Unmoved as 'Unhinged' Trump Attacks Rate-Raising Fed | Gold News",
+  "desc": "Gold prices fell back Thursday from a 3-week trading high as US President Trump attacked the Fed raising interest rates to combat inflation >>",
+  "date": "2026-12-10",
+  "id": "ec94571ad9bf",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
   "site": "The Northern Miner",
   "url": "https://www.northernminer.com/analysis/silver-drill-down-gr-silver-extends-san-marcial-zone/1003898801/",
   "title": "Silver Drill Down: Brixton cuts bonanza silver at Langis",
