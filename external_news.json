@@ -125,6 +125,250 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/copper-price-gives-up-gains-after-fed-hikes-rates/",
+  "title": "Copper price gives up gains after Fed hikes rates",
+  "desc": "Comex copper had climbed more than 2% earlier in the day before the Fed signalled two more increases next year.",
+  "date": "2026-12-09",
+  "id": "475706da46f2",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/minaurum-nearly-doubles-silver-resource-at-alamos-project-in-mexico/",
+  "title": "Minaurum nearly doubles silver resource at Alamos project in Mexico",
+  "desc": "Silver-equivalent ounces increased by 98% to 109 Moz from 55.4 Moz.",
+  "date": "2026-12-09",
+  "id": "0948a20847a7",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/norways-seabed-mineral-wealth-grows-as-mining-stalls/",
+  "title": "Norway’s seabed mineral wealth grows as mining stalls",
+  "desc": "Higher copper grades and fresh discoveries bolster the country’s resource potential, but deep-sea mining faces opposition.",
+  "date": "2026-12-09",
+  "id": "2ae549919652",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/franco-nevada-unit-to-pay-2-75-billion-for-rio-tinto-silver-stream/",
+  "title": "Franco-Nevada unit to pay $2.75 billion for Rio Tinto silver stream",
+  "desc": "Franco-Nevada expects about 1.4 million ounces of silver in 2027 and about 3 million ounces annually by the mid-2030s.",
+  "date": "2026-12-09",
+  "id": "af5e6180d0e2",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/ivanhoe-mines-eyes-partners-for-second-congo-copper-mine/",
+  "title": "Ivanhoe Mines eyes partners for second Congo copper mine",
+  "desc": "The Canadian miner intends to retain majority ownership of Western Forelands as competition for critical minerals grows.",
+  "date": "2026-12-09",
+  "id": "20a5e92ea01c",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/chile-courts-china-minmetals-to-boost-mineral-refining/",
+  "title": "Chile courts China Minmetals to boost mineral refining",
+  "desc": "The world’s largest copper producer seeks to capture more value from its resources as mine output approaches a 23-year low.",
+  "date": "2026-12-09",
+  "id": "1147c4f96616",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/hudbay-breaks-ground-on-2-billion-plus-arizona-copper-mine/",
+  "title": "Hudbay breaks ground on $2 billion-plus Arizona copper mine",
+  "desc": "The Copper World project is slated to enter production in 2029, lifting the Canadian miner’s consolidated output of the metal by more than 50%.",
+  "date": "2026-12-09",
+  "id": "91128c1f99e2",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-slips-as-fed-signals-more-rate-hikes-ahead-in-2027/",
+  "title": "Gold price slips as Fed signals more rate hikes ahead in 2027",
+  "desc": "Treasury yields rebounded and the dollar climbed after the decision, adding pressure on gold.",
+  "date": "2026-12-09",
+  "id": "041f86556a87",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/lundin-gold-approves-300m-fruta-del-norte-expansion/",
+  "title": "Lundin Gold approves $300M Fruta del Norte expansion",
+  "desc": "The plan raises mining and milling rates by 27%, from 5,500 to 7,000 tonnes a day by early 2028.",
+  "date": "2026-12-09",
+  "id": "0f4a2e5e014a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/lundin-gold-approves-300m-fruta-del-norte-expansion/1003898837/",
+  "title": "Lundin Gold approves $300M Fruta del Norte expansion",
+  "desc": "Lundin Gold (TSX, Nasdaq Stockholm: LUG; US-OTC: LUGDF) plans to spend $300 million (C$428 million) to expand its Fruta del Norte mine in southeastern Ecuador...",
+  "date": "2026-12-09",
+  "id": "9e5211fefe5e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/stock-markets-investing/spotlight-on-the-cusp-in-2027/1003898787/",
+  "title": "Spotlight: Projects nearing milestones in 2027",
+  "desc": "A first gold pour, a construction decision or progress on a deep shaft can change a developer’s prospects. These four projects face important milestones in...",
+  "date": "2026-12-09",
+  "id": "ccdfcca5db2c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/south-african-commission-recommends-tribunal-approve-alcoas-buyout-of-south32s-aluminium-assets-2026-12-09",
+  "title": "S Africa's Competition Commission recommends approval of Alcoa’s buyout of South32’s aluminium assets",
+  "desc": "South Africa’s Competition Commission has recommended to the Competition Tribunal that it approve US-based bauxite, alumina and aluminium producer Alcoa Corporation’s proposed acquisition of South32 Aluminium South Africa and Hillside Aluminium from JSE-listed metals and mining company South32 South Africa. South32 in July announced that it had signed a binding conditional agreement to sell its al",
+  "date": "2026-12-09",
+  "id": "00343b9e80b2",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/african-pioneer-raises-900-000-2026-12-09",
+  "title": "African Pioneer raises £900 000",
+  "desc": "London-listed exploration and resource development company African Pioneer has raised £900 000 through the issue of shares at 1.4p a share. It will use the funds to continue development of its Ongombo and Ongemaa copper and gold projects, in Namibia; for exploration at its copper licences in Zambia; and for working capital purposes.",
+  "date": "2026-12-09",
+  "id": "acfb8afd3893",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+  "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Wednesday, extending their recovery despite the Federal Reserve's decision to raise interest rates and signal additional tightening in 2027. Gold climbed above $3,800.00 an ounce, while silver recorded substantially stronger percentage gains as renewed buying interest lifted precious metals. The advance came as",
+  "date": "2026-12-09",
+  "id": "4117a9cdd1ae",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-and-silver-can-rally-quite-quickly-once-fed-turns-says-bnp-paribas",
+  "title": "Gold and silver can ‘rally quite quickly’ once the Fed turns, says BNP Paribas Fortis' Gijsels",
+  "desc": "(Kitco News) - Gold and silver have been caught in a \"war for capital\" this year, and both can \"rally quite quickly\" once the Federal Reserve shifts from raising interest rates to easing, according to Philippe Gijsels, chief strategy officer at BNP Paribas Fortis.Governments and artificial intelligence companies are all chasing the same money, Gijsels said, and that has pushed interest rates and t",
+  "date": "2026-12-09",
+  "id": "cd544fa806ba",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-prices-hit-wave-selling-fed-raises-rates-signals-two-more-hikes-2027",
+  "title": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027",
+  "desc": "(Kitco News) - The gold market is seeing some solid selling pressure, falling close to session lows as the Federal Reserve raises interest rates and signals further tightening in 2027.In line with expectations, the U.S. central bank raised the federal funds rate to a range of 4.00% to 4.25%. However, analysts note that gold is struggling as the Federal Reserve has signaled further monetary policy ",
+  "date": "2026-12-09",
+  "id": "8d34295062fc",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november",
+  "title": "Gold price pushes above $3,800 as US existing home sales drops 6.2% in November",
+  "desc": "(Kitco News) - The gold market is testing resistance around $3,800 an ounce, attracting some safe-haven demand as the U.S. housing market continues to lose significant momentum, with fewer consumers buying homes.Total existing-home sales, including single-family homes, townhomes, condominiums and co-ops, fell 6.2% to a seasonally adjusted annual rate of 3.49 million in November, the National Assoc",
+  "date": "2026-12-09",
+  "id": "58b317247eec",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-price-cad5418oz-after-bank-canada-raises-25-bps-sees-stronger-growth",
+  "title": "Gold price at CAD$5,418/oz after Bank of Canada raises 25 bps, sees stronger growth in early 2028",
+  "desc": "(Kitco News) - The Bank of Canada (BoC) raised its key overnight rate to 2.75% on Wednesday, as expected, with the bank rate rising to 3.00% and the deposit rate rising to 2.70%. In his opening statement, BoC Governor Tiff Macklem said the decision was driven by two key considerations.“First, inflation is too high,” he said. “With energy prices coming down in recent weeks, some of the pressure has",
+  "date": "2026-12-09",
+  "id": "19073e2255ab",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco",
+  "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices were higher in early U.S. trading Wednesday as investors positioned ahead of the Federal Reserve's monetary policy announcement and updated economic projections. Gold recovered toward $3,800.00 an ounce after Tuesday's decline, while silver posted stronger percentage gains as renewed buying interest supported the precious metals complex. Continuing Ch",
+  "date": "2026-12-09",
+  "id": "b91aa30e82ae",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/vedanta-aluminium-plots-billet-caster-commissioning",
+  "title": "Vedanta Aluminium plots billet caster commissioning",
+  "desc": "India's Vedanta Aluminium plans to commission a second billet caster at its Bharat Aluminium (Balco) plant in Korba, Chhattisgarh.",
+  "date": "2026-12-09",
+  "id": "bf11704e27a0",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/copper-price-claws-back-ground-on-china-supply-squeeze-import-jump/",
   "title": "Copper price claws back ground on China supply squeeze, import jump",
   "desc": "China's copper imports rose 11% from a month ago to 503,000 tons in November, while US imports hit a record high of more than 270,000 tons in October.",
