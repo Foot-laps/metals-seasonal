@@ -40,6 +40,223 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/hong-kongs-new-gold-trading-hub-adopts-londons-bullion-standards/",
+  "title": "Hong Kong’s new gold trading hub adopts London’s bullion standards",
+  "desc": "The move will strengthen links between the LBMA and Hong Kong's emerging gold trading infrastructure.",
+  "date": "2026-12-11",
+  "id": "943963fb09cb",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/lower-gold-prices-boost-indian-demand-activity-remains-muted-in-other-hubs/",
+  "title": "Lower gold prices boost Indian demand; activity remains muted in other hubs",
+  "desc": "Demand is expected to be slow as year-end approaches unless prices move even lower, an analyst told Reuters.",
+  "date": "2026-12-11",
+  "id": "8a7c88259551",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/great-bear-team-takes-french-gold-play-public-in-c100m-ipo/",
+  "title": "Great Bear team takes French gold play public in C$100M IPO",
+  "desc": "Kinross-backed Aquitaine Metals aims to revive a historic mining district as Europe seeks greater mineral independence.",
+  "date": "2026-12-11",
+  "id": "0a69fda93c26",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/bets-on-trump-tariff-u-turn-slash-cost-of-aluminum-for-us-buyers/",
+  "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
+  "desc": "Trump doubled tariffs on aluminum imports in June 2025 to encourage investment in domestic smelting.",
+  "date": "2026-12-11",
+  "id": "2a19f51ce581",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/lme-aluminum-market-not-functioning-execs-say-after-latest-squeeze-intervention/",
+  "title": "LME aluminum market not functioning, execs say, after latest squeeze intervention",
+  "desc": "“This raises serious questions about whether exchange prices still reflect industrial market realities,\" the CEO of Hammerer Aluminum Industries said.",
+  "date": "2026-12-11",
+  "id": "3914a291fc27",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/iamgold-nearly-doubles-cote-gold-reserves/1003903371/",
+  "title": "Iamgold nearly doubles Côté gold reserves",
+  "desc": "Iamgold (TSX: IMG, NYSE: IAG) has nearly doubled gold reserves at its Côté mine in northern Ontario and extended its projected life to 2061 by...",
+  "date": "2026-12-11",
+  "id": "026dacd4336a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-ottawa-urged-to-build-bc-smelter/1003903368/",
+  "title": "London Symposium: Ottawa urged to build BC smelter",
+  "desc": "LONDON – Canada should establish a public-private enterprise or even a Crown corporation to build a copper smelter in British Columbia and reduce Western dependence...",
+  "date": "2026-12-11",
+  "id": "550be92a8db6",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/chile-regulator-charges-codelco-over-mine-accident-document-shows-2026-12-11",
+  "title": "Chile regulator charges Codelco over mine accident, document shows",
+  "desc": "Chile's mining regulator has filed seven charges of safety violations against State-owned Codelco, one of the world's biggest copper miners, after last year's fatal accident at its flagship El Teniente mine, according to a resolution seen by Reuters this week. The document from the National Geology and Mining Service (Sernageomin), dated October 13, alleges that Codelco knew about certain seismic ",
+  "date": "2026-12-11",
+  "id": "3cebb7565058",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/codelco-chair-sees-up-to-800m-smelter-cash-loss-in-2026-la-tercera-reports-2026-12-11",
+  "title": "Codelco chair sees up to $800m smelter cash loss in 2026, La Tercera reports",
+  "desc": "Codelco chairperson Bernardo Fontaine said Chile's State-owned copper miner expects its smelting business to generate a cash loss of $700-million to $800-million this year, La Tercera reported on Thursday, citing remarks he made at an event hosted by the Libertad y Desarrollo think tank. Fontaine said the losses would exceed the recent annual average because excess smelting capacity worldwide has ",
+  "date": "2026-12-11",
+  "id": "e6c738298d33",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/lme-aluminium-market-not-functioning-execs-say-after-latest-squeeze-intervention-2026-12-11",
+  "title": "LME aluminium market not functioning, execs say, after latest squeeze intervention",
+  "desc": "The London Metal Exchange (LME) aluminium market is not functioning properly if prices for nearby contracts can be so high at a time of ample supply, executives said on Thursday, after the bourse took further action to address a persistent squeeze. The LME, the world's oldest and largest marketplace for industrial metals, has responded to the steep backwardation — a market structure where prompt p",
+  "date": "2026-12-11",
+  "id": "f9a3bd7a2cdc",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/us-and-canada-made-no-progress-in-trade-talks-since-last-month-says-carney-2026-12-11",
+  "title": "US and Canada made no progress in trade talks since last month, says Carney",
+  "desc": "The US and Canada have made no progress in talks on a potential trade deal since the leaders of the two nations met last month, Prime Minister Mark Carney told reporters on Thursday. Canada is seeking an agreement that would cut US tariffs on important products such as steel and aluminum. In August, President Donald Trump threatened to raise tariffs on all cars, trucks and automotive parts from Ca",
+  "date": "2026-12-11",
+  "id": "749f5e3a6cc5",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/historic-namibian-copper-mine-serves-as-backdrop-for-unprecedented-cycling-event-2026-12-11",
+  "title": "Historic Namibian copper mine serves as backdrop for unprecedented cycling event",
+  "desc": "The Otjihase copper mine, in Namibia, has hosted the inaugural Otjihase PowerHouse Underground Cycle Challenge, organised by copper and zinc mining company Consolidated Copper Corp (CCC) and cycling club PowerHouse Cycling Namibia. The race saw 50 mountain bikers cycle through the underground tunnels across the surrounding trails before descending into the mine’s underground workings, where they u",
+  "date": "2026-12-11",
+  "id": "15e6e718691c",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant",
+  "title": "Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can’t be trusted",
+  "desc": "(Kitco News) - While global central bank demand has been a key pillar of support for the gold market, central banks are not the only source of official-sector demand seeking a hedge against the U.S. dollar. (Kitco Global Index shows how much of today's gold move is the dollar versus the gold market itself.)Texas has jumped into the market after the state’s Comptroller, Don Huffines, announced that",
+  "date": "2026-12-11",
+  "id": "004141850c52",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
+  "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Friday, recovering a portion of Thursday’s steep losses as crude oil prices tumble, the U.S. dollar retreats from a 21-month high and Treasury yields ease. Spot gold was last trading at $3,726.70 an ounce, up $44.50, or 1.21%, while silver was trading at $43.870 an ounce, up $0.850, or 1.97%. The gold price in Canadian",
+  "date": "2026-12-11",
+  "id": "91af06e90361",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-fed-stocks-111220261",
+  "title": "Gold Rallies, Stocks Don't from 'Insane' Fed Rate-Rise Drop | Gold News",
+  "desc": "Gold prices rallied but global tech stocks fell further on Friday as US President Trump called the Fed 'insane' for raising interest rates >>",
+  "date": "2026-12-11",
+  "id": "2b5c375e7b8c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/12/unearthed-rates-china-and-golds-road-2027",
+  "title": "Unearthed: Rates, China and Gold's Road to 2027",
+  "desc": "In one of the closing episodes of 2026, hosts Joe Cavatoni and John Reade look at gold's recovery after the price dipped below $3,500 at the end of November. They discuss why growing worries about AI, from volatile tech stocks to threats to banking security and encryption, may be sending investors back to physical gold. Post by Unearthed Podcast",
+  "date": "2026-12-11",
+  "id": "d9ce5923442e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/nalco-and-nit-rourkela-partner-to-drive-critical-mineral-recovery",
+  "title": "NALCO and NIT Rourkela partner to drive critical mineral recovery",
+  "desc": "The National Aluminium Company (NALCO) has signed an agreement with the National Institute of Technology (NIT) Rourkela to extract minerals from aluminium…",
+  "date": "2026-12-11",
+  "id": "92c381f1ac88",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/chinese-aluminium-research-projects",
+  "title": "Chinese aluminium research projects",
+  "desc": "Inner Mongolia Dian Tou Energy has approved two research projects aimed at improving green energy integration, energy efficiency, and carbon reduction in…",
+  "date": "2026-12-11",
+  "id": "6d4107d0e668",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-11"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/copper-output-at-chiles-escondida-mine-falls-16-in-october/",
   "title": "Copper output at Chile’s Escondida mine falls 16% in October",
   "desc": "Chilean state miner Codelco saw production drop 5.1% in October.",
@@ -485,6 +702,18 @@
    "金"
   ],
   "fetched": "2026-12-10"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/eldorado-boosts-mcilvenna-bay-copper-potential/",
+  "title": "Eldorado boosts McIlvenna Bay copper potential",
+  "desc": "Company has outlined 42.5 million tonnes of new resources near its McIlvenna Bay copper-zinc mine in Saskatchewan.",
+  "date": "2026-12-10",
+  "id": "caea2acfa0a8",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-11"
  },
  {
   "site": "The Northern Miner",
