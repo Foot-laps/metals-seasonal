@@ -1,5 +1,17 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-reserve-alleges-us-pressure-in-1-2-billion-suit-over-venezuela-mining-deal/",
+  "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+  "desc": "Gold Reserve is also seeking a court order blocking IRH from acquiring mining rights or developing the project without its consent.",
+  "date": "2026-12-13",
+  "id": "657fff1ed9f3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-13"
+ },
+ {
   "site": "Mining Weekly",
   "url": "https://www.miningweekly.com/article/winu-coppergold-project-australia-2026-12-11",
   "title": "Winu copper/gold project, Australia",
