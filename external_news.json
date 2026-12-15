@@ -1,6 +1,211 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/india-weighs-copper-producers-requests-for-import-tariffs-source-and-documents-say/",
+  "title": "India weighs copper producers’ requests for import tariffs, source and documents say",
+  "desc": "The tariffs pose a dilemma to India as it seeks to expand domestic copper production to meet demand without raising costs.",
+  "date": "2026-12-15",
+  "id": "3d8d8df9e73d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/jx-advanced-metals-delays-copper-sales-integration-with-mitsubishi-materials-until-april/",
+  "title": "JX Advanced Metals delays copper sales integration with Mitsubishi Materials until April",
+  "desc": "The extra two months will be used to examine market information in a particular country, according to the company.",
+  "date": "2026-12-15",
+  "id": "84c54484d907",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/endeavour-mining-lifts-gold-resources-50-at-burkina-faso-mine/",
+  "title": "Endeavour Mining lifts gold resources 50% at Burkina Faso mine",
+  "desc": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027.",
+  "date": "2026-12-15",
+  "id": "1d41744ddf97",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/australias-central-bank-sold-about-36-tons-of-gold-just-under-half-of-holdings/",
+  "title": "Australia’s central bank sold about 36 tons of gold, just under half of holdings",
+  "desc": "The Reserve Bank allocated the sale proceeds of about $4.6 billion across its remaining foreign exchange holdings.",
+  "date": "2026-12-15",
+  "id": "888af8390108",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/mcewen-secures-35m-prepayment-facility-to-support-el-gallo-development-2026-12-15",
+  "title": "McEwen secures $35m prepayment facility to support El Gallo development",
+  "desc": "NYSE- and TSX-listed McEwen has completed a $35-million secured gold prepayment facility with Auramet International to support the Phase 1 construction and commissioning of its El Gallo gold mine, in Mexico. The Phase 1 development is expected to produce about 20 000 gold-equivalent ounces a year at an all-in sustaining cost of $2 475/oz.",
+  "date": "2026-12-15",
+  "id": "84ad537321f2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/q-gold-settles-legacy-obligations-reduces-ongoing-corporate-costs-to-support-advancement-of-us-gold-project-2026-12-15",
+  "title": "Q-Gold settles legacy obligations, reduces ongoing corporate costs",
+  "desc": "Canadian miner Q-Gold Resources has announced that, following the closing of its C$5-million financing led by BMO Capital Markets on December 9, it has terminated legacy consulting and services agreements, retired outstanding debt and obtained waivers of certain accounts payable. Q-Gold says these actions are expected to reduce the company’s ongoing corporate overhead and, over time, enable it to ",
+  "date": "2026-12-15",
+  "id": "c97c98e6dc83",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/lme-widens-action-to-calm-squeezed-aluminium-market-2026-12-15",
+  "title": "LME widens action to calm squeezed aluminium market",
+  "desc": "The London Metal Exchange said on Monday it would halve the premiums at which liquidity must be provided under its aluminium lending rules and cut two other limits by 50%, stepping up efforts to calm a squeezed market. The LME, the world's oldest and largest market for industrial metals, temporarily tightened its rules in response to the squeeze last month and reduced the minimum threshold for fro",
+  "date": "2026-12-15",
+  "id": "414d1f72027d",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy-2026-12-15",
+  "title": "In rare move, Australia's central bank pares gold reserves as others buy",
+  "desc": "Australia's central bank on Tuesday said it had sold almost half of its gold reserves to accumulate more liquid and less volatile foreign exchange assets, bucking a trend of increased gold buying by some other central banks this year. The sale of 36 metric tons is modest in global terms, though the A$7.2-billion ($4.67-billion) raised would have come with a nice historical profit given the Reserve",
+  "date": "2026-12-15",
+  "id": "0149dbeb3229",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/macmahon-sets-rhino-100-record-with-176m-raise-at-tropicana-2026-12-15",
+  "title": "Macmahon sets Rhino 100 record with 176 m raise at Tropicana",
+  "desc": "Mining contractor Macmahon has completed a 176 m raise at the AngloGold Ashanti-operated Tropicana gold mine, in Western Australia. It is the longest known raise completed with a Rhino 100 mobile raise borer. The raise will form part of an escapeway needed to bring the Havana orebody at the Boston Shaker underground operation into production.",
+  "date": "2026-12-15",
+  "id": "b4854ce86b1c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/abc-gold-project-cte-divoire-2026-12-15",
+  "title": "ABC gold project, Côte d'Ivoire",
+  "desc": "Metallurgical, technical and infrastructure work is being advanced.",
+  "date": "2026-12-15",
+  "id": "66e7bf921de3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/caravel-copper-project-australia-2026-12-15",
+  "title": "Caravel copper project, Australia",
+  "desc": "A definitive feasibility study has confirmed the potential to develop a large-scale openpit copper mining operation with a 27-year processing life.",
+  "date": "2026-12-15",
+  "id": "5a5059ddeef9",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/enchi-gold-project-ghana-2026-12-15",
+  "title": "Enchi gold project, Ghana",
+  "desc": "The project proposes contract openpit mining at the Boin, Sewum, Nyam and Kwakyekrom deposits.",
+  "date": "2026-12-15",
+  "id": "fb9cd4d6133b",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/boumadine-polymetallic-project-morocco-2026-12-15",
+  "title": "Boumadine polymetallic project, Morocco",
+  "desc": "The project proposes a combined openpit and underground operation producing gold- and silver-bearing concentrates.",
+  "date": "2026-12-15",
+  "id": "1e0d27baba19",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/gold-price-trying-hold-support-around-3700-ppi-highlights-stubborn",
+  "title": "Gold price trying to hold support around $3,700 as PPI highlights stubborn inflation",
+  "desc": "(Kitco News) - The gold market is holding on to modest gains and support around $3,700 an ounce, even as producer inflation becomes further embedded in the broader economy.The headline Producer Price Index (PPI) fell 0.1% in November, following October’s downwardly revised reading of 0.1%, the U.S. Labor Department announced Tuesday. The latest headline data was in line with consensus expectations",
+  "date": "2026-12-15",
+  "id": "500b1dbe0016",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/spot-gold-dips-below-3700oz-after-new-york-manufacturing-index-rises-159",
+  "title": "Spot gold dips below $3,700/oz after New York manufacturing index rises to 15.9",
+  "desc": "(Kitco News) - Gold prices were trading near session highs after manufacturing activity in the New York region rose further into expansionary territory this month, though price pressures also rose, according to the latest data published by the New York Federal Reserve.The regional central bank announced on Tuesday that its Empire State manufacturing survey improved to 15.9 in December, after posti",
+  "date": "2026-12-15",
+  "id": "1c09550e47ca",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/century-aluminum-appoints-executive-vice-president",
+  "title": "Century Aluminum appoints Executive Vice President",
+  "desc": "Century Aluminum has appointed Levi Chaffin, current Senior Vice President of Operations (Americas), as Executive Vice President of Global Operations.",
+  "date": "2026-12-15",
+  "id": "4006d1f87c4e",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/update-on-alunorte-gas-supply",
+  "title": "Update on Alunorte gas supply",
+  "desc": "Norsk Hydro expects to incur additional costs of $90 million to $110 million at its Alunorte refinery in Brazil due to disruptions to contracted natural…",
+  "date": "2026-12-15",
+  "id": "6b5e604c3c90",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
   "title": "Rio Tinto bets $4 billion on copper growth, in $12 billion shake-up",
   "desc": "The mining giant aims to produce 1 million tonnes of copper a year by 2030 and plans to return another $2 billion to shareholders.",
@@ -228,6 +433,273 @@
    "铝"
   ],
   "fetched": "2026-12-14"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/copper-miners-on-course-for-worst-quarter-since-2022-as-price-touches-year-low/",
+  "title": "Copper miners on course for worst quarter since 2022 as price touches year low",
+  "desc": "Chinese smelters’ plan to cut output, a stronger dollar and rising exchange stocks are piling pressure on copper producers.",
+  "date": "2026-12-14",
+  "id": "948053512eb0",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chinese-copper-smelters-propose-trimming-output-by-10-smm-says/",
+  "title": "Chinese copper smelters propose trimming output by 10%, SMM says",
+  "desc": "If market conditions fail to return to normal promptly, smelters will need to increase production cuts, SMM said.",
+  "date": "2026-12-14",
+  "id": "61cddb577b15",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/oceanagold-targets-rare-earth-recovery-from-south-carolina-mine-water/",
+  "title": "OceanaGold targets rare earth recovery from South Carolina mine water",
+  "desc": "Gold producer is aiming to transform a water-treatment liability into a possible critical-minerals royalty.",
+  "date": "2026-12-14",
+  "id": "6071122854e0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-falls-on-dollar-strength-higher-energy-prices-stir-hawkish-fed-bets/",
+  "title": "Gold price falls on dollar strength, higher energy prices stir hawkish Fed bets",
+  "desc": "The Fed is likely to keep interest rates high amid higher energy prices, diminishing non-yielding gold's appeal.",
+  "date": "2026-12-14",
+  "id": "dae184788649",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/santacruz-lifts-bolivian-reserve-tonnage-by-65/",
+  "title": "Santacruz lifts Bolivian reserve tonnage by 65%",
+  "desc": "Boost gives the Canadian silver and zinc producer a larger inventory for mine planning .",
+  "date": "2026-12-14",
+  "id": "15b71efc00ec",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/lead-dust-fears-derail-australias-biggest-silver-project/",
+  "title": "Lead dust fears derail Australia’s biggest silver project",
+  "desc": "Silver Mines had forecast annual output of 4.7 million ounces over the first five years at the proposed Bowdens operation.",
+  "date": "2026-12-14",
+  "id": "d9c05dcda22b",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/op-ed-aluminum-market-has-sleepwalked-into-current-lme-crisis/",
+  "title": "Op-Ed: Aluminum market has sleepwalked into current LME crisis",
+  "desc": "What's fundamentally wrong is the aluminum market itself, writes Andy Home.",
+  "date": "2026-12-14",
+  "id": "f7a59dfa09ef",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/lme-widens-action-to-calm-squeezed-aluminum-market/",
+  "title": "LME widens action to calm squeezed aluminum market",
+  "desc": "The exchange said it would cut the backwardation cap and the delivery deferral threshold.",
+  "date": "2026-12-14",
+  "id": "61b2a1a17a75",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/shanghai-aluminum-open-interest-surges-to-record-as-prices-tumble-on-supply-outlook/",
+  "title": "Shanghai aluminum open interest surges to record as prices tumble on supply outlook",
+  "desc": "Rising open interest alongside falling prices typically signals fresh short selling.",
+  "date": "2026-12-14",
+  "id": "b8c3dc400965",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/rio-tinto-earmarks-4b-for-copper-growth/1003903414/",
+  "title": "Rio Tinto earmarks $4B for copper growth",
+  "desc": "Rio Tinto (LSE, ASX, NYSE: RIO) plans to invest an additional $4 billion (C$5.7 billion) to accelerate copper production after announcing transactions worth about $12...",
+  "date": "2026-12-14",
+  "id": "c3b912d811b4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/santacruz-lifts-bolivian-reserve-tonnage-by-65/1003903452/",
+  "title": "Santacruz lifts Bolivian reserve tonnage by 65%",
+  "desc": "Santacruz Silver Mining (TSX: SCZ, Nasdaq: SCZM) has lifted reserves at its Bolivian operations by nearly two-thirds on a tonnage basis, giving the Canadian silver...",
+  "date": "2026-12-14",
+  "id": "19e113643fc5",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/china-smelters-propose-10-copper-output-cuts/1003903436/",
+  "title": "China smelters propose 10% copper output cuts",
+  "desc": "China’s biggest copper smelters are proposing to cut output by more than 10% of their designed capacity as a shortage of mined copper and persistently...",
+  "date": "2026-12-14",
+  "id": "b05752dc9374",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/bunker-hill-drills-high-grade-lead-zinc-in-idaho/1003903432/",
+  "title": "Bunker Hill drills high-grade lead, zinc in Idaho",
+  "desc": "Bunker Hill Silver (TSX: BNKR; US-OTC: BHLL) has identified a new drilling target at the former Page mine in Idaho, where shallow drilling returned high-grade...",
+  "date": "2026-12-14",
+  "id": "5e66f6d9419f",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/nuvau-steps-up-drilling-at-quebec-gold-discovery/1003903428/",
+  "title": "Nuvau steps up drilling at Quebec gold discovery",
+  "desc": "Nuvau Minerals (TSXV: NMC) plans to increase drilling by about 70% this winter at its Thundermine gold discovery in Quebec after all 11 holes in...",
+  "date": "2026-12-14",
+  "id": "952aa934a71f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/lead-dust-fears-derail-australias-biggest-silver-project/1003903468/",
+  "title": "Lead dust fears derail Australia’s biggest silver project",
+  "desc": "An independent planning panel in Australia’s New South Wales has rejected Silver Mines’ (ASX: SVL) proposal to develop the country’s largest undeveloped silver deposit over...",
+  "date": "2026-12-14",
+  "id": "e264a889e1c5",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/golds-2027-outlook-hinges-fed-may-be-near-peak-hawkishness-axel-merk",
+  "title": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk",
+  "desc": "(Kitco News) – Gold doesn't need the Federal Reserve to cut interest rates to find its footing in 2027. It may only need the Fed to stop sounding so tough, and Axel Merk thinks that moment could be close.\"I do believe we could be near peak hawkishness,\" the founder of Merk Investments told Kitco News in the first interview of its Outlook 2027 series. Merk's firm manages precious metals funds..embe",
+  "date": "2026-12-14",
+  "id": "fa8478e66766",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-prices-slide-us-dollar-rallies-ahead-ppi-kitco-pm-report",
+  "title": "Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Monday, with a strengthening U.S. dollar, expectations for further Federal Reserve interest rate increases and renewed selling pressure in global equity markets weighing heavily on precious metals ahead of Tuesday's U.S. producer price index report. Gold fell below $3,700 an ounce during the session, wh",
+  "date": "2026-12-14",
+  "id": "a864a35b20c0",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-bonds-have-more-upside-h1-2027-market-pricing-hsbc-private-bank",
+  "title": "Gold and bonds have more upside in H1 2027 than the market is pricing – HSBC Private Bank",
+  "desc": "(Kitco News) – A hawkish Fed will likely raise rates again in March, but will probably pause after this core inflation grinds lower, and this more dovish path will boost both bonds and gold in the coming months, according to HSBC Private Bank and Premier Wealth.“While the rate hike was widely anticipated, the updated dot plot was more hawkish than expected, with Fed members expecting two more 25bp",
+  "date": "2026-12-14",
+  "id": "729af38c8883",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/golds-correction-buying-opportunity-debt-and-inflation-head-toward",
+  "title": "Gold’s correction is a buying opportunity as debt and inflation head toward a collision in 2027 – Morton Wealth CEO",
+  "desc": "(Kitco News) - Although gold has struggled to regain bullish momentum amid persistently elevated inflation and rising interest rates, one wealth manager is looking to take advantage of lower prices to build up his position in 2027, as the global economy moves closer to a collision between unsustainable debt levels and stubborn inflation.In a recent interview with Kitco News, Jeff Sarti, CEO of Mor",
+  "date": "2026-12-14",
+  "id": "6b58ad962092",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/bank-korea-buys-350-kg-domestic-gold-increases-reserves-first-time-2013",
+  "title": "Bank of Korea buys 350 kg of domestic gold, increases reserves for the first time since 2013",
+  "desc": "(Kitco News) - After years of signaling a growing interest in the gold market, the Bank of Korea has pulled the trigger, increasing its gold reserves for the first time since 2013.The central bank announced Monday that it bought 350 kilograms of domestically produced gold. The increase in official reserves follows the introduction of a framework in August under which the central bank will purchase",
+  "date": "2026-12-14",
+  "id": "9d6aab3e979f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/gold-could-gain-fed-rate-bets-shift-again-gold-and-silver-etfs-increase",
+  "title": "Gold could gain as Fed rate bets shift again, gold and silver ETFs increase despite price weakness – Heraeus",
+  "desc": "(Kitco News) – The market’s expectations of significant rate hikes next year could change, which would likely be enough to boost gold prices even before rates drop, while both gold and silver ETFs are seeing steady accumulation despite the challenging environment for precious metals, according to precious metals analysts at Heraeus.In their latest update, the analysts looked at the impact of the F",
+  "date": "2026-12-14",
+  "id": "58d62841b662",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-15"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
+  "title": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Monday, as renewed attacks on commercial shipping in the Middle East push crude oil prices higher and exacerbate inflation concerns following last week's hawkish Federal Reserve interest rate decision. Spot gold was trading at $3,703.70 an ounce, down $26.10, or 0.70%, while silver was trading at $43.090 an ounce, down ",
+  "date": "2026-12-14",
+  "id": "3a084a0407b2",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-15"
  },
  {
   "site": "Mining.com",
