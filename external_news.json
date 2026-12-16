@@ -1,5 +1,17 @@
 [
  {
+  "site": "MetalMiner",
+  "url": "https://agmetalminer.com/2026/12/16/metals-prices-2026/",
+  "title": "How Base Metals Prices Performed in 2026: A Metal-by-Metal Roundup",
+  "desc": "2026 metals prices did not reward broad, general assumptions. Both “industrial metals rose” and “raw-material risk eased” miss the key points. Each market below is measured from its first published 2026 price to its latest price through December 14. U.S. hot-rolled coil (HRC) gained 56.3%. London Metal Exchange (LME) aluminum fell 8.4%. LME nickel declined",
+  "date": "2026-12-16",
+  "id": "a4fc78344e81",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/web/india-weighs-copper-producers-requests-for-import-tariffs-source-and-documents-say/",
   "title": "India weighs copper producers’ requests for import tariffs, source and documents say",
@@ -203,6 +215,257 @@
    "铝"
   ],
   "fetched": "2026-12-15"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/bmo-slashes-2027-gold-copper-forecasts/",
+  "title": "BMO slashes 2027 gold, copper forecasts",
+  "desc": "Canada’s third-biggest bank by market value now expects gold to average $3,875 per oz. next year.",
+  "date": "2026-12-15",
+  "id": "373a49df49fe",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/congo-restricts-exports-from-45-copper-cobalt-firms-over-fuel-use/",
+  "title": "Congo restricts exports from 45 copper, cobalt firms over fuel use",
+  "desc": "Companies named in the notice include Gecamines, trader Entreprise Generale du Cobalt and several Chinese firms.",
+  "date": "2026-12-15",
+  "id": "19491aac08a4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/europe-bets-on-recycling-to-cut-reliance-on-china/",
+  "title": "Europe bets on recycling to cut reliance on China",
+  "desc": "Miners expect Brussels to also target exports of copper and aluminum scrap, as well as permanent magnets, in 2027",
+  "date": "2026-12-15",
+  "id": "edf89e98a59e",
+  "metals": [
+   "铜",
+   "铝"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/egypt-awards-26-mineral-exploration-blocks-including-17-for-gold/",
+  "title": "Egypt awards 26 mineral exploration blocks, including 17 for gold",
+  "desc": "12 out of the 17 gold exploration blocks were awarded to AngloGold Ashanti.",
+  "date": "2026-12-15",
+  "id": "a8b0d8a55d78",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/romania-presses-russia-to-return-91-5-tonnes-of-gold/",
+  "title": "Romania presses Russia to return 91.5 tonnes of gold",
+  "desc": "The country sent its gold reserves over a century ago to Russia for safekeeping as German troops advanced during the First World War.",
+  "date": "2026-12-15",
+  "id": "0a6f683aab69",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/australia-central-bank-sells-almost-half-its-gold/1003903499/",
+  "title": "Australia central bank sells almost half its gold",
+  "desc": "Australia’s central bank has sold almost half its gold holdings for $7.2 billion (US$4.7 billion), its first reduction in bullion reserves in nearly three decades,...",
+  "date": "2026-12-15",
+  "id": "33b5b1731c8f",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/bmo-slashes-2027-gold-copper-forecasts/1003903510/",
+  "title": "BMO slashes 2027 gold, copper forecasts",
+  "desc": "BMO Capital Markets has slashed its 2027 gold price forecast by 23% and cut expectations for several major industrial metals as higher interest rates, a...",
+  "date": "2026-12-15",
+  "id": "e1c6a1273c69",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/regulatory-issues/romania-presses-russia-to-return-11b-in-gold/1003903521/",
+  "title": "Romania presses Russia to return $11B in gold",
+  "desc": "Romania has renewed demands for Russia to return 91.5 tonnes of gold it sent to Moscow for safekeeping 110 years ago as German troops advanced...",
+  "date": "2026-12-15",
+  "id": "a2c88ac510ad",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/ivanhoe-electric-extends-arizona-copper-discovery/1003903482/",
+  "title": "Ivanhoe Electric extends Arizona copper discovery",
+  "desc": "Ivanhoe Electric (TSX: IE; NYSE-A: IE) has identified high-grade copper and gold mineralization 400 metres south of its initial discovery at Gleeson in Arizona, bolstering...",
+  "date": "2026-12-15",
+  "id": "fe33e2960a83",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/endeavour-boosts-burkina-faso-mine-resources-by-50/1003903480/",
+  "title": "Endeavour boosts Burkina Faso mine resources by 50%",
+  "desc": "Endeavour Mining (TSX, LSE: EDV), West Africa’s largest gold producer, has increased measured and indicated gold resources at its Houndé mine in Burkina Faso by...",
+  "date": "2026-12-15",
+  "id": "10221f425872",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/casino-coppergoldmolybdenum-project-canada-2026-12-15",
+  "title": "Casino copper/gold/molybdenum project, Canada – update",
+  "desc": "Western Copper and Gold released its first detailed Casino development roadmap and its 2027 work plan on December 10, 2026.",
+  "date": "2026-12-15",
+  "id": "0a5b29d13823",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/egypt-awards-26-mineral-exploration-blocks-including-17-gold",
+  "title": "Egypt awards 26 mineral exploration blocks, including 17 for gold",
+  "desc": "Egypt has awarded 26 new mineral exploration blocks, including 17 for gold and associated minerals, to local and international investors, the country’s mineral resources authority said on Tuesday.AngloGold Ashanti (NYSE: AU) secured 12 gold exploration blocks, while Saudi Gold Refinery Company was awarded three and Egypt’s Future of Egypt Authority for Sustainable Development two, the authority sa",
+  "date": "2026-12-15",
+  "id": "ce1495286e5a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/kitco-outlook-2027-broken-momentum-unbroken-fundamentals",
+  "title": "Kitco Outlook 2027: Broken momentum, unbroken fundamentals",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-15",
+  "id": "62c99da2aa9a",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/jx-advanced-metals-delays-copper-sales-integration-mitsubishi",
+  "title": "JX Advanced Metals delays copper sales integration with Mitsubishi Materials until April",
+  "desc": "JX Advanced Metals (TYO: 5016) said on Tuesday the integration of Mitsubishi Materials’ (TYO: 5711) copper concentrate procurement and refined copper sales businesses into JX’s Pan Pacific Copper unit would take effect on April 1, instead of February 1.Reviews by competition authorities and regulatory approval procedures in Japan and overseas are progressing, but additional time is needed to exami",
+  "date": "2026-12-15",
+  "id": "3e94868bd398",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/india-weighs-copper-producers-requests-import-tariffs-source-and",
+  "title": "India weighs copper producers’ requests for import tariffs, source and documents say",
+  "desc": "India is reviewing a petition by copper producers seeking import tariffs on copper cathodes and wires, while an industry body opposes the move, saying it could hurt the wider copper value chain, according to a source and documents reviewed by Reuters.The proposed tariffs pose a dilemma for India as it seeks to expand domestic copper production to meet soaring demand without raising costs for manuf",
+  "date": "2026-12-15",
+  "id": "3890a07c71bc",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset",
+  "title": "Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Tuesday, recovering a portion of Monday's steep losses despite hotter-than-expected U.S. core producer inflation data. Falling crude oil prices and renewed selling pressure in North American equity markets are helping to support precious metals, although expectations for additional Federal Reserve interest rat",
+  "date": "2026-12-15",
+  "id": "8f3276211966",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/rba-sells-nearly-half-its-gold-reserves-maintains-10-position",
+  "title": "RBA sells nearly half of its gold reserves, maintains 10% position",
+  "desc": "(Kitco News) - Central bank demand has been a critical pillar of support in the nearly four-year bull market; however, some central banks have used higher prices in 2026 to take profits, with the Reserve Bank of Australia leading the way.In a speech Tuesday, Chris Kent, assistant governor at the RBA, said that the central bank has sold around 36 metric tons of gold since September, nearly half of ",
+  "date": "2026-12-15",
+  "id": "0b1b4b6708da",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/chinas-gold-etfs-snap-four-month-inflow-streak-jewelry-sales-and-imports",
+  "title": "China’s gold ETFs snap four-month inflow streak, but jewelry sales and imports surge on price dip",
+  "desc": "(Kitco News) – China’s gold ETFs snapped a four-month streak of inflows last month as domestic prices followed international benchmarks lower, but gold futures trading saw a strong rebound and physical withdrawals from the Shanghai Gold Exchange set their strongest November in five years, according to Ray Jia, Research Head, China at the World Gold Council (WGC).Jia noted that gold prices fell for",
+  "date": "2026-12-15",
+  "id": "95c4a556e872",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/gold-outlook-2027-gold-remains-ultimate-diversifier-investors-need-patience",
+  "title": "Gold outlook 2027: Gold remains the ultimate diversifier, but investors need patience – Robert Gottlieb",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-15",
+  "id": "91e62ec9217c",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am",
+  "title": "Gold and silver prices rebound despite hotter-than-expected core PPI – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Tuesday, recovering a portion of Monday's losses despite giving back some of their overnight gains following the release of hotter-than-expected U.S. core producer inflation data. Spot gold was last trading at $3,687.10 an ounce, up $22.20, or 0.61%, while silver was trading at $42.530 an ounce, up $0.700, or 1.66%. Th",
+  "date": "2026-12-15",
+  "id": "5488a25cf2cf",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
  },
  {
   "site": "Mining.com",
@@ -7625,6 +7888,18 @@
    "金"
   ],
   "fetched": "2026-11-24"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/elementusa-geophysx-partner-to-advance-jamaicas-critical-minerals-sector/",
+  "title": "ElementUSA, Geophysx partner to advance Jamaica’s critical minerals sector",
+  "desc": "MOU builds on ElementUSA’s work to turn bauxite residue into critical minerals and pig iron.",
+  "date": "2026-11-20",
+  "id": "7e4ca59e333a",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-16"
  },
  {
   "site": "AlCircle",
