@@ -13,6 +13,279 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/op-ed-copper-miners-risk-overpaying-in-the-race-for-growth/",
+  "title": "Op-Ed: Copper miners risk overpaying in the race for growth",
+  "desc": "A mine can be worth building even if the return on buying and developing it falls short of the board’s initial forecast.",
+  "date": "2026-12-16",
+  "id": "b638b6152892",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/copper-price-rises-from-one-year-low-as-supply-worries-offset-demand-concerns/",
+  "title": "Copper price rises from one-year low as supply worries offset demand concerns",
+  "desc": "The metal used in power and construction hit a 12-month low of $11,479.5 on Tuesday.",
+  "date": "2026-12-16",
+  "id": "2fc9574ba974",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/sumitomo-backs-appians-400-million-namibia-copper-project/",
+  "title": "Sumitomo backs Appian’s $400 million Namibia copper project",
+  "desc": "Sumitomo has taken a 5% stake and the companies have signed an MOU that sets out the basis for a framework for cooperation on future co-investments.",
+  "date": "2026-12-16",
+  "id": "99eb3232cae1",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-dips-to-two-week-low-as-dollar-yields-rise-fed-hike-concerns-loom/",
+  "title": "Gold price dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+  "desc": "New York Fed President said on Tuesday that more rate increases are likely to be needed next year.",
+  "date": "2026-12-16",
+  "id": "22ad8424fa75",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/first-majestic-to-buy-endeavour-silver-for-2-6-billion/",
+  "title": "First Majestic to buy Endeavour Silver for $2.6 billion",
+  "desc": "The acquisition would give the Canadian miner six producing mines in Mexico and a foothold in Peru through the Kolpa mine.",
+  "date": "2026-12-16",
+  "id": "ac3d2d88b4e7",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/rio-tinto-hindalco-tie-up-for-indian-aluminum-smelter-expansion/",
+  "title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion",
+  "desc": "The proposed joint venture would more than double the annual capacity at Mahan in central India to about 746,000 tonnes.",
+  "date": "2026-12-16",
+  "id": "e95df3f7cee9",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/first-majestic-slides-on-2-6b-endeavour-deal/1003903547/",
+  "title": "First Majestic slides on $2.6B Endeavour deal",
+  "desc": "First Majestic Silver (TSX: AG; NYSE: AG) shares plunged 13% Wednesday after the Canadian miner agreed to buy rival Endeavour Silver (TSX: EDR; NYSE: EXK)...",
+  "date": "2026-12-16",
+  "id": "c8053ffe25bb",
+  "metals": [
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/p2-nearly-triples-measured-indicated-gold-at-gabbs/1003903557/",
+  "title": "P2 nearly triples measured, indicated gold at Gabbs",
+  "desc": "P2 Gold (TSXV: PGLD; US-OTC: PGLDF) has nearly tripled the measured and indicated gold resources at its Gabbs project in Nevada ahead of a feasibility...",
+  "date": "2026-12-16",
+  "id": "263c3fee3b1d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
+  "title": "Congo customs orders export hold on 45 miners",
+  "desc": "Customs officials in the Democratic Republic of Congo have ordered a hold on exports by 45 companies in the country’s southern copper and cobalt belt...",
+  "date": "2026-12-16",
+  "id": "4790c13b3a52",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/freegold-cuts-14-6g-gold-in-alaska/1003903543/",
+  "title": "Freegold cuts 14.6g gold in Alaska",
+  "desc": "Freegold (TSX: FVL; US-OTC: FGOVF) has cut high-grade gold inside a potential open pit at Golden Summit in Alaska as it assesses which part of...",
+  "date": "2026-12-16",
+  "id": "2cfd5ad618cd",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-mcewens-4-5b-copper-quest-highlights-missing-piece-of-mining-boom/1003903530/",
+  "title": "London Symposium: McEwen’s $4.5B copper quest highlights missing piece of mining boom",
+  "desc": "Rob McEwen requires up to $4.5 billion (C$6.5 billion) to bring Argentina’s Los Azules copper project into production. For now, he sees the mining boom...",
+  "date": "2026-12-16",
+  "id": "94de58b24d94",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/podcast-vicuna-set-to-reshape-argentina-copper-ft-ex-mining-undersecretary-juan-biset/1003903514/",
+  "title": "Podcast: Vicuña set to reshape Argentina copper, ft ex-mining undersecretary Juan Biset",
+  "desc": "This week’s episode features Juan Biset, partner at Nicholson y Cano and former undersecretary of mining and sustainability in Argentina, in conversation with host Adrian...",
+  "date": "2026-12-16",
+  "id": "4fac9b8aebde",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/video/london-symposium-video-who-gets-gold-miners-cash/1003903533/",
+  "title": "London Symposium video: Who gets gold miners’ cash?",
+  "desc": "Gold’s retreat from nearly $5,600 (C$8,089.21) an oz. in January to about $3,650 by late November still left producers with enough cash to raise dividends...",
+  "date": "2026-12-16",
+  "id": "3c80a37cd3e8",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Silver Institute",
+  "url": "https://silverinstitute.org/australias-booming-silver-market/",
+  "title": "AUSTRALIA’S BOOMING SILVER MARKET",
+  "desc": "Today you will discover what’s driving demand for silver Down Under. Jordan Elisio, General Manager of ABC Bullion in Australia, joins Michael DiRienzo, President and CEO of The Silver Institute. They’ll discuss silver’s remarkable 2026 and what may lie ahead for the 2027 silver market. Click here to listen to the podcast.",
+  "date": "2026-12-16",
+  "id": "3eedb526c0f9",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-16/copper-price-rises-one-year-low-supply-worries-offset-demand-concerns",
+  "title": "Copper price rises from one-year low as supply worries offset demand concerns",
+  "desc": "Copper prices rose on Wednesday, recovering from one-year lows set in the previous session, as concerns about supply to China lent support, though gains were capped by a stronger dollar and worries over AI-related demand.Benchmark three-month copper on the London Metal Exchange was up 0.8% at $11,695 a metric ton in official open-outcry trading.The metal used in power and construction hit a 12-mon",
+  "date": "2026-12-16",
+  "id": "b9832a2f44a9",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+  "title": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-16",
+  "id": "72c0fe324451",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+  "title": "UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-16",
+  "id": "112d1f33644a",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/gold-could-hit-record-2027-investors-may-not-what-gets-it-there-peter",
+  "title": "Gold could hit a record in 2027, but investors 'may not like' what gets it there – Peter Schiff",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-16",
+  "id": "c0702688365d",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december",
+  "title": "Spot gold trades at $3.646/oz as U.S. flash S&P Global composite PMI falls to 51.3 in December",
+  "desc": "(Kitco News) - The gold market is trading lower after the latest U.S. data showed the services sector declining beyond expectations this month, while the manufacturing sector also weakened.S&P Global reported on Wednesday that its flash Composite Purchasing Managers Index (PMI) fell to 51.3 in December, down from November’s reading of 53.7. The number was well below expectations, as economists for",
+  "date": "2026-12-16",
+  "id": "10130a8682aa",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+  "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Wednesday, giving back Tuesday's gains as the U.S. dollar strengthens, crude oil prices rebound and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. The latest U.S. retail sales report showed stagnating headline consumer spending but stronger underlying deman",
+  "date": "2026-12-16",
+  "id": "385878cd76a1",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers",
+  "title": "Gold price sees solid selling pressure follow flat retail sales numbers",
+  "desc": "(Kitco News) - The gold market continues to struggle, trading near session lows in the face of solid momentum in the U.S. dollar. The precious metal has been unable to attract any safe-haven demand, even as U.S. consumer spending slows in line with expectations.U.S. retail sales were unchanged in November, following October’s revised increase of 0.3%. The data matched consensus forecasts.On an ann",
+  "date": "2026-12-16",
+  "id": "22b85e625f35",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-fed-rates-inflation-121620261",
+  "title": "Gold and Silver Fall as US Fed Risks 2027 'Policy Mistake' Raising Rates | Gold News",
+  "desc": "Gold and silver fell hard Wednesday, hitting 2-week lows after hawkish comments on inflation and rates from senior US Fed policymakers >>",
+  "date": "2026-12-16",
+  "id": "9aaffa78ff31",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-16"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/india-weighs-copper-producers-requests-for-import-tariffs-source-and-documents-say/",
   "title": "India weighs copper producers’ requests for import tariffs, source and documents say",
   "desc": "The tariffs pose a dilemma to India as it seeks to expand domestic copper production to meet demand without raising costs.",
