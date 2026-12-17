@@ -1,5 +1,41 @@
 [
  {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-17/gold-sees-modest-bid-boe-leaves-interest-rates-unchanged",
+  "title": "Gold sees a modest bid as BoE leaves interest rates unchanged",
+  "desc": "(Kitco News) - Gold prices are trading near session highs against the British pound after the Bank of England left interest rates unchanged in what was a close vote among committee members.In a surprising move, the BoE left its Bank Rate unchanged at 4.00% on Thursday. Five committee members voted to maintain the status quo, while four members voted for a rate hike. Economists had expected the cen",
+  "date": "2026-12-17",
+  "id": "cfdeb34a7ea1",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/12/india-gold-market-update-price-dip-draws-buyers",
+  "title": "India gold market update: Price dip draws buyers",
+  "desc": "Lower gold prices supported a pickup in India’s physical gold demand in November. Investment interest remained firm, reflected in continued ETF inflows and stronger digital gold purchases, while imports surged. Post by Kavita Chacko",
+  "date": "2026-12-17",
+  "id": "40e87c16823c",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/hydro-produces-first-aluminium-at-spanish-recycling-plant",
+  "title": "Hydro produces first aluminium at Spanish recycling plant",
+  "desc": "Hydro has produced the first metal at its 120,000 tonnes aluminium recycling plant in Torija, Spain.",
+  "date": "2026-12-17",
+  "id": "7fd7b63aec16",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
   "site": "MetalMiner",
   "url": "https://agmetalminer.com/2026/12/16/metals-prices-2026/",
   "title": "How Base Metals Prices Performed in 2026: A Metal-by-Metal Roundup",
