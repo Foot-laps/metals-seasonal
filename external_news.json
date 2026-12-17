@@ -286,6 +286,57 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/ivanhoe-electric-hits-more-high-grade-copper-gold-silver-at-arizona-project/",
+  "title": "Ivanhoe Electric hits more high-grade copper-gold-silver at Arizona project",
+  "desc": "The high-grade mineralization was intersected 400 metres south of the company's initial discovery hole.",
+  "date": "2026-12-16",
+  "id": "44c8ed95b5ff",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/give-back-the-gold-milei-under-pressure-after-argentina-sends-bars-to-uk/",
+  "title": "‘Give back the gold!’ Milei under pressure after Argentina sends bars to UK",
+  "desc": "A billion dollars worth of gold bars sent from Buenos Aires to London have become an unlikely political headache for the Argentinian President.",
+  "date": "2026-12-16",
+  "id": "bea803fa8468",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/stock-markets-investing/london-symposium-video-who-gets-gold-miners-cash/1003903533/",
+  "title": "London Symposium video: Who gets gold miners’ cash?",
+  "desc": "Gold’s retreat from nearly $5,600 (C$8,089.21) an oz. in January to about $3,650 by late November still left producers with enough cash to raise dividends...",
+  "date": "2026-12-16",
+  "id": "7e8b901c6be2",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+  "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Wednesday, although both precious metals have recovered from their session lows after the U.S. dollar tested its highest levels of the year and Treasury yields climbed following stronger-than-expected underlying U.S. retail sales data. A rebound in U.S. equity markets and a sharp increase in crude oil prices al",
+  "date": "2026-12-16",
+  "id": "d6ba05d9c087",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-17"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/india-weighs-copper-producers-requests-for-import-tariffs-source-and-documents-say/",
   "title": "India weighs copper producers’ requests for import tariffs, source and documents say",
   "desc": "The tariffs pose a dilemma to India as it seeks to expand domestic copper production to meet demand without raising costs.",
