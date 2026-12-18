@@ -1,5 +1,41 @@
 [
  {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-boyd-sees-50-years-at-hope-bay/1003903669/",
+  "title": "London Symposium: Boyd sees 50 years at Hope Bay",
+  "desc": "Agnico Eagle Mines (TSX, NYSE: AEM) could spend half a century at Hope Bay in Nunavut, Chair Sean Boyd says. The gold producer approved the...",
+  "date": "2026-12-18",
+  "id": "629a458671b3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-18"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/hydro-pursues-acquisition-of-aluminium-extrusion-facility-in-poland",
+  "title": "Hydro pursues acquisition of aluminium extrusion facility in Poland",
+  "desc": "Hydro has submitted a €28 million bid to acquire the assets of an aluminium extrusion facility in Wałcz.",
+  "date": "2026-12-18",
+  "id": "814a5c0fc710",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-18"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/novelis-achieves-milestone-at-alabama-manufacturing-facility",
+  "title": "Novelis achieves milestone at Alabama manufacturing facility",
+  "desc": "Novelis has cast the first aluminium sheet ingots at its greenfield recycling and rolling plant in Bay Minette, Alabama, USA.",
+  "date": "2026-12-18",
+  "id": "628b4d3226c6",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-18"
+ },
+ {
   "site": "Kitco News",
   "url": "https://www.kitco.com/news/article/2026-12-17/gold-sees-modest-bid-boe-leaves-interest-rates-unchanged",
   "title": "Gold sees a modest bid as BoE leaves interest rates unchanged",
