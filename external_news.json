@@ -405,6 +405,19 @@
   "fetched": "2026-12-17"
  },
  {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
+  "title": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Thursday, recovering from Wednesday's losses as the U.S. dollar retreats from a 21-month high and bargain hunters return to the precious metals market. Silver is outperforming gold amid a dramatic rebound in technology stocks and industrial commodities, despite rising Treasury yields and renewed inflation conc",
+  "date": "2026-12-17",
+  "id": "de2247ef74a1",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-18"
+ },
+ {
   "site": "MetalMiner",
   "url": "https://agmetalminer.com/2026/12/16/metals-prices-2026/",
   "title": "How Base Metals Prices Performed in 2026: A Metal-by-Metal Roundup",
