@@ -243,6 +243,44 @@
   "fetched": "2026-12-18"
  },
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+  "title": "Paramount wins Oregon gold permits in state first",
+  "desc": "Oregon issued final permits Thursday for the proposed $190-million underground gold and silver operation in Malheur County.",
+  "date": "2026-12-18",
+  "id": "9b1930e932b3",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-19"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-18/gold-and-silver-slide-us-dollar-rebounds-and-wall-street-extends-rally",
+  "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Friday, giving back some of Thursday's gains as the U.S. dollar rebounds and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Both metals have recovered from their session lows despite another strong performance by U.S. equities, while the latest U.S. econom",
+  "date": "2026-12-18",
+  "id": "ef08dbcf4bbc",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-19"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-18/wall-street-stampedes-sidelines-ahead-holidays-main-street-perfectly",
+  "title": "Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck",
+  "desc": "(Kitco News) – Gold prices saw more volatility this week, as persistent inflation concerns, a strengthening U.S. dollar, and expectations for further Federal Reserve tightening overwhelmed bargain-hunting and safe-haven demand, while a series of central bank decisions and mixed U.S. economic data also kept the precious metal under pressure.Spot gold kicked off the week trading at $3,720.19 per oun",
+  "date": "2026-12-18",
+  "id": "f66881f10fed",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-19"
+ },
+ {
   "site": "Kitco News",
   "url": "https://www.kitco.com/news/article/2026-12-17/gold-sees-modest-bid-boe-leaves-interest-rates-unchanged",
   "title": "Gold sees a modest bid as BoE leaves interest rates unchanged",
