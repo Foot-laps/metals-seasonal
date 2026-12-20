@@ -1,5 +1,29 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall/",
+  "title": "China taps more copper concentrate from Russia even as total imports fall",
+  "desc": "The price competitiveness of Russian-origin concentrate has fuelled buying interest from Chinese smelters.",
+  "date": "2026-12-20",
+  "id": "c82b9c075de6",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-20"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine-over-environmental-damage/",
+  "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine over environmental damage",
+  "desc": "Anglo American said the 10-day suspension wouldn’t directly resolve the incident, but that it would comply with the order.",
+  "date": "2026-12-20",
+  "id": "f779265ea24d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-20"
+ },
+ {
   "site": "The Northern Miner",
   "url": "https://www.northernminer.com/news/london-symposium-boyd-sees-50-years-at-hope-bay/1003903669/",
   "title": "London Symposium: Boyd sees 50 years at Hope Bay",
@@ -279,6 +303,18 @@
    "金"
   ],
   "fetched": "2026-12-19"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/canada-slaps-tariff-on-some-imports-containing-russian-steel-aluminum/",
+  "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+  "desc": "The tariff is based on where the materials were smelted and cast, rather than where the final good is exported from.",
+  "date": "2026-12-18",
+  "id": "01938f3b4dd2",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-20"
  },
  {
   "site": "Kitco News",
