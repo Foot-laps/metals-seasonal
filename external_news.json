@@ -1,6 +1,104 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/",
+  "title": "Barrick invokes force majeure at Reko Diq in Pakistan",
+  "desc": "All work on the copper-gold mine remains suspended after a Dec. 4 attack by separatist militants killed eight people.",
+  "date": "2026-12-21",
+  "id": "20ec69021479",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/more-than-30-gold-miners-killed-by-collapse-in-eastern-sudan/",
+  "title": "More than 30 gold miners killed by collapse in eastern Sudan",
+  "desc": "All trapped miners had been rescued, and the circumstances of the accident are being investigated, according to the company.",
+  "date": "2026-12-21",
+  "id": "32a21450fe77",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/sibanye-stillwater-to-sell-some-gold-assets-to-drdgold/",
+  "title": "Sibanye-Stillwater to sell some gold assets to DRDGOLD",
+  "desc": "The deal would help consolidate gold surface retreatment assets in South Africa, recovering gold from mine waste.",
+  "date": "2026-12-21",
+  "id": "379a818f74bd",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
+  "title": "Ero Copper faces extended Brazil mine shutdown",
+  "desc": "Ero Copper (TSX: ERO; NYSE: ERO) faces a prolonged shutdown at its Tucumã mine in northern Brazil that threatens to curb production and earnings well...",
+  "date": "2026-12-21",
+  "id": "90600eed233c",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
+  "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are modestly lower in early U.S. trading Monday, surrendering their overnight gains as U.S. Treasury yields climb back above 5% and equity markets extend their recent recovery. Investors are preparing for Wednesday's release of the Federal Reserve's preferred inflation measure, which will be the key economic event of the holiday-shortened trading week",
+  "date": "2026-12-21",
+  "id": "2c33e239abc6",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-ai-stocks-2027-122120261",
+  "title": "Gold Price Struggles as AI Rebound Risks 'Sudden Stop' | Gold News",
+  "desc": "Gold prices slipped back from an Asian rally on Monday as US stocks extended their rebound led by AI tech shares >>",
+  "date": "2026-12-21",
+  "id": "e5de123ce1f5",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "世界黄金协会",
+  "url": "https://www.gold.org/goldhub/gold-focus/2026/12/weekly-markets-monitor-twice-fun",
+  "title": "Weekly Markets Monitor: Twice the fun",
+  "desc": "Last week’s economic data releases pointed to softer business activity in the US and Europe, alongside continued weakness in China. Monetary policy differed, with rate hikes by the ECB and BoJ, while the BoE kept rates unchanged. Concerns over AI-related spending and the prospect of further Fed tightening continued to weigh on market sentiment, while US and China are reportedly considering an exte",
+  "date": "2026-12-21",
+  "id": "99a46824eec1",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/rio-tinto-signs-2-5-billion-canadian-power-deal",
+  "title": "Rio Tinto signs $2.5 billion Canadian power deal",
+  "desc": "Rio Tinto has signed an agreement with BlackRock’s Global Infrastructure Partners (GIP) linked to its power generation assets in British Columbia.",
+  "date": "2026-12-21",
+  "id": "0b800086e01c",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-21"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall/",
   "title": "China taps more copper concentrate from Russia even as total imports fall",
   "desc": "The price competitiveness of Russian-origin concentrate has fuelled buying interest from Chinese smelters.",
