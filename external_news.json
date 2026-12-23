@@ -1,5 +1,41 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
+  "title": "Climate risks could cut Chile copper projects value by 58%",
+  "desc": "GEM’s model shows tighter emissions rules drive the biggest loss, while expanded desalination pays off in all scenarios.",
+  "date": "2026-12-23",
+  "id": "a6ed5ff4c5f8",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+  "title": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
+  "desc": "(Kitco News) - Gold prices fell below $3,600 support after the latest data showed November PCE in line with forecasts while the U.S. economy showed continued strength in Q3 as growth increased in line with expectations.The Bureau of Economic Analysis announced that November core PCE came in at 0.2% in line with the consensus forecast for a 0.2% increase and following the 0.3% print in October. Hea",
+  "date": "2026-12-23",
+  "id": "2e1ab0565f01",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Aluminium International Today",
+  "url": "https://aluminiumtoday.com/news/nemak-opens-us-aluminium-casting-plant",
+  "title": "Nemak opens US aluminium casting plant",
+  "desc": "Nemak, a provider of lightweight aluminium solutions for the automotive industry, celebrated the opening of its new site in Augusta, Georgia, USA.",
+  "date": "2026-12-23",
+  "id": "83a715ece7b6",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
   "site": "The Northern Miner",
   "url": "https://www.northernminer.com/news/kinross-great-bear-may-spur-new-red-lake-gold-boom/1003903755/",
   "title": "Kinross’ Great Bear may spur new Red Lake gold boom",
