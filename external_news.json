@@ -36,6 +36,276 @@
   "fetched": "2026-12-23"
  },
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/aluminum-price-slumps-to-nearly-15-month-low-as-surplus-looms/",
+  "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
+  "desc": "Aluminum is heading for an annual drop of over 11% despite a year of unprecedented supply disruption in the Middle East.",
+  "date": "2026-12-23",
+  "id": "4800b04f50ae",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/glencore-studies-cobalt-metal-plant-as-congo-restricts-exports/",
+  "title": "Glencore studies cobalt metal plant as Congo restricts exports",
+  "desc": "Glencore is considering converting an existing copper processing facility into a standalone cobalt metal plant in 2027.",
+  "date": "2026-12-23",
+  "id": "b18703d48fe9",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gunnison-copper-sets-2027-arizona-development-targets/",
+  "title": "Gunnison Copper sets 2027 Arizona development targets",
+  "desc": "Gunnison Copper will update its resource estimate and expand testing of new copper processing tech next year.",
+  "date": "2026-12-23",
+  "id": "1964473c2672",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/latin-american-mining-faces-an-execution-test-in-2027/",
+  "title": "Latin American mining faces an execution test in 2027",
+  "desc": "Copper draws the most capital as Washington and Beijing vie for supply and Argentina moves its flagship project forward.",
+  "date": "2026-12-23",
+  "id": "b4289ec2a0d4",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/seabridge-regains-ksm-approval-faces-new-legal-challenge/",
+  "title": "Seabridge regains KSM approval, faces new legal challenge",
+  "desc": "Seabridge Gold regained an environmental designation for its KSM gold-copper project.",
+  "date": "2026-12-23",
+  "id": "1c00f2ce8be1",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-falls-as-us-rate-hike-bets-persist-despite-soft-inflation-data/",
+  "title": "Gold price falls as US rate-hike bets persist despite soft inflation data",
+  "desc": "Traders added slightly to their bets that the Fed will hike interest rates in January and in March after the government data.",
+  "date": "2026-12-23",
+  "id": "eaee52ab7412",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/deadly-bolivian-floods-trap-34-gold-miners/",
+  "title": "Deadly Bolivian floods trap 34 gold miners",
+  "desc": "A nearby river overflowed, bringing mud and debris into the mine and trapping more than 30 miners.",
+  "date": "2026-12-23",
+  "id": "4203fd3e24f7",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/nevada-king-extends-gold-mineralization-at-atlanta/",
+  "title": "Nevada King extends gold mineralization at Atlanta",
+  "desc": "The mineralization occurs in rock that would currently be classified as waste in a potential open-pit mining operation.",
+  "date": "2026-12-23",
+  "id": "6c35715ed743",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/mcewen-opens-stock-mine-targets-tripling-gold-production/",
+  "title": "McEwen opens Stock Mine, targets tripling gold production",
+  "desc": "Production is expected to reach 30,000 to 35,000 gold-equivalent ounces (GEOs) in 2027, from 20,000 to 23,000 GEOs in 2026.",
+  "date": "2026-12-23",
+  "id": "dfd56bbe6186",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/brightstar-clears-way-for-january-gold-mining-start/",
+  "title": "Brightstar clears way for January gold mining start",
+  "desc": "Brightstar has finished its first blast at Lord Byron, readying for gold mining next month and production in June.",
+  "date": "2026-12-23",
+  "id": "8837682deadd",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/precious-metals/seabridge-regains-ksm-approval-faces-new-challenge/1003903857/",
+  "title": "Seabridge regains KSM approval, faces new challenge",
+  "desc": "Seabridge Gold (TSX: SEA; NYSE: SA) has regained a crucial environmental designation for its massive KSM gold-copper project in northwestern British Columbia, even as a...",
+  "date": "2026-12-23",
+  "id": "190ac7859694",
+  "metals": [
+   "铜",
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/alamos-gold-takes-the-long-view-on-mining-education/1003903758/",
+  "title": "Alamos Gold takes the long view on mining education",
+  "desc": "John McCluskey was barely out of school when he started working for Canadian mining entrepreneur Chester Millar in the early 1980s. In a September 2024...",
+  "date": "2026-12-23",
+  "id": "f54bd9b3845d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/brightstar-clears-way-for-january-gold-mining-start/1003903852/",
+  "title": "Brightstar clears way for January gold mining start",
+  "desc": "Brightstar Resources (ASX: BTR) has completed the first blast at its Lord Byron open pit in Western Australia, paving the way for mining to begin...",
+  "date": "2026-12-23",
+  "id": "2fb059a78e07",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/nevada-king-extends-gold-mineralization-at-atlanta/1003903847/",
+  "title": "Nevada King extends gold mineralization at Atlanta",
+  "desc": "Nevada King Gold (TSXV: NKG; US-OTC: NKGFF) has identified near-surface gold mineralization outside the existing resource at its main Atlanta project in Nevada, potentially boosting...",
+  "date": "2026-12-23",
+  "id": "ad9e90ad8051",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/",
+  "title": "Gunnison Copper sets Arizona development targets",
+  "desc": "Gunnison Copper (TSX: GCU; NYSE-A: GUNN) plans to update the resource estimate for its namesake Arizona project and expand testing of a novel copper processing...",
+  "date": "2026-12-23",
+  "id": "4317f9326b9d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/japan-more-vulnerable-critical-minerals-supply-risks-peers-pwc-survey",
+  "title": "Japan more vulnerable to critical minerals supply risks than peers, PwC survey finds",
+  "desc": "Japan is more vulnerable than other major economies to supply-chain disruptions involving critical minerals, including rare earth and copper, as companies remain focused on procurement costs and lag peers in diversifying supplies, a PwC survey showed.PwC surveyed about 2,100 companies in Japan, the US and seven other economies, including Taiwan, Germany, Britain and South Korea, in July and August",
+  "date": "2026-12-23",
+  "id": "3a841816cf99",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+  "title": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Wednesday, reversing their morning losses despite persistent inflationary pressures and elevated Treasury yields. A sharp decline in crude oil prices, weaker-than-expected U.S. housing and durable goods data and renewed buying interest in precious metals have helped both metals recover ahead of the Christmas h",
+  "date": "2026-12-23",
+  "id": "e1040fc5423b",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/gold-will-rally-currency-debasement-silver-set-outperform-pgm-prices-could",
+  "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-23",
+  "id": "37c4f4c10ea7",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/gold-price-dips-3574oz-us-new-home-sales-fall-111-november",
+  "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
+  "desc": "(Kitco News) - Spot gold fell to fresh session lows on Wednesday morning after the latest data showed the U.S. housing market declining beyond expectations in November.New home sales fell 11.1% last month, nearly double the expected 5.8% decrease, the U.S. Census Bureau and the U.S. Department of Housing and Urban Development announced. New home sales came in at a seasonally adjusted annualized ra",
+  "date": "2026-12-23",
+  "id": "9b437e8d013a",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
+  "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Wednesday, with gold surrendering its overnight gains and silver approaching $40 an ounce as investors digest the final major U.S. economic releases of the year. Elevated Treasury yields and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals, while crude oil prices have",
+  "date": "2026-12-23",
+  "id": "8de03e6109f1",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/spot-gold-3582oz-after-us-weekly-jobless-claims-hold-181k",
+  "title": "Spot gold at $3,582/oz after U.S. weekly jobless claims hold at 181k",
+  "desc": "(Kitco News) - Gold prices are trading below $3,600 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in below economists’ forecasts.Initial claims for state unemployment benefits came in at a seasonally adjusted 181,000 for the week ending December 19, the Labor Department announced on Wednes",
+  "date": "2026-12-23",
+  "id": "c77a679c3876",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-23/gold-price-3582oz-after-us-durable-goods-surprise-16-drop-november",
+  "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
+  "desc": "(Kitco News) - The gold market is trading at session lows after the latest economic data showed sales of durable goods last month declined well beyond expectations.The Commerce Department announced Wednesday that U.S. durable goods orders fell 1.6% in November, following October’s revised increase of 0.1%. The data was far worse than expectations, as the consensus view of economists called for a d",
+  "date": "2026-12-23",
+  "id": "111bbfbfe5e4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-23"
+ },
+ {
   "site": "The Northern Miner",
   "url": "https://www.northernminer.com/news/kinross-great-bear-may-spur-new-red-lake-gold-boom/1003903755/",
   "title": "Kinross’ Great Bear may spur new Red Lake gold boom",
