@@ -1,6 +1,31 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/glencore-ceo-keeps-door-open-to-a-deal-with-rio-tinto-in-2027/",
+  "title": "Glencore CEO keeps door open to a deal with Rio Tinto in 2027",
+  "desc": "Copper expansion and a potential Congo stake sale are in focus as commodity trading profit heads for a near-record year.",
+  "date": "2026-12-24",
+  "id": "415faba166d1",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-24"
+ },
+ {
+  "site": "BullionVault",
+  "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261",
+  "title": "Gold Down 20% from Last Christmas Eve, Silver Drops 40% | Gold News",
+  "desc": "Gold and silver priced rallied Thursday but traded sharply below last Christmas Eve after the Dollar rose sharply on rising Fed interest rate expectations >>",
+  "date": "2026-12-24",
+  "id": "047caac79c48",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-24"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
   "title": "Climate risks could cut Chile copper projects value by 58%",
   "desc": "GEM’s model shows tighter emissions rules drive the biggest loss, while expanded desalination pays off in all scenarios.",
