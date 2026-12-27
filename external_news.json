@@ -1,5 +1,41 @@
 [
  {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/",
+  "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+  "desc": "Anglo American had already shut down the mine for 15 business days before the court order came out on December 26.",
+  "date": "2026-12-27",
+  "id": "1b1942bfe0e1",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-27"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chile-to-review-anglo-codelco-copper-deal-after-mine-spills/",
+  "title": "Chile to review Anglo-Codelco copper deal after mine spills",
+  "desc": "The deal to develop Anglo’s Los Bronces and Codelco’s Andina mines will be reviewed once the immediate emergency is addressed.",
+  "date": "2026-12-27",
+  "id": "9db4c4436f15",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-27"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/some-japanese-buyers-negotiate-sharply-lower-aluminum-premium-sources-say/",
+  "title": "Some Japanese buyers negotiate sharply lower aluminum premium, sources say",
+  "desc": "The lower premium reflected spot-market discounts by suppliers seeking to sell metal quickly, a source told Reuters.",
+  "date": "2026-12-27",
+  "id": "260f92cb1020",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-27"
+ },
+ {
   "site": "The Northern Miner",
   "url": "https://www.northernminer.com/news/london-symposium-how-boyd-built-gold-giant-agnico/1003903881/",
   "title": "London Symposium video: How Boyd built gold giant Agnico",
