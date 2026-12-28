@@ -1,6 +1,158 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/us-based-virtus-secures-475-million-financing-for-congo-copper-cobalt-mines/",
+  "title": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
+  "desc": "The Washington-backed deal was the first on-the-ground investment under a US-Congo strategic mineral partnership.",
+  "date": "2026-12-28",
+  "id": "cfd43f03f8ad",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/anglo-to-keep-mine-shut-until-works-meet-with-chiles-approval/",
+  "title": "Anglo to keep Los Bronces copper mine shut until works meet Chile’s approval",
+  "desc": "The company also agreed to disburse urgent relief funding to individuals, farms and small businesses impacted by the spills.",
+  "date": "2026-12-28",
+  "id": "ef5854f0ddc3",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-declines-in-line-with-equities-after-us-strike-on-cuba/",
+  "title": "Gold price declines in line with equities after US strike on Cuba",
+  "desc": "Investors were also assessing the impact of renewed clashes over the weekend in the Middle East.",
+  "date": "2026-12-28",
+  "id": "801e8c4f38e4",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/gold-giant-navoi-starts-730-million-muruntau-plant/",
+  "title": "Gold giant Navoi starts $730 million Muruntau plant",
+  "desc": "The investment aims to increase Navoi’s annual gold production to more than 4 million oz. by 2030.",
+  "date": "2026-12-28",
+  "id": "2029b5f65319",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/chinas-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/",
+  "title": "China’s November net gold imports via Hong Kong fall 17.8% m/m",
+  "desc": "November's drop in gold imports should not be seen as evidence of weaker Chinese demand, a market analyst told Reuters.",
+  "date": "2026-12-28",
+  "id": "3689123019dc",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/firm-dollar-and-fed-rate-hike-bets-pressure-gold-prices/",
+  "title": "Firm dollar and Fed rate hike bets pressure gold prices",
+  "desc": "\"Gold's recovery depends on the Fed,” independent analyst Nikos Tzabouras told Reuters.",
+  "date": "2026-12-28",
+  "id": "e01fc74a54f0",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/virtus-lines-up-475m-as-congo-bars-cobalt-exports/1003903904/",
+  "title": "Virtus lines up $475M as Congo bars cobalt exports",
+  "desc": "U.S.-based Virtus Minerals has secured a $475-million (C$681-million) credit line from Britain’s Gemcorp Capital fund to finish two copper and cobalt plants in the Democratic...",
+  "date": "2026-12-28",
+  "id": "ed372292278c",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following",
+  "title": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Monday, surrendering their Christmas Eve gains as the U.S. dollar strengthens following American military strikes on Cuba and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Both metals are trading above their session lows despite a record U.S. good",
+  "date": "2026-12-28",
+  "id": "cc17a0690716",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/money-will-flow-metals-us-economy-and-dollar-weaken-silver-poised-biggest",
+  "title": "Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-28",
+  "id": "e01ab5844793",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/gold-down-not-out-standard-chartered-sees-prices-averaging-4500-q1-2027",
+  "title": "Gold down but not out: Standard Chartered sees prices averaging $4,500 in Q1 2027",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-28",
+  "id": "cc4eb9ec5a21",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-hit-new-record-highs-2027-fed-runs-out-room-tighten",
+  "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-28",
+  "id": "64b1e4d5d932",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following",
+  "title": "Gold falls below $3,590, silver sheds over 2% as U.S. dollar strengthens following strikes on Cuba – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Monday, surrendering their Christmas Eve gains as the U.S. dollar strengthens following American military strikes on Cuba and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Silver is under even greater selling pressure as weakness in semiconductor stocks da",
+  "date": "2026-12-28",
+  "id": "07140081264d",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-28"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/",
   "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
   "desc": "Anglo American had already shut down the mine for 15 business days before the court order came out on December 26.",
