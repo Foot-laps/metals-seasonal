@@ -1,6 +1,155 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/web/toxic-water-in-chile-lays-bare-coppers-environmental-threat/",
+  "title": "Toxic water in Chile lays bare copper’s environmental threat",
+  "desc": "The scrutiny comes as miners and Chile’s government seek major investments in mining to meet rising copper demand.",
+  "date": "2026-12-29",
+  "id": "bf5c7d6e8b8a",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/aluminum-price-hits-18-month-low-as-squeeze-fades-surplus-looms/",
+  "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
+  "desc": "The LME’s latest move in response to a squeeze influenced aluminum prices amid signs the market was moving into surplus.",
+  "date": "2026-12-29",
+  "id": "ed7c8f3f8cc8",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/gold-price-steady-as-traders-eye-fed-minutes-firm-dollar-yields-cap-gains/",
+  "title": "Gold price steady as traders eye Fed minutes; firm dollar, yields cap gains",
+  "desc": "Investors are waiting for the Federal Reserve’s meeting minutes, hoping they offer a glimpse into what will happen in 2027.",
+  "date": "2026-12-29",
+  "id": "b31d9b856a7e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Mining.com",
+  "url": "https://www.mining.com/web/thailand-hands-myanmar-report-on-33-sites-tied-to-river-pollution/",
+  "title": "Thailand hands Myanmar report on 33 sites tied to river pollution",
+  "desc": "Rampant mining in Myanmar, including for rare earths and gold, has been linked to river contamination in Thailand.",
+  "date": "2026-12-29",
+  "id": "3cfa64bd1192",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/fennell-group-eyes-100m-for-nunavut-gold-hunt/1003903918/",
+  "title": "Fennell group eyes $100M for Nunavut gold hunt",
+  "desc": "Reunion Gold founder David Fennell plans to take his latest venture public through a reverse takeover of Avidian Gold (TSXV: AVG) to explore around a...",
+  "date": "2026-12-29",
+  "id": "e154916795f3",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-video-mackey-urges-bc-smelter/1003903913/",
+  "title": "London Symposium video: Mackey urges BC smelter",
+  "desc": "Canada should launch a feasibility study for a copper smelter on the British Columbia coast so it can supply refined metal to buyers in Britain...",
+  "date": "2026-12-29",
+  "id": "45dc656d561d",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook",
+  "title": "2027 copper market outlook",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-29",
+  "id": "81768cdf00f4",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/aluminum-price-hits-18-month-low-squeeze-fades-surplus-looms",
+  "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
+  "desc": "Aluminum prices slumped on Tuesday to their lowest levels in 18 months after the London Metal Exchange took further action in response to a squeeze amid signs the market was moving into a surplus.Three-month aluminum on the LME gave up 1% to $2,578 a metric ton by 1115 GMT after touching its weakest since June 2025 at $2,523.On Thursday afternoon, just ahead of a four-day break for the Christmas h",
+  "date": "2026-12-29",
+  "id": "18eabbef535c",
+  "metals": [
+   "铝"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/chile-orders-anglo-american-clear-spill-residue-halted-los-bronces",
+  "title": "Chile orders Anglo American to clear spill residue at halted Los Bronces mine",
+  "desc": "Chile’s environmental regulator has ordered Anglo American (LON: AAL) to remove leftover contaminated solutions from its halted Los Bronces copper mine and seal the structures holding them, after discharges into a river that supplies water to parts of Santiago.In a resolution dated December 28, the environmental regulator also reaffirmed a stoppage of operations at the site until January 15, a dec",
+  "date": "2026-12-29",
+  "id": "a0140b2a05cf",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-29/investors-will-return-gold-and-silver-after-late-fed-pivot-pgms-will",
+  "title": "Investors will return to gold and silver after late Fed pivot, PGMs will stabilize but won’t rally in 2027 – CPM Group’s Christian",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-29",
+  "id": "d855934852d7",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-29/chinas-net-gold-imports-hong-kong-fall-18-november-inventories-remain",
+  "title": "China’s net gold imports via Hong Kong fall 18% in November, but inventories remain strong",
+  "desc": "(Kitco News) – China’s net gold imports via Hong Kong declined 17.8% from October to November, according to the latest data from the Hong Kong Census and Statistics Department.China imported a net 62.66 tonnes in November, compared with 76.194 tonnes in October, the data showed.China’s total gold imports via Hong Kong were 73.97 tonnes in November compared to October’s 95.646 tonnes, a month-over-",
+  "date": "2026-12-29",
+  "id": "427e074b772d",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield",
+  "title": "Gold and silver recover as bargain hunters return despite 10-year yield climbing above 5% – Kitco AM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Tuesday as bargain hunters return to the precious metals market following Monday's selloff. Silver is outperforming gold as expectations for another Federal Reserve interest rate increase in January ease slightly ahead of Wednesday's publication of the December FOMC meeting minutes. However, rising Treasury yields cont",
+  "date": "2026-12-29",
+  "id": "1f9c95df2927",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/us-based-virtus-secures-475-million-financing-for-congo-copper-cobalt-mines/",
   "title": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines",
   "desc": "The Washington-backed deal was the first on-the-ground investment under a US-Congo strategic mineral partnership.",
