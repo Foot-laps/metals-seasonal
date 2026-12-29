@@ -153,6 +153,44 @@
  },
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/copper-price-most-popular-stories-2026/",
+  "title": "The big squeeze, train robberies and acid tests: Copper’s most popular stories of 2026",
+  "desc": "Two records, a bear market, bandits in the Atacama and Bill Gates at Chuquicamata. Then came the spill above Santiago.",
+  "date": "2026-12-28",
+  "id": "2ba69a2481fb",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/chinas-november-net-gold-imports-hong-kong-fall-178-mm",
+  "title": "China’s November net gold imports via Hong Kong fall 17.8% m/m",
+  "desc": "China’s net gold imports via Hong Kong in November fell 17.8% from October, Hong Kong Census and Statistics Department data showed on Monday.The world’s top gold consumer imported a net 62.66 metric tons in November, compared with 76.194 tons in October, the data showed.China’s total gold imports via Hong Kong were 73.97 tons in November, down 22.7% from October’s 95.646 tons.November’s drop in go",
+  "date": "2026-12-28",
+  "id": "5154c1d60f6e",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp",
+  "title": "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-28",
+  "id": "483ed1012975",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-29"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/chilean-court-orders-extension-of-shutdown-at-anglo-americans-copper-mine/",
   "title": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
   "desc": "Anglo American had already shut down the mine for 15 business days before the court order came out on December 26.",
