@@ -1,6 +1,18 @@
 [
  {
   "site": "Mining.com",
+  "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+  "title": "Copper price soars 17% in New York as Trump imposes tariff on refined metal",
+  "desc": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+  "date": "2026-12-31",
+  "id": "7aeaf088126a",
+  "metals": [
+   "铜"
+  ],
+  "fetched": "2026-12-31"
+ },
+ {
+  "site": "Mining.com",
   "url": "https://www.mining.com/web/codelcos-latest-output-drop-puts-reduced-copper-target-in-doubt/",
   "title": "Codelco’s latest output drop puts reduced copper target in doubt",
   "desc": "Declining output at one of the world’s biggest copper producers adds to the challenge of meeting growing demand for the metal.",
@@ -186,6 +198,20 @@
    "金"
   ],
   "fetched": "2026-12-30"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-30/gold-could-gain-20-2027-fed-risks-breaking-economy-thorsten-polleit",
+  "title": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-30",
+  "id": "49ba1fa2981a",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2026-12-31"
  },
  {
   "site": "Mining.com",
