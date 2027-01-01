@@ -126,6 +126,48 @@
   "fetched": "2026-12-31"
  },
  {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+  "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
+  "desc": "(Kitco NewsWire) - Spot gold and silver prices are sharply higher in late-afternoon U.S. trading Thursday, with silver significantly outperforming gold on the final trading day of 2026. Renewed concerns about military escalation in the Middle East and a dramatic rally in copper prices following the announcement of new U.S. import tariffs are supporting precious metals despite surging Treasury yiel",
+  "date": "2026-12-31",
+  "id": "c0402cc91594",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2027-01-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-31/over-50-retail-investors-see-silver-prices-above-60oz-2027-experts-predict",
+  "title": "Over 50% of retail investors see silver prices above $60/oz in 2027, experts predict silver in top spot once rally resumes",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-31",
+  "id": "d511413f3b1c",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2027-01-01"
+ },
+ {
+  "site": "Kitco News",
+  "url": "https://www.kitco.com/news/article/2026-12-31/gold-could-return-record-highs-2027-once-fed-blinks-auag-funds-eric-strand",
+  "title": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand",
+  "desc": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook, sponsored by Fortuna Mining Corp., for the forecasts, investment themes and risks shaping the yea",
+  "date": "2026-12-31",
+  "id": "14f9376ddd6c",
+  "metals": [
+   "铜",
+   "金",
+   "银"
+  ],
+  "fetched": "2027-01-01"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/web/codelcos-latest-output-drop-puts-reduced-copper-target-in-doubt/",
   "title": "Codelco’s latest output drop puts reduced copper target in doubt",
