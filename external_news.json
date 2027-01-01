@@ -1,5 +1,30 @@
 [
  {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/op-ed/opinion-mining-needs-curiosity-not-converts/1003903974/",
+  "title": "Opinion: Mining needs curiosity, not converts",
+  "desc": "I’ve always found it fascinating that a diamond can become a declaration of love, gold a symbol of permanence and marble an expression of architectural...",
+  "date": "2027-01-01",
+  "id": "de45b55fc8fa",
+  "metals": [
+   "金"
+  ],
+  "fetched": "2027-01-01"
+ },
+ {
+  "site": "The Northern Miner",
+  "url": "https://www.northernminer.com/news/london-symposium-video-durrett-sees-8000-gold/1003903966/",
+  "title": "London Symposium video: Durrett sees $8,000 gold",
+  "desc": "Gold could reach $8,000 per oz. and silver $200 per oz. as mounting government debt and the fragility of the U.S. bond market drive investors...",
+  "date": "2027-01-01",
+  "id": "d27405ecddb6",
+  "metals": [
+   "金",
+   "银"
+  ],
+  "fetched": "2027-01-01"
+ },
+ {
   "site": "Mining.com",
   "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
   "title": "Copper price soars 17% in New York as Trump imposes tariff on refined metal",
